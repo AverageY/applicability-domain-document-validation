@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+.venv/
+*.log
+.DS_Store
+
+# Large regenerable curation cache (104 MB; over GitHub's 100 MiB limit).
+# Rebuilt automatically by btkml.curate.standardize_frame on a Tier-2 run.
+data/interim/
+
+# Internal working notes — not part of the released record.
+SUBMISSION_TODO.md
+
+# Unshipped intermediate outputs of Tier-1/Tier-2 reruns
+reports/panel_draws_*.npz
+reports/*.pdf
+data/processed/ad_mechanism_targets.csv
+
+# Local manuscript backups (not part of the released record)
+backups/
+
+# Personal working notes and session output — not part of the released record.
+notes/
+
+# Local holding area for files pulled out of the published tree.
+_local/
+
+# Manuscript drafts in progress. Only the finalised manuscript ships.
+docs/manuscript_v6_draft.md
+docs/manuscript_v6_placeholders.md

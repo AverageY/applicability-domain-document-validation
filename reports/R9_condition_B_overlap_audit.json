@@ -1,0 +1,373 @@
+{
+  "train_side": {
+    "pooled_pct": 1.295169265880563,
+    "target_mean_pct": 1.3341760255613526,
+    "median_pct": 0.8157389635316699,
+    "max_pct": 10.272873194221509,
+    "max_target": "SRC",
+    "n_above_2pct": 7
+  },
+  "test_side": {
+    "pooled_pct": 3.2564739269244414,
+    "target_mean_pct": 3.7669024985994097,
+    "median_pct": 0.967741935483871,
+    "max_pct": 47.524752475247524,
+    "max_target": "TYK2",
+    "n_above_10pct": 3
+  },
+  "definition": "train side: training compounds with a pre-cut measurement from a withheld publication. test side: condition-B test compounds with a pre-cut measurement from a training publication (label partly from a seen publication; attenuates the A->B drop).",
+  "n_targets": 39,
+  "per_target": [
+    {
+      "target": "ABL1",
+      "n_train": 327,
+      "n_leak_train": 9,
+      "pct_train": 2.7522935779816513,
+      "n_test": 69,
+      "n_leak_test": 5,
+      "pct_test": 7.246376811594203
+    },
+    {
+      "target": "ACHE",
+      "n_train": 2157,
+      "n_leak_train": 27,
+      "pct_train": 1.2517385257301807,
+      "n_test": 488,
+      "n_leak_test": 13,
+      "pct_test": 2.6639344262295084
+    },
+    {
+      "target": "AKT1",
+      "n_train": 654,
+      "n_leak_train": 3,
+      "pct_train": 0.45871559633027525,
+      "n_test": 347,
+      "n_leak_test": 3,
+      "pct_test": 0.8645533141210374
+    },
+    {
+      "target": "ALOX5",
+      "n_train": 474,
+      "n_leak_train": 5,
+      "pct_train": 1.0548523206751055,
+      "n_test": 143,
+      "n_leak_test": 2,
+      "pct_test": 1.3986013986013985
+    },
+    {
+      "target": "AURKA",
+      "n_train": 666,
+      "n_leak_train": 1,
+      "pct_train": 0.15015015015015015,
+      "n_test": 663,
+      "n_leak_test": 0,
+      "pct_test": 0.0
+    },
+    {
+      "target": "BRAF",
+      "n_train": 348,
+      "n_leak_train": 3,
+      "pct_train": 0.8620689655172413,
+      "n_test": 235,
+      "n_leak_test": 2,
+      "pct_test": 0.851063829787234
+    },
+    {
+      "target": "BTK",
+      "n_train": 2315,
+      "n_leak_train": 96,
+      "pct_train": 4.146868250539957,
+      "n_test": 457,
+      "n_leak_test": 119,
+      "pct_test": 26.039387308533918
+    },
+    {
+      "target": "CDK4",
+      "n_train": 555,
+      "n_leak_train": 2,
+      "pct_train": 0.36036036036036034,
+      "n_test": 201,
+      "n_leak_test": 1,
+      "pct_test": 0.4975124378109453
+    },
+    {
+      "target": "CDK9",
+      "n_train": 382,
+      "n_leak_train": 0,
+      "pct_train": 0.0,
+      "n_test": 394,
+      "n_leak_test": 2,
+      "pct_test": 0.5076142131979695
+    },
+    {
+      "target": "CHK1",
+      "n_train": 543,
+      "n_leak_train": 2,
+      "pct_train": 0.3683241252302026,
+      "n_test": 133,
+      "n_leak_test": 3,
+      "pct_test": 2.255639097744361
+    },
+    {
+      "target": "COX2",
+      "n_train": 1277,
+      "n_leak_train": 12,
+      "pct_train": 0.9397024275646045,
+      "n_test": 212,
+      "n_leak_test": 1,
+      "pct_test": 0.4716981132075472
+    },
+    {
+      "target": "DPP4",
+      "n_train": 1362,
+      "n_leak_train": 23,
+      "pct_train": 1.6886930983847284,
+      "n_test": 270,
+      "n_leak_test": 2,
+      "pct_test": 0.7407407407407407
+    },
+    {
+      "target": "EGFR",
+      "n_train": 2263,
+      "n_leak_train": 54,
+      "pct_train": 2.3862129916040655,
+      "n_test": 505,
+      "n_leak_test": 14,
+      "pct_test": 2.772277227722772
+    },
+    {
+      "target": "ERALPHA",
+      "n_train": 748,
+      "n_leak_train": 11,
+      "pct_train": 1.4705882352941178,
+      "n_test": 174,
+      "n_leak_test": 1,
+      "pct_test": 0.5747126436781609
+    },
+    {
+      "target": "ERK2",
+      "n_train": 2113,
+      "n_leak_train": 3,
+      "pct_train": 0.14197823000473261,
+      "n_test": 573,
+      "n_leak_test": 9,
+      "pct_test": 1.5706806282722514
+    },
+    {
+      "target": "FGFR1",
+      "n_train": 1490,
+      "n_leak_train": 4,
+      "pct_train": 0.2684563758389262,
+      "n_test": 477,
+      "n_leak_test": 103,
+      "pct_test": 21.59329140461216
+    },
+    {
+      "target": "FXA",
+      "n_train": 785,
+      "n_leak_train": 5,
+      "pct_train": 0.6369426751592356,
+      "n_test": 204,
+      "n_leak_test": 4,
+      "pct_test": 1.9607843137254901
+    },
+    {
+      "target": "GR",
+      "n_train": 516,
+      "n_leak_train": 10,
+      "pct_train": 1.937984496124031,
+      "n_test": 159,
+      "n_leak_test": 0,
+      "pct_test": 0.0
+    },
+    {
+      "target": "GSK3B",
+      "n_train": 1044,
+      "n_leak_train": 32,
+      "pct_train": 3.0651340996168583,
+      "n_test": 245,
+      "n_leak_test": 2,
+      "pct_test": 0.8163265306122449
+    },
+    {
+      "target": "IGF1R",
+      "n_train": 677,
+      "n_leak_train": 1,
+      "pct_train": 0.14771048744460857,
+      "n_test": 127,
+      "n_leak_test": 4,
+      "pct_test": 3.1496062992125986
+    },
+    {
+      "target": "JAK1",
+      "n_train": 3027,
+      "n_leak_train": 8,
+      "pct_train": 0.26428807400066073,
+      "n_test": 817,
+      "n_leak_test": 2,
+      "pct_test": 0.24479804161566707
+    },
+    {
+      "target": "JAK2",
+      "n_train": 4168,
+      "n_leak_train": 34,
+      "pct_train": 0.8157389635316699,
+      "n_test": 861,
+      "n_leak_test": 5,
+      "pct_test": 0.5807200929152149
+    },
+    {
+      "target": "JAK3",
+      "n_train": 2394,
+      "n_leak_train": 20,
+      "pct_train": 0.835421888053467,
+      "n_test": 535,
+      "n_leak_test": 0,
+      "pct_test": 0.0
+    },
+    {
+      "target": "KDR",
+      "n_train": 3490,
+      "n_leak_train": 23,
+      "pct_train": 0.6590257879656161,
+      "n_test": 891,
+      "n_leak_test": 16,
+      "pct_test": 1.7957351290684624
+    },
+    {
+      "target": "LCK",
+      "n_train": 409,
+      "n_leak_train": 5,
+      "pct_train": 1.2224938875305624,
+      "n_test": 137,
+      "n_leak_test": 0,
+      "pct_test": 0.0
+    },
+    {
+      "target": "MAOA",
+      "n_train": 882,
+      "n_leak_train": 16,
+      "pct_train": 1.8140589569160999,
+      "n_test": 140,
+      "n_leak_test": 4,
+      "pct_test": 2.857142857142857
+    },
+    {
+      "target": "MAPK14",
+      "n_train": 1716,
+      "n_leak_train": 24,
+      "pct_train": 1.3986013986013985,
+      "n_test": 339,
+      "n_leak_test": 4,
+      "pct_test": 1.1799410029498525
+    },
+    {
+      "target": "MET",
+      "n_train": 1759,
+      "n_leak_train": 69,
+      "pct_train": 3.922683342808414,
+      "n_test": 526,
+      "n_leak_test": 9,
+      "pct_test": 1.7110266159695817
+    },
+    {
+      "target": "MTOR",
+      "n_train": 1775,
+      "n_leak_train": 0,
+      "pct_train": 0.0,
+      "n_test": 440,
+      "n_leak_test": 2,
+      "pct_test": 0.45454545454545453
+    },
+    {
+      "target": "PDE5A",
+      "n_train": 421,
+      "n_leak_train": 3,
+      "pct_train": 0.7125890736342043,
+      "n_test": 147,
+      "n_leak_test": 2,
+      "pct_test": 1.3605442176870748
+    },
+    {
+      "target": "PIK3CA",
+      "n_train": 2390,
+      "n_leak_train": 14,
+      "pct_train": 0.5857740585774058,
+      "n_test": 620,
+      "n_leak_test": 6,
+      "pct_test": 0.967741935483871
+    },
+    {
+      "target": "PIK3CB",
+      "n_train": 759,
+      "n_leak_train": 10,
+      "pct_train": 1.3175230566534915,
+      "n_test": 173,
+      "n_leak_test": 2,
+      "pct_test": 1.1560693641618498
+    },
+    {
+      "target": "PIK3CD",
+      "n_train": 3134,
+      "n_leak_train": 74,
+      "pct_train": 2.361199744735163,
+      "n_test": 553,
+      "n_leak_test": 2,
+      "pct_test": 0.3616636528028933
+    },
+    {
+      "target": "PIM1",
+      "n_train": 722,
+      "n_leak_train": 4,
+      "pct_train": 0.554016620498615,
+      "n_test": 177,
+      "n_leak_test": 6,
+      "pct_test": 3.389830508474576
+    },
+    {
+      "target": "ROCK1",
+      "n_train": 426,
+      "n_leak_train": 2,
+      "pct_train": 0.4694835680751174,
+      "n_test": 125,
+      "n_leak_test": 0,
+      "pct_test": 0.0
+    },
+    {
+      "target": "SRC",
+      "n_train": 623,
+      "n_leak_train": 64,
+      "pct_train": 10.272873194221509,
+      "n_test": 253,
+      "n_leak_test": 2,
+      "pct_test": 0.7905138339920948
+    },
+    {
+      "target": "SYK",
+      "n_train": 2306,
+      "n_leak_train": 3,
+      "pct_train": 0.13009540329575023,
+      "n_test": 928,
+      "n_leak_test": 1,
+      "pct_test": 0.10775862068965517
+    },
+    {
+      "target": "THROMBIN",
+      "n_train": 462,
+      "n_leak_train": 1,
+      "pct_train": 0.21645021645021645,
+      "n_test": 155,
+      "n_leak_test": 10,
+      "pct_test": 6.451612903225806
+    },
+    {
+      "target": "TYK2",
+      "n_train": 1021,
+      "n_leak_train": 4,
+      "pct_train": 0.3917727717923604,
+      "n_test": 202,
+      "n_leak_test": 96,
+      "pct_test": 47.524752475247524
+    }
+  ]
+}

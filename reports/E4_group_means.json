@@ -1,0 +1,58 @@
+{
+  "retention": {
+    "document": {
+      "seen_same": 0.8897811497578578,
+      "unseen_same": 0.9988761324520223,
+      "unseen_future": NaN
+    },
+    "document_min5": {
+      "seen_same": 0.7523528286515266,
+      "unseen_same": 0.9257085907698128,
+      "unseen_future": NaN
+    },
+    "butina_04": {
+      "seen_same": 0.5313121483489907,
+      "unseen_same": 0.4616856672844518,
+      "unseen_future": NaN
+    },
+    "butina_04_min5": {
+      "seen_same": 0.3578614491818124,
+      "unseen_same": 0.254868850543798,
+      "unseen_future": NaN
+    },
+    "butina_06": {
+      "seen_same": 0.41319390777605836,
+      "unseen_same": 0.40340102419603296,
+      "unseen_future": NaN
+    },
+    "scaffold": {
+      "seen_same": 0.9791449423027878,
+      "unseen_same": 0.9639562758897415,
+      "unseen_future": NaN
+    },
+    "scaffold_min5": {
+      "seen_same": 0.7829962079816216,
+      "unseen_same": 1.006226084837756,
+      "unseen_future": NaN
+    },
+    "knn": {
+      "seen_same": 0.7460192463048492,
+      "unseen_same": 0.9847680943058941,
+      "unseen_future": NaN
+    },
+    "random": {
+      "seen_same": 0.36947708270521995,
+      "unseen_same": 0.2147038642279761,
+      "unseen_future": NaN
+    },
+    "target": {
+      "seen_same": 0.0,
+      "unseen_same": 0.0,
+      "unseen_future": NaN
+    }
+  },
+  "verdict": "PASS",
+  "k_match": 3,
+  "n_targets": 39,
+  "elapsed_s": 22.5
+}

@@ -1,0 +1,160 @@
+{
+  "definition": "closest-neighbour ECFP4 Tanimoto bin vs rate of errors above 1 log, all 39 targets pooled by compound",
+  "err_threshold_log": 1.0,
+  "edges": [
+    0.0,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "cells": {
+    "seen_same": {
+      "label": "A  publications seen",
+      "n_total": 13411,
+      "bins": [
+        {
+          "bin": "below 0.5",
+          "n": 1241,
+          "error_rate": 0.3569701853344077,
+          "share_of_compounds": 0.0925359779285661
+        },
+        {
+          "bin": "0.5\u20130.6",
+          "n": 1191,
+          "error_rate": 0.24769101595298068,
+          "share_of_compounds": 0.08880769517560212
+        },
+        {
+          "bin": "0.6\u20130.7",
+          "n": 2694,
+          "error_rate": 0.19784706755753526,
+          "share_of_compounds": 0.2008798747296995
+        },
+        {
+          "bin": "0.7\u20130.8",
+          "n": 4861,
+          "error_rate": 0.11417403826373174,
+          "share_of_compounds": 0.3624636492431586
+        },
+        {
+          "bin": "0.8\u20130.9",
+          "n": 2477,
+          "error_rate": 0.07872426322163908,
+          "share_of_compounds": 0.18469912758183582
+        },
+        {
+          "bin": "0.9\u20131.0",
+          "n": 947,
+          "error_rate": 0.0675818373812038,
+          "share_of_compounds": 0.07061367534113787
+        }
+      ]
+    },
+    "unseen_same": {
+      "label": "B  publications withheld",
+      "n_total": 14095,
+      "bins": [
+        {
+          "bin": "below 0.5",
+          "n": 8121,
+          "error_rate": 0.39982760743750767,
+          "share_of_compounds": 0.5761617594891806
+        },
+        {
+          "bin": "0.5\u20130.6",
+          "n": 2776,
+          "error_rate": 0.42255043227665706,
+          "share_of_compounds": 0.19694927279177013
+        },
+        {
+          "bin": "0.6\u20130.7",
+          "n": 2015,
+          "error_rate": 0.26352357320099257,
+          "share_of_compounds": 0.1429584959205392
+        },
+        {
+          "bin": "0.7\u20130.8",
+          "n": 903,
+          "error_rate": 0.2115171650055371,
+          "share_of_compounds": 0.06406527137282725
+        },
+        {
+          "bin": "0.8\u20130.9",
+          "n": 244,
+          "error_rate": 0.20491803278688525,
+          "share_of_compounds": 0.01731110322809507
+        },
+        {
+          "bin": "0.9\u20131.0",
+          "n": 36,
+          "error_rate": 0.1388888888888889,
+          "share_of_compounds": 0.002554097197587797
+        }
+      ]
+    },
+    "unseen_future": {
+      "label": "C  future publications",
+      "n_total": 22389,
+      "bins": [
+        {
+          "bin": "below 0.5",
+          "n": 16833,
+          "error_rate": 0.41674092556288245,
+          "share_of_compounds": 0.7518424226182501
+        },
+        {
+          "bin": "0.5\u20130.6",
+          "n": 2761,
+          "error_rate": 0.3592901122781601,
+          "share_of_compounds": 0.12331948724820224
+        },
+        {
+          "bin": "0.6\u20130.7",
+          "n": 1799,
+          "error_rate": 0.37687604224569204,
+          "share_of_compounds": 0.08035195855107419
+        },
+        {
+          "bin": "0.7\u20130.8",
+          "n": 771,
+          "error_rate": 0.2853437094682231,
+          "share_of_compounds": 0.03443655366474608
+        },
+        {
+          "bin": "0.8\u20130.9",
+          "n": 199,
+          "error_rate": 0.2562814070351759,
+          "share_of_compounds": 0.008888293358345616
+        },
+        {
+          "bin": "0.9\u20131.0",
+          "n": 26,
+          "error_rate": 0.19230769230769232,
+          "share_of_compounds": 0.0011612845593818393
+        }
+      ]
+    }
+  },
+  "error_floor_ratio_vs_A": {
+    "unseen_same": [
+      1.1200588280585713,
+      1.7059578469203343,
+      1.3319559215825028,
+      1.8525854758412899,
+      2.602984447246742,
+      2.055121527777778
+    ],
+    "unseen_future": [
+      1.1674390262382328,
+      1.4505577075365719,
+      1.9048856619322596,
+      2.499199588693752,
+      3.255431001159644,
+      2.845552884615385
+    ]
+  },
+  "elapsed_s": 0.0
+}

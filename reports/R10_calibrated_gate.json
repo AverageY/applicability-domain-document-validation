@@ -1,0 +1,275 @@
+{
+  "definition": "cutoff chosen on a publication-disjoint calibration half of the same condition and scored on the evaluation half; criterion = most permissive cutoff with inside-domain error <= 15%; 20 publication splits, seed 42",
+  "grid": [
+    0.2,
+    0.225,
+    0.25,
+    0.275,
+    0.3,
+    0.325,
+    0.35,
+    0.375,
+    0.4,
+    0.425,
+    0.45,
+    0.475,
+    0.5,
+    0.525,
+    0.55,
+    0.575,
+    0.6,
+    0.625,
+    0.65,
+    0.675,
+    0.7,
+    0.725,
+    0.75,
+    0.775,
+    0.8,
+    0.825,
+    0.85,
+    0.875,
+    0.9
+  ],
+  "target_inside_error": 0.15,
+  "n_splits": 20,
+  "seed": 42,
+  "results": {
+    "A": {
+      "condition_label": "publications seen (conventional)",
+      "n_targets": 39,
+      "n_reps": 20,
+      "n_feasible": 20,
+      "target_inside_error": 0.15,
+      "cutoff_median": 0.3,
+      "cutoff_range": [
+        0.2,
+        0.475
+      ],
+      "calibration_half": {
+        "coverage": 0.9689625304868953,
+        "err_in": 0.14863605966005905,
+        "err_out": 0.46248547368503196
+      },
+      "evaluation_half": {
+        "coverage": 0.9700890229872255,
+        "err_in": 0.14698773991659086,
+        "err_out": 0.447441387212137
+      },
+      "optimism_err_in": -0.001648319743468181,
+      "optimism_ci": [
+        -0.023652533750380195,
+        0.017230448098128116
+      ],
+      "held_out_gap_mean": 0.3004536472955462,
+      "held_out_gap_ci": [
+        0.22023174963110068,
+        0.49102220743838654
+      ]
+    },
+    "B": {
+      "condition_label": "publications withheld",
+      "n_targets": 39,
+      "n_reps": 20,
+      "n_feasible": 13,
+      "target_inside_error": 0.15,
+      "cutoff_median": 0.8,
+      "cutoff_range": [
+        0.7,
+        0.9
+      ],
+      "calibration_half": {
+        "coverage": 0.027198997168209196,
+        "err_in": 0.130175804466183,
+        "err_out": 0.3637529971295465
+      },
+      "evaluation_half": {
+        "coverage": 0.022973882247868893,
+        "err_in": 0.27038435432256064,
+        "err_out": 0.3983255675413551
+      },
+      "optimism_err_in": 0.14020854985637768,
+      "optimism_ci": [
+        0.015969387755102052,
+        0.2279010025062656
+      ],
+      "held_out_gap_mean": 0.12794121321879445,
+      "held_out_gap_ci": [
+        0.051029492474147176,
+        0.18614749650872764
+      ]
+    },
+    "C": {
+      "condition_label": "future publications",
+      "n_targets": 39,
+      "n_reps": 20,
+      "n_feasible": 7,
+      "target_inside_error": 0.15,
+      "cutoff_median": 0.85,
+      "cutoff_range": [
+        0.85,
+        0.875
+      ],
+      "calibration_half": {
+        "coverage": 0.002882400520403175,
+        "err_in": 0.12446779442782219,
+        "err_out": 0.3943609794459535
+      },
+      "evaluation_half": {
+        "coverage": 0.0026638109948676192,
+        "err_in": 0.24618406456901795,
+        "err_out": 0.4057892620515728
+      },
+      "optimism_err_in": 0.12171627014119576,
+      "optimism_ci": [
+        0.04756681724073028,
+        0.18875161039499996
+      ],
+      "held_out_gap_mean": 0.15960519748255483,
+      "held_out_gap_ci": [
+        0.11342918661909127,
+        0.21692917308518572
+      ]
+    }
+  },
+  "robustness_seeds": [
+    42,
+    43,
+    7,
+    2024,
+    12345
+  ],
+  "robustness_per_seed": {
+    "42": {
+      "A": {
+        "n_feasible": 20,
+        "optimism_err_in": -0.001648319743468181,
+        "eval_coverage": 0.9700890229872255
+      },
+      "B": {
+        "n_feasible": 13,
+        "optimism_err_in": 0.14020854985637768,
+        "eval_coverage": 0.022973882247868893
+      },
+      "C": {
+        "n_feasible": 7,
+        "optimism_err_in": 0.12171627014119576,
+        "eval_coverage": 0.0026638109948676192
+      }
+    },
+    "43": {
+      "A": {
+        "n_feasible": 20,
+        "optimism_err_in": -0.00013397209702376982,
+        "eval_coverage": 0.9731363075391283
+      },
+      "B": {
+        "n_feasible": 13,
+        "optimism_err_in": 0.07107803454059183,
+        "eval_coverage": 0.006796400635995266
+      },
+      "C": {
+        "n_feasible": 8,
+        "optimism_err_in": 0.1383610971245461,
+        "eval_coverage": 0.005088198229490333
+      }
+    },
+    "7": {
+      "A": {
+        "n_feasible": 20,
+        "optimism_err_in": 0.007623059796425716,
+        "eval_coverage": 0.9830522109107281
+      },
+      "B": {
+        "n_feasible": 14,
+        "optimism_err_in": 0.10324256762735103,
+        "eval_coverage": 0.009854099453193144
+      },
+      "C": {
+        "n_feasible": 9,
+        "optimism_err_in": 0.11858205722894082,
+        "eval_coverage": 0.0029852779603453386
+      }
+    },
+    "2024": {
+      "A": {
+        "n_feasible": 20,
+        "optimism_err_in": -0.0035521790792393607,
+        "eval_coverage": 0.9616545362770026
+      },
+      "B": {
+        "n_feasible": 12,
+        "optimism_err_in": 0.09413495186546288,
+        "eval_coverage": 0.013926083894422783
+      },
+      "C": {
+        "n_feasible": 5,
+        "optimism_err_in": 0.12567435362580553,
+        "eval_coverage": 0.003479628622293779
+      }
+    },
+    "12345": {
+      "A": {
+        "n_feasible": 20,
+        "optimism_err_in": 0.0005866018859187617,
+        "eval_coverage": 0.9710066149245383
+      },
+      "B": {
+        "n_feasible": 14,
+        "optimism_err_in": 0.12290517291761076,
+        "eval_coverage": 0.028775617569310647
+      },
+      "C": {
+        "n_feasible": 7,
+        "optimism_err_in": 0.12329757924506259,
+        "eval_coverage": 0.003906604233538784
+      }
+    }
+  },
+  "robustness_ranges": {
+    "A": {
+      "n_feasible_range": [
+        20,
+        20
+      ],
+      "optimism_range": [
+        -0.0035521790792393607,
+        0.007623059796425716
+      ],
+      "eval_coverage_range": [
+        0.9616545362770026,
+        0.9830522109107281
+      ]
+    },
+    "B": {
+      "n_feasible_range": [
+        12,
+        14
+      ],
+      "optimism_range": [
+        0.07107803454059183,
+        0.14020854985637768
+      ],
+      "eval_coverage_range": [
+        0.006796400635995266,
+        0.028775617569310647
+      ]
+    },
+    "C": {
+      "n_feasible_range": [
+        5,
+        9
+      ],
+      "optimism_range": [
+        0.11858205722894082,
+        0.1383610971245461
+      ],
+      "eval_coverage_range": [
+        0.0026638109948676192,
+        0.005088198229490333
+      ]
+    }
+  },
+  "verdict": "CALIBRATION-IS-CONDITION-DEPENDENT \u2014 under conventional validation the gate calibrates honestly, but under publication holdout and on future data a cutoff meeting the same promise is often unavailable and, where available, optimistic. Table 9's separation figures are optimistic for exactly the conditions that matter.",
+  "elapsed_s": 2.9
+}

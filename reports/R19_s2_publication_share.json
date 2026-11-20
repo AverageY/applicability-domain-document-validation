@@ -1,0 +1,126 @@
+{
+  "definition": "share of S2 test publications contributing at least one training compound (build_S2 doc_overlap_frac)",
+  "n_targets": 23,
+  "mean": 0.6596081185109112,
+  "median": 0.6615384615384615,
+  "min": 0.3780487804878049,
+  "max": 0.8833333333333333,
+  "per_target": {
+    "ACHE": {
+      "doc_overlap_frac": 0.5277777777777778,
+      "n_train": 1222,
+      "tau": 0.499993896484375
+    },
+    "BTK": {
+      "doc_overlap_frac": 0.6145833333333334,
+      "n_train": 505,
+      "tau": 0.613299560546875
+    },
+    "COX2": {
+      "doc_overlap_frac": 0.525,
+      "n_train": 918,
+      "tau": 0.4035217285156249
+    },
+    "DPP4": {
+      "doc_overlap_frac": 0.864406779661017,
+      "n_train": 846,
+      "tau": 0.575360107421875
+    },
+    "EGFR": {
+      "doc_overlap_frac": 0.3780487804878049,
+      "n_train": 860,
+      "tau": 0.473675537109375
+    },
+    "ERK2": {
+      "doc_overlap_frac": 0.8611111111111112,
+      "n_train": 634,
+      "tau": 0.6363708496093752
+    },
+    "FXA": {
+      "doc_overlap_frac": 0.5,
+      "n_train": 358,
+      "tau": 0.5128112792968751
+    },
+    "GSK3B": {
+      "doc_overlap_frac": 0.6595744680851063,
+      "n_train": 552,
+      "tau": 0.49153442382812507
+    },
+    "JAK1": {
+      "doc_overlap_frac": 0.7291666666666666,
+      "n_train": 813,
+      "tau": 0.558441162109375
+    },
+    "JAK2": {
+      "doc_overlap_frac": 0.8648648648648649,
+      "n_train": 1703,
+      "tau": 0.585101318359375
+    },
+    "JAK3": {
+      "doc_overlap_frac": 0.6666666666666666,
+      "n_train": 710,
+      "tau": 0.552203369140625
+    },
+    "KDR": {
+      "doc_overlap_frac": 0.55,
+      "n_train": 1032,
+      "tau": 0.422235107421875
+    },
+    "MAOA": {
+      "doc_overlap_frac": 0.5555555555555556,
+      "n_train": 613,
+      "tau": 0.400018310546875
+    },
+    "MAPK14": {
+      "doc_overlap_frac": 0.6615384615384615,
+      "n_train": 583,
+      "tau": 0.489569091796875
+    },
+    "MET": {
+      "doc_overlap_frac": 0.6714285714285714,
+      "n_train": 1024,
+      "tau": 0.5999694824218751
+    },
+    "MTOR": {
+      "doc_overlap_frac": 0.85,
+      "n_train": 931,
+      "tau": 0.6097961425781249
+    },
+    "PIK3CA": {
+      "doc_overlap_frac": 0.5352112676056338,
+      "n_train": 784,
+      "tau": 0.499993896484375
+    },
+    "PIK3CB": {
+      "doc_overlap_frac": 0.5918367346938775,
+      "n_train": 478,
+      "tau": 0.613299560546875
+    },
+    "PIK3CD": {
+      "doc_overlap_frac": 0.8833333333333333,
+      "n_train": 2268,
+      "tau": 0.689178466796875
+    },
+    "PIM1": {
+      "doc_overlap_frac": 0.7666666666666667,
+      "n_train": 376,
+      "tau": 0.485296630859375
+    },
+    "SRC": {
+      "doc_overlap_frac": 0.5416666666666666,
+      "n_train": 542,
+      "tau": 0.6363708496093752
+    },
+    "THROMBIN": {
+      "doc_overlap_frac": 0.6666666666666666,
+      "n_train": 358,
+      "tau": 0.657135009765625
+    },
+    "TYK2": {
+      "doc_overlap_frac": 0.7058823529411765,
+      "n_train": 585,
+      "tau": 0.635174560546875
+    }
+  },
+  "elapsed_s": 51.5
+}

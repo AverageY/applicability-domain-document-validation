@@ -1,0 +1,296 @@
+{
+  "ABL1": {
+    "class": "kinase",
+    "pinned": true,
+    "symbol": "ABL1",
+    "target_chembl_id": "CHEMBL1862"
+  },
+  "ACE": {
+    "class": "other",
+    "pref_name": "Angiotensin-converting enzyme",
+    "symbol": "ACE",
+    "target_chembl_id": "CHEMBL1808"
+  },
+  "ACHE": {
+    "class": "other",
+    "pref_name": "Acetylcholinesterase",
+    "symbol": "ACHE",
+    "target_chembl_id": "CHEMBL220"
+  },
+  "ADRB2": {
+    "class": "other",
+    "pref_name": "Beta-2 adrenergic receptor",
+    "symbol": "ADRB2",
+    "target_chembl_id": "CHEMBL210"
+  },
+  "AKT1": {
+    "class": "kinase",
+    "pref_name": "RAC-alpha serine/threonine-protein kinase",
+    "symbol": "AKT1",
+    "target_chembl_id": "CHEMBL4282"
+  },
+  "ALOX5": {
+    "class": "other",
+    "pref_name": "Polyunsaturated fatty acid 5-lipoxygenase",
+    "symbol": "ALOX5",
+    "target_chembl_id": "CHEMBL215"
+  },
+  "AR": {
+    "class": "other",
+    "error": "no response",
+    "symbol": "AR",
+    "target_chembl_id": null
+  },
+  "AURKA": {
+    "class": "kinase",
+    "pinned": true,
+    "symbol": "AURKA",
+    "target_chembl_id": "CHEMBL4722"
+  },
+  "BRAF": {
+    "class": "kinase",
+    "pref_name": "Serine/threonine-protein kinase B-raf",
+    "symbol": "BRAF",
+    "target_chembl_id": "CHEMBL5145"
+  },
+  "BTK": {
+    "class": "kinase",
+    "pinned": true,
+    "symbol": "BTK",
+    "target_chembl_id": "CHEMBL5251"
+  },
+  "CA2": {
+    "class": "other",
+    "pref_name": "Carbonic anhydrase 2",
+    "symbol": "CA2",
+    "target_chembl_id": "CHEMBL205"
+  },
+  "CDK2": {
+    "class": "kinase",
+    "pref_name": "Cyclin-dependent kinase 2",
+    "symbol": "CDK2",
+    "target_chembl_id": "CHEMBL301"
+  },
+  "CDK4": {
+    "class": "kinase",
+    "pref_name": "Cyclin-dependent kinase 4",
+    "symbol": "CDK4",
+    "target_chembl_id": "CHEMBL331"
+  },
+  "CDK9": {
+    "class": "kinase",
+    "pref_name": "Cyclin-dependent kinase 9",
+    "symbol": "CDK9",
+    "target_chembl_id": "CHEMBL3116"
+  },
+  "CHK1": {
+    "class": "kinase",
+    "pref_name": "Serine/threonine-protein kinase Chk1",
+    "symbol": "CHEK1",
+    "target_chembl_id": "CHEMBL4630"
+  },
+  "CK2A1": {
+    "class": "kinase",
+    "pref_name": "Casein kinase II subunit alpha",
+    "symbol": "CSNK2A1",
+    "target_chembl_id": "CHEMBL3629"
+  },
+  "COX2": {
+    "class": "other",
+    "pref_name": "Prostaglandin G/H synthase 2",
+    "symbol": "PTGS2",
+    "target_chembl_id": "CHEMBL230"
+  },
+  "DPP4": {
+    "class": "other",
+    "pref_name": "Dipeptidyl peptidase 4",
+    "symbol": "DPP4",
+    "target_chembl_id": "CHEMBL284"
+  },
+  "EGFR": {
+    "class": "kinase",
+    "pinned": true,
+    "symbol": "EGFR",
+    "target_chembl_id": "CHEMBL203"
+  },
+  "ERALPHA": {
+    "class": "other",
+    "pref_name": "Estrogen receptor",
+    "symbol": "ESR1",
+    "target_chembl_id": "CHEMBL206"
+  },
+  "ERK1": {
+    "class": "kinase",
+    "pref_name": "Mitogen-activated protein kinase 3",
+    "symbol": "MAPK3",
+    "target_chembl_id": "CHEMBL3385"
+  },
+  "ERK2": {
+    "class": "kinase",
+    "pref_name": "Mitogen-activated protein kinase 1",
+    "symbol": "MAPK1",
+    "target_chembl_id": "CHEMBL4040"
+  },
+  "FGFR1": {
+    "class": "kinase",
+    "pref_name": "Fibroblast growth factor receptor 1",
+    "symbol": "FGFR1",
+    "target_chembl_id": "CHEMBL3650"
+  },
+  "FXA": {
+    "class": "other",
+    "pref_name": "Coagulation factor X",
+    "symbol": "F10",
+    "target_chembl_id": "CHEMBL244"
+  },
+  "GR": {
+    "class": "other",
+    "pref_name": "Glucocorticoid receptor",
+    "symbol": "NR3C1",
+    "target_chembl_id": "CHEMBL2034"
+  },
+  "GSK3B": {
+    "class": "kinase",
+    "pref_name": "Glycogen synthase kinase-3 beta",
+    "symbol": "GSK3B",
+    "target_chembl_id": "CHEMBL262"
+  },
+  "HMGCR": {
+    "class": "other",
+    "pref_name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase",
+    "symbol": "HMGCR",
+    "target_chembl_id": "CHEMBL402"
+  },
+  "IGF1R": {
+    "class": "kinase",
+    "pref_name": "Insulin-like growth factor 1 receptor",
+    "symbol": "IGF1R",
+    "target_chembl_id": "CHEMBL1957"
+  },
+  "JAK1": {
+    "class": "kinase",
+    "pref_name": "Tyrosine-protein kinase JAK1",
+    "symbol": "JAK1",
+    "target_chembl_id": "CHEMBL2835"
+  },
+  "JAK2": {
+    "class": "kinase",
+    "pref_name": "Tyrosine-protein kinase JAK2",
+    "symbol": "JAK2",
+    "target_chembl_id": "CHEMBL2971"
+  },
+  "JAK3": {
+    "class": "kinase",
+    "pinned": true,
+    "symbol": "JAK3",
+    "target_chembl_id": "CHEMBL2148"
+  },
+  "KDR": {
+    "class": "kinase",
+    "pref_name": "Vascular endothelial growth factor receptor 2",
+    "symbol": "KDR",
+    "target_chembl_id": "CHEMBL279"
+  },
+  "LCK": {
+    "class": "kinase",
+    "pref_name": "Tyrosine-protein kinase Lck",
+    "symbol": "LCK",
+    "target_chembl_id": "CHEMBL258"
+  },
+  "MAOA": {
+    "class": "other",
+    "pref_name": "Amine oxidase [flavin-containing] A",
+    "symbol": "MAOA",
+    "target_chembl_id": "CHEMBL1951"
+  },
+  "MAPK14": {
+    "class": "kinase",
+    "pinned": true,
+    "symbol": "MAPK14",
+    "target_chembl_id": "CHEMBL260"
+  },
+  "MET": {
+    "class": "kinase",
+    "pref_name": "Hepatocyte growth factor receptor",
+    "symbol": "MET",
+    "target_chembl_id": "CHEMBL3717"
+  },
+  "MTOR": {
+    "class": "kinase",
+    "pref_name": "Serine/threonine-protein kinase mTOR",
+    "symbol": "MTOR",
+    "target_chembl_id": "CHEMBL2842"
+  },
+  "PDE5A": {
+    "class": "other",
+    "pref_name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "symbol": "PDE5A",
+    "target_chembl_id": "CHEMBL1827"
+  },
+  "PIK3CA": {
+    "class": "kinase",
+    "pinned": true,
+    "symbol": "PIK3CA",
+    "target_chembl_id": "CHEMBL4005"
+  },
+  "PIK3CB": {
+    "class": "kinase",
+    "pref_name": "Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit beta isoform",
+    "symbol": "PIK3CB",
+    "target_chembl_id": "CHEMBL3145"
+  },
+  "PIK3CD": {
+    "class": "kinase",
+    "pref_name": "Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform",
+    "symbol": "PIK3CD",
+    "target_chembl_id": "CHEMBL3130"
+  },
+  "PIM1": {
+    "class": "kinase",
+    "pref_name": "Serine/threonine-protein kinase pim-1",
+    "symbol": "PIM1",
+    "target_chembl_id": "CHEMBL2147"
+  },
+  "PLK1": {
+    "class": "kinase",
+    "pref_name": "Serine/threonine-protein kinase PLK1",
+    "symbol": "PLK1",
+    "target_chembl_id": "CHEMBL3024"
+  },
+  "PPARG": {
+    "class": "other",
+    "pref_name": "Peroxisome proliferator-activated receptor gamma",
+    "symbol": "PPARG",
+    "target_chembl_id": "CHEMBL235"
+  },
+  "ROCK1": {
+    "class": "kinase",
+    "pref_name": "Rho-associated protein kinase 1",
+    "symbol": "ROCK1",
+    "target_chembl_id": "CHEMBL3231"
+  },
+  "SRC": {
+    "class": "kinase",
+    "pref_name": "Proto-oncogene tyrosine-protein kinase Src",
+    "symbol": "SRC",
+    "target_chembl_id": "CHEMBL267"
+  },
+  "SYK": {
+    "class": "kinase",
+    "pref_name": "Tyrosine-protein kinase SYK",
+    "symbol": "SYK",
+    "target_chembl_id": "CHEMBL2599"
+  },
+  "THROMBIN": {
+    "class": "other",
+    "pinned": true,
+    "symbol": "F2",
+    "target_chembl_id": "CHEMBL204"
+  },
+  "TYK2": {
+    "class": "kinase",
+    "pref_name": "Non-receptor tyrosine-protein kinase TYK2",
+    "symbol": "TYK2",
+    "target_chembl_id": "CHEMBL3553"
+  }
+}

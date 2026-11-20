@@ -1,0 +1,14 @@
+{
+  "n_targets": 39,
+  "pooled": {
+    "standin_rate": 0.13093214929278818,
+    "auc_full_on_standin": 0.6297663291084548,
+    "auc_ownrem_on_standin": 0.6279667177898193,
+    "auc_full_on_rest": 0.6624905540856842,
+    "auc_ownrem_on_rest": 0.5637739743986092
+  },
+  "gap_recovery_standin": 0.9727300029443108,
+  "tol": 0.02,
+  "definition": "per-compound own publication; \u00b10.02 stand-in",
+  "elapsed_s": 53.6
+}

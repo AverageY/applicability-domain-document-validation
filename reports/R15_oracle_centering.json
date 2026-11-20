@@ -1,0 +1,34 @@
+{
+  "definition": "oracle within-publication centering of BOTH labels and predictions; equal-weight target means; publications with at least 5 test compounds",
+  "model": "lgbm",
+  "err_threshold_log": 1.0,
+  "min_per_doc": 5,
+  "cells": {
+    "unseen_same": {
+      "n_targets": 39,
+      "compound_pooled": {
+        "auc_raw": 0.5377537974076222,
+        "auc_centered": 0.5760373761167839,
+        "n_compounds": 13372
+      },
+      "auc_raw": 0.5652675144925083,
+      "auc_centered": 0.5360229617873472,
+      "r2_raw": -0.28428925223529494,
+      "r2_centered": -0.13625474756542483
+    },
+    "unseen_future": {
+      "n_targets": 39,
+      "compound_pooled": {
+        "auc_raw": 0.5286018954672094,
+        "auc_centered": 0.47625331665132875,
+        "n_compounds": 20145
+      },
+      "auc_raw": 0.4826184138119332,
+      "auc_centered": 0.5074884234387543,
+      "r2_raw": -0.4554218743759142,
+      "r2_centered": -0.12246083766161985
+    }
+  },
+  "n_skipped_misaligned": 0,
+  "reading": "R2 is the positive control. R2 improving with AUC flat means publication offsets are real but are not what breaks the AD."
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this archive."
+title: "Why Applicability Domains Pass Conventional Validation: Close-Neighbour Provenance"
+authors:
+  - family-names: Kumar
+    given-names: Yash
+    email: codingismycupofcoffee@gmail.com
+    orcid: "https://orcid.org/0009-0000-9603-9118"
+  - family-names: Anjani
+    given-names: Chaganti
+    email: chagantianjaniredy@gmail.com
+    orcid: "https://orcid.org/0009-0007-2096-5685"
+type: software
+license: MIT
+version: 1.0.0
+date-released: "2026-11-21"
+repository-url: "https://github.com/AverageY/applicability-domain-document-validation"

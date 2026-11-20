@@ -1,0 +1,82 @@
+{
+  "definition": "single-factor counterfactuals on the binned A->B AD AUC drop; shares are NOT a partition and need not sum to 1",
+  "edges": [
+    0.0,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "bins": [
+    "below 0.5",
+    "0.5\u20130.6",
+    "0.6\u20130.7",
+    "0.7\u20130.8",
+    "0.8\u20130.9",
+    "0.9\u20131.0"
+  ],
+  "binned_auc": {
+    "A": 0.666814731156978,
+    "B": 0.5572283238427965,
+    "drop": 0.10958640731418146
+  },
+  "counterfactual": {
+    "range_restriction": {
+      "description": "A's error curve applied to B's similarity distribution",
+      "auc": 0.6030692190971035,
+      "share_of_drop": 0.5816917774949741
+    },
+    "error_floor_elevation": {
+      "description": "B's error curve applied to A's similarity distribution",
+      "auc": 0.6050194191784952,
+      "share_of_drop": 0.5638957740563313
+    }
+  },
+  "within_bin_error_ratio_B_over_A": {
+    "below 0.5": 1.1200588280585713,
+    "0.5\u20130.6": 1.7059578469203343,
+    "0.6\u20130.7": 1.3319559215825028,
+    "0.7\u20130.8": 1.8525854758412899,
+    "0.8\u20130.9": 2.602984447246742,
+    "0.9\u20131.0": 2.055121527777778
+  },
+  "n_by_bin": {
+    "A": [
+      1241,
+      1191,
+      2694,
+      4861,
+      2477,
+      947
+    ],
+    "B": [
+      8121,
+      2776,
+      2015,
+      903,
+      244,
+      36
+    ]
+  },
+  "error_rate_by_bin": {
+    "A": [
+      0.3569701853344077,
+      0.24769101595298068,
+      0.19784706755753526,
+      0.11417403826373174,
+      0.07872426322163908,
+      0.0675818373812038
+    ],
+    "B": [
+      0.39982760743750767,
+      0.42255043227665706,
+      0.26352357320099257,
+      0.2115171650055371,
+      0.20491803278688525,
+      0.1388888888888889
+    ]
+  },
+  "note": "shares sum to 115% because the two factors interact: the error floor rises most in exactly the high-similarity bins that publication holdout empties"
+}

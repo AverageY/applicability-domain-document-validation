@@ -1,0 +1,30 @@
+{
+  "n_targets": 39,
+  "pooled": {
+    "share_own07": 0.5544312053499394,
+    "share_other07": 0.09033642076516785,
+    "share_any07": 0.5782019097392354,
+    "share_both07": 0.0665657163758717,
+    "share_own06": 0.7494218048765875,
+    "share_other06": 0.23566639688763716,
+    "share_any06": 0.7860039993796951,
+    "auc_same_cs": 0.5954509674196012,
+    "auc_other_cs": 0.5231830167683874,
+    "within_band": 0.4538432135104372,
+    "sub_n": 105.0,
+    "sub_share": 0.2655866567123488,
+    "sub_err": 0.13462959580517023,
+    "rest_err": 0.17675110850651007,
+    "sub_med_own": 0.7386779250467524
+  },
+  "pooled_rates": {
+    "sub_err_pooled": 0.12352941176470589,
+    "rest_err_pooled": 0.16695727986050568,
+    "overall_err_pooled": 0.1547936607563157,
+    "share_sub_pooled": 0.2800878707045348,
+    "n_total": 12746
+  },
+  "sub_n_total": 3570,
+  "definition": "per-compound own/other publications; condition A; capped matched training",
+  "elapsed_s": 491.2
+}

@@ -1,0 +1,99 @@
+{
+  "definition": "Table 2: change in equal-weight / size-weighted / compound-pooled AD AUC between conditions, positive meaning condition A is higher",
+  "sources": {
+    "points_and_target_intervals": "reports/manuscript_audit.json",
+    "publication_intervals": "reports/E7a_dBC.json"
+  },
+  "n_cells": 9,
+  "n_publication_intervals": 5,
+  "n_target_intervals": 4,
+  "cells": {
+    "A->B|equal": {
+      "delta": 0.09564751114752378,
+      "ci": [
+        0.06345833757160257,
+        0.1378438065165444
+      ],
+      "ci_unit": "publication",
+      "ci_source": "E7a_dBC.json",
+      "bootstrap_mean": 0.10151597994848388
+    },
+    "A->B|nweighted": {
+      "delta": 0.09780526275415435,
+      "ci": [
+        0.03701595806539526,
+        0.15971897586129558
+      ],
+      "ci_unit": "target",
+      "ci_source": "manuscript_audit.json"
+    },
+    "A->B|compound": {
+      "delta": 0.1372645040486995,
+      "ci": [
+        0.0633295089258143,
+        0.22129631025778004
+      ],
+      "ci_unit": "publication",
+      "ci_source": "E7a_dBC.json",
+      "bootstrap_mean": 0.13829182770927065
+    },
+    "B->C|equal": {
+      "delta": 0.07379463863963978,
+      "ci": [
+        0.01919194148497559,
+        0.12767212835688957
+      ],
+      "ci_unit": "target",
+      "ci_source": "manuscript_audit.json"
+    },
+    "B->C|nweighted": {
+      "delta": 0.04430409753712217,
+      "ci": [
+        -0.02138535710408925,
+        0.1086114783123672
+      ],
+      "ci_unit": "target",
+      "ci_source": "manuscript_audit.json"
+    },
+    "B->C|compound": {
+      "delta": 0.009719536198062428,
+      "ci": [
+        -0.07642377956278008,
+        0.08125480277576592
+      ],
+      "ci_unit": "publication",
+      "ci_source": "E7a_dBC.json",
+      "bootstrap_mean": 0.007031274829449405
+    },
+    "A->C|equal": {
+      "delta": 0.16944214978716354,
+      "ci": [
+        0.12254453679070254,
+        0.1919551687884767
+      ],
+      "ci_unit": "publication",
+      "ci_source": "E7a_dBC.json",
+      "bootstrap_mean": 0.15693623805080636
+    },
+    "A->C|nweighted": {
+      "delta": 0.14210936029127652,
+      "ci": [
+        0.10624900786814784,
+        0.18098540337282765
+      ],
+      "ci_unit": "target",
+      "ci_source": "manuscript_audit.json"
+    },
+    "A->C|compound": {
+      "delta": 0.14698404024676193,
+      "ci": [
+        0.1084493252251789,
+        0.18059825217772532
+      ],
+      "ci_unit": "publication",
+      "ci_source": "E7a_dBC.json",
+      "bootstrap_mean": 0.14532310253872002
+    }
+  },
+  "elapsed_s": 0.0
+}

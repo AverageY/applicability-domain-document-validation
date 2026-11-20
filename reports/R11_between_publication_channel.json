@@ -1,0 +1,104 @@
+{
+  "definition": "mean AUC of E7's document-block permutation null, by condition: the AD skill carried by between-publication structure alone (within-publication score-error structure destroyed, publication membership preserved)",
+  "source_artifact": "reports/E7_permutation_null.json",
+  "n_targets": 39,
+  "targets": [
+    "ABL1",
+    "ACHE",
+    "AKT1",
+    "ALOX5",
+    "AURKA",
+    "BRAF",
+    "BTK",
+    "CDK4",
+    "CDK9",
+    "CHK1",
+    "COX2",
+    "DPP4",
+    "EGFR",
+    "ERALPHA",
+    "ERK2",
+    "FGFR1",
+    "FXA",
+    "GR",
+    "GSK3B",
+    "IGF1R",
+    "JAK1",
+    "JAK2",
+    "JAK3",
+    "KDR",
+    "LCK",
+    "MAOA",
+    "MAPK14",
+    "MET",
+    "MTOR",
+    "PDE5A",
+    "PIK3CA",
+    "PIK3CB",
+    "PIK3CD",
+    "PIM1",
+    "ROCK1",
+    "SRC",
+    "SYK",
+    "THROMBIN",
+    "TYK2"
+  ],
+  "n_boot": 10000,
+  "seed": 42,
+  "levels": {
+    "A": {
+      "condition_label": "publications seen (conventional)",
+      "null_mean": 0.62426974787416,
+      "null_sd_across_targets": 0.07036104598208595,
+      "observed_mean": 0.6639226775967261,
+      "null_margin_over_chance": 0.12426974787416001,
+      "observed_margin_over_chance": 0.16392267759672607
+    },
+    "B": {
+      "condition_label": "publications withheld",
+      "null_mean": 0.5550019227684719,
+      "null_sd_across_targets": 0.11197224728963957,
+      "observed_mean": 0.5682751664492023,
+      "null_margin_over_chance": 0.055001922768471934,
+      "observed_margin_over_chance": 0.06827516644920228
+    },
+    "C": {
+      "condition_label": "future publications",
+      "null_mean": 0.4910965171043812,
+      "null_sd_across_targets": 0.09404040460386019,
+      "observed_mean": 0.4944805278095625,
+      "null_margin_over_chance": -0.00890348289561882,
+      "observed_margin_over_chance": -0.005519472190437524
+    }
+  },
+  "paired": {
+    "A_minus_B": {
+      "null_delta": 0.06926782510568788,
+      "null_ci": [
+        0.03287702201734809,
+        0.10747500797491086
+      ],
+      "observed_delta": 0.09564751114752378,
+      "observed_ci": [
+        0.0527030589226238,
+        0.13937093190681685
+      ],
+      "explained_fraction": 0.7241989286982211
+    },
+    "A_minus_C": {
+      "null_delta": 0.13317323076977872,
+      "null_ci": [
+        0.09882187048931343,
+        0.16863683414690622
+      ],
+      "observed_delta": 0.16944214978716354,
+      "observed_ci": [
+        0.13017566615171977,
+        0.21136459218868558
+      ],
+      "explained_fraction": 0.7859510218505711
+    }
+  },
+  "verdict": "CHANNEL-COLLAPSES \u2014 the between-publication component of the AD signal falls from 0.624 to 0.555 to 0.491 across the three conditions (paired A\u2192B +0.069 [+0.033, +0.107]). Holding out publications removes the between-publication signal itself, not merely the within-publication one \u2014 an independent corroboration of section 3.4 from a different construction.",
+  "elapsed_s": 0.1
+}

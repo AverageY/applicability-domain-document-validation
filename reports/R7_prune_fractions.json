@@ -1,0 +1,328 @@
+{
+  "pooled": {
+    "n_targets": 39,
+    "B_test_before_prune": 16760,
+    "B_test_after_prune": 14095,
+    "C_test_before_prune": 25195,
+    "C_test_after_prune": 22389,
+    "B_pruned_fraction": 0.1590095465393795,
+    "C_pruned_fraction": 0.11137130383012506,
+    "B_target_mean_pruned_fraction": 0.150919836141181,
+    "C_target_mean_pruned_fraction": 0.09626929086511914
+  },
+  "per_target": {
+    "ABL1": {
+      "B_test_before_prune": 85,
+      "B_test_after_prune": 69,
+      "B_docs_before_prune": 22,
+      "B_docs_after_prune": 20,
+      "C_test_before_prune": 403,
+      "C_test_after_prune": 392
+    },
+    "ACHE": {
+      "B_test_before_prune": 545,
+      "B_test_after_prune": 488,
+      "B_docs_before_prune": 54,
+      "B_docs_after_prune": 52,
+      "C_test_before_prune": 1148,
+      "C_test_after_prune": 1030
+    },
+    "AKT1": {
+      "B_test_before_prune": 357,
+      "B_test_after_prune": 347,
+      "B_docs_before_prune": 15,
+      "B_docs_after_prune": 15,
+      "C_test_before_prune": 41,
+      "C_test_after_prune": 38
+    },
+    "ALOX5": {
+      "B_test_before_prune": 155,
+      "B_test_after_prune": 143,
+      "B_docs_before_prune": 12,
+      "B_docs_after_prune": 11,
+      "C_test_before_prune": 160,
+      "C_test_after_prune": 144
+    },
+    "AURKA": {
+      "B_test_before_prune": 664,
+      "B_test_after_prune": 663,
+      "B_docs_before_prune": 6,
+      "B_docs_after_prune": 6,
+      "C_test_before_prune": 139,
+      "C_test_after_prune": 136
+    },
+    "BRAF": {
+      "B_test_before_prune": 235,
+      "B_test_after_prune": 235,
+      "B_docs_before_prune": 21,
+      "B_docs_after_prune": 21,
+      "C_test_before_prune": 170,
+      "C_test_after_prune": 132
+    },
+    "BTK": {
+      "B_test_before_prune": 607,
+      "B_test_after_prune": 457,
+      "B_docs_before_prune": 25,
+      "B_docs_after_prune": 22,
+      "C_test_before_prune": 3112,
+      "C_test_after_prune": 2886
+    },
+    "CDK4": {
+      "B_test_before_prune": 207,
+      "B_test_after_prune": 201,
+      "B_docs_before_prune": 17,
+      "B_docs_after_prune": 15,
+      "C_test_before_prune": 374,
+      "C_test_after_prune": 368
+    },
+    "CDK9": {
+      "B_test_before_prune": 395,
+      "B_test_after_prune": 394,
+      "B_docs_before_prune": 15,
+      "B_docs_after_prune": 15,
+      "C_test_before_prune": 476,
+      "C_test_after_prune": 441
+    },
+    "CHK1": {
+      "B_test_before_prune": 150,
+      "B_test_after_prune": 133,
+      "B_docs_before_prune": 14,
+      "B_docs_after_prune": 14,
+      "C_test_before_prune": 213,
+      "C_test_after_prune": 213
+    },
+    "COX2": {
+      "B_test_before_prune": 339,
+      "B_test_after_prune": 212,
+      "B_docs_before_prune": 32,
+      "B_docs_after_prune": 26,
+      "C_test_before_prune": 807,
+      "C_test_after_prune": 724
+    },
+    "DPP4": {
+      "B_test_before_prune": 359,
+      "B_test_after_prune": 270,
+      "B_docs_before_prune": 22,
+      "B_docs_after_prune": 19,
+      "C_test_before_prune": 326,
+      "C_test_after_prune": 274
+    },
+    "EGFR": {
+      "B_test_before_prune": 594,
+      "B_test_after_prune": 505,
+      "B_docs_before_prune": 70,
+      "B_docs_after_prune": 63,
+      "C_test_before_prune": 2064,
+      "C_test_after_prune": 1885
+    },
+    "ERALPHA": {
+      "B_test_before_prune": 190,
+      "B_test_after_prune": 174,
+      "B_docs_before_prune": 22,
+      "B_docs_after_prune": 21,
+      "C_test_before_prune": 203,
+      "C_test_after_prune": 174
+    },
+    "ERK2": {
+      "B_test_before_prune": 766,
+      "B_test_after_prune": 573,
+      "B_docs_before_prune": 12,
+      "B_docs_after_prune": 11,
+      "C_test_before_prune": 252,
+      "C_test_after_prune": 224
+    },
+    "FGFR1": {
+      "B_test_before_prune": 511,
+      "B_test_after_prune": 477,
+      "B_docs_before_prune": 32,
+      "B_docs_after_prune": 31,
+      "C_test_before_prune": 529,
+      "C_test_after_prune": 463
+    },
+    "FXA": {
+      "B_test_before_prune": 244,
+      "B_test_after_prune": 204,
+      "B_docs_before_prune": 15,
+      "B_docs_after_prune": 15,
+      "C_test_before_prune": 150,
+      "C_test_after_prune": 146
+    },
+    "GR": {
+      "B_test_before_prune": 182,
+      "B_test_after_prune": 159,
+      "B_docs_before_prune": 12,
+      "B_docs_after_prune": 12,
+      "C_test_before_prune": 40,
+      "C_test_after_prune": 40
+    },
+    "GSK3B": {
+      "B_test_before_prune": 276,
+      "B_test_after_prune": 245,
+      "B_docs_before_prune": 33,
+      "B_docs_after_prune": 30,
+      "C_test_before_prune": 541,
+      "C_test_after_prune": 496
+    },
+    "IGF1R": {
+      "B_test_before_prune": 174,
+      "B_test_after_prune": 127,
+      "B_docs_before_prune": 24,
+      "B_docs_after_prune": 23,
+      "C_test_before_prune": 39,
+      "C_test_after_prune": 36
+    },
+    "JAK1": {
+      "B_test_before_prune": 910,
+      "B_test_after_prune": 817,
+      "B_docs_before_prune": 14,
+      "B_docs_after_prune": 11,
+      "C_test_before_prune": 1778,
+      "C_test_after_prune": 1467
+    },
+    "JAK2": {
+      "B_test_before_prune": 1153,
+      "B_test_after_prune": 861,
+      "B_docs_before_prune": 19,
+      "B_docs_after_prune": 19,
+      "C_test_before_prune": 1732,
+      "C_test_after_prune": 1414
+    },
+    "JAK3": {
+      "B_test_before_prune": 599,
+      "B_test_after_prune": 535,
+      "B_docs_before_prune": 23,
+      "B_docs_after_prune": 23,
+      "C_test_before_prune": 1620,
+      "C_test_after_prune": 1299
+    },
+    "KDR": {
+      "B_test_before_prune": 987,
+      "B_test_after_prune": 891,
+      "B_docs_before_prune": 81,
+      "B_docs_after_prune": 73,
+      "C_test_before_prune": 1125,
+      "C_test_after_prune": 1008
+    },
+    "LCK": {
+      "B_test_before_prune": 144,
+      "B_test_after_prune": 137,
+      "B_docs_before_prune": 25,
+      "B_docs_after_prune": 24,
+      "C_test_before_prune": 137,
+      "C_test_after_prune": 135
+    },
+    "MAOA": {
+      "B_test_before_prune": 224,
+      "B_test_after_prune": 140,
+      "B_docs_before_prune": 29,
+      "B_docs_after_prune": 27,
+      "C_test_before_prune": 457,
+      "C_test_after_prune": 360
+    },
+    "MAPK14": {
+      "B_test_before_prune": 432,
+      "B_test_after_prune": 339,
+      "B_docs_before_prune": 34,
+      "B_docs_after_prune": 31,
+      "C_test_before_prune": 414,
+      "C_test_after_prune": 325
+    },
+    "MET": {
+      "B_test_before_prune": 681,
+      "B_test_after_prune": 526,
+      "B_docs_before_prune": 18,
+      "B_docs_after_prune": 18,
+      "C_test_before_prune": 678,
+      "C_test_after_prune": 597
+    },
+    "MTOR": {
+      "B_test_before_prune": 476,
+      "B_test_after_prune": 440,
+      "B_docs_before_prune": 3,
+      "B_docs_after_prune": 3,
+      "C_test_before_prune": 485,
+      "C_test_after_prune": 464
+    },
+    "PDE5A": {
+      "B_test_before_prune": 151,
+      "B_test_after_prune": 147,
+      "B_docs_before_prune": 13,
+      "B_docs_after_prune": 13,
+      "C_test_before_prune": 225,
+      "C_test_after_prune": 198
+    },
+    "PIK3CA": {
+      "B_test_before_prune": 689,
+      "B_test_after_prune": 620,
+      "B_docs_before_prune": 26,
+      "B_docs_after_prune": 24,
+      "C_test_before_prune": 1292,
+      "C_test_after_prune": 1236
+    },
+    "PIK3CB": {
+      "B_test_before_prune": 194,
+      "B_test_after_prune": 173,
+      "B_docs_before_prune": 19,
+      "B_docs_after_prune": 18,
+      "C_test_before_prune": 356,
+      "C_test_after_prune": 323
+    },
+    "PIK3CD": {
+      "B_test_before_prune": 883,
+      "B_test_after_prune": 553,
+      "B_docs_before_prune": 13,
+      "B_docs_after_prune": 12,
+      "C_test_before_prune": 1259,
+      "C_test_after_prune": 1127
+    },
+    "PIM1": {
+      "B_test_before_prune": 205,
+      "B_test_after_prune": 177,
+      "B_docs_before_prune": 10,
+      "B_docs_after_prune": 10,
+      "C_test_before_prune": 193,
+      "C_test_after_prune": 170
+    },
+    "ROCK1": {
+      "B_test_before_prune": 136,
+      "B_test_after_prune": 125,
+      "B_docs_before_prune": 12,
+      "B_docs_after_prune": 11,
+      "C_test_before_prune": 460,
+      "C_test_after_prune": 436
+    },
+    "SRC": {
+      "B_test_before_prune": 344,
+      "B_test_after_prune": 253,
+      "B_docs_before_prune": 47,
+      "B_docs_after_prune": 45,
+      "C_test_before_prune": 117,
+      "C_test_after_prune": 105
+    },
+    "SYK": {
+      "B_test_before_prune": 948,
+      "B_test_after_prune": 928,
+      "B_docs_before_prune": 16,
+      "B_docs_after_prune": 15,
+      "C_test_before_prune": 221,
+      "C_test_after_prune": 204
+    },
+    "THROMBIN": {
+      "B_test_before_prune": 184,
+      "B_test_after_prune": 155,
+      "B_docs_before_prune": 18,
+      "B_docs_after_prune": 17,
+      "C_test_before_prune": 253,
+      "C_test_after_prune": 252
+    },
+    "TYK2": {
+      "B_test_before_prune": 385,
+      "B_test_after_prune": 202,
+      "B_docs_before_prune": 12,
+      "B_docs_after_prune": 12,
+      "C_test_before_prune": 1206,
+      "C_test_after_prune": 1027
+    }
+  },
+  "elapsed_s": 333.2
+}

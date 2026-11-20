@@ -1,0 +1,67 @@
+{
+  "definition": "per-compound own/other publications; equal-weight target means",
+  "pooled_definition": "per-compound, pooled over all test compounds",
+  "n_targets": 39,
+  "thresholds": {
+    "0.6": {
+      "target_mean": {
+        "A": {
+          "own_paper": 0.7494218048765875,
+          "other_paper": 0.23566639688763716
+        },
+        "B": {
+          "own_paper": 0.0,
+          "other_paper": 0.21320606132938238
+        },
+        "C": {
+          "own_paper": 0.0,
+          "other_paper": 0.10152339925668571
+        }
+      },
+      "pooled": {
+        "A": {
+          "own_paper": 0.7842815599135038,
+          "other_paper": 0.26754157035269555
+        },
+        "B": {
+          "own_paper": 0.0,
+          "other_paper": 0.22688896771904932
+        },
+        "C": {
+          "own_paper": 0.0,
+          "other_paper": 0.12483809013354773
+        }
+      }
+    },
+    "0.7": {
+      "target_mean": {
+        "A": {
+          "own_paper": 0.5544312053499394,
+          "other_paper": 0.09033642076516785
+        },
+        "B": {
+          "own_paper": 0.0,
+          "other_paper": 0.07929303448239261
+        },
+        "C": {
+          "own_paper": 0.0,
+          "other_paper": 0.03345821918263437
+        }
+      },
+      "pooled": {
+        "A": {
+          "own_paper": 0.5938408768921035,
+          "other_paper": 0.09947058384907911
+        },
+        "B": {
+          "own_paper": 0.0,
+          "other_paper": 0.08393047179851011
+        },
+        "C": {
+          "own_paper": 0.0,
+          "other_paper": 0.04448613158247353
+        }
+      }
+    }
+  }
+}

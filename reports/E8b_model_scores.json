@@ -1,0 +1,185 @@
+{
+  "targets": [
+    "BTK",
+    "EGFR",
+    "PIK3CA",
+    "JAK3",
+    "SYK",
+    "MAPK14"
+  ],
+  "per_target": {
+    "BTK": {
+      "A": {
+        "rf_variance": 0.7787454569928658,
+        "lgb_bag_variance": 0.6501951810472474,
+        "conformal_width": 0.5050747072284292,
+        "ad_max_tanimoto": 0.6644770494009961
+      },
+      "B": {
+        "rf_variance": 0.5539170506912442,
+        "lgb_bag_variance": 0.5337557603686636,
+        "conformal_width": 0.43158602150537634,
+        "ad_max_tanimoto": 0.6149673579109063
+      },
+      "C": {
+        "rf_variance": 0.5531016190040735,
+        "lgb_bag_variance": 0.5545455253969573,
+        "conformal_width": 0.49723350860420645,
+        "ad_max_tanimoto": 0.5933301812286973
+      }
+    },
+    "EGFR": {
+      "A": {
+        "rf_variance": 0.7534249944658977,
+        "lgb_bag_variance": 0.6492608898836609,
+        "conformal_width": 0.4989792655631257,
+        "ad_max_tanimoto": 0.6541923899943429
+      },
+      "B": {
+        "rf_variance": 0.6568105859081917,
+        "lgb_bag_variance": 0.5866414296432712,
+        "conformal_width": 0.5065394584271196,
+        "ad_max_tanimoto": 0.577475956619603
+      },
+      "C": {
+        "rf_variance": 0.6485527199300514,
+        "lgb_bag_variance": 0.5824819210758952,
+        "conformal_width": 0.49212111550705523,
+        "ad_max_tanimoto": 0.5626542807317556
+      }
+    },
+    "PIK3CA": {
+      "A": {
+        "rf_variance": 0.7959573886916144,
+        "lgb_bag_variance": 0.7291268323773104,
+        "conformal_width": 0.4865473914231084,
+        "ad_max_tanimoto": 0.7397568970226713
+      },
+      "B": {
+        "rf_variance": 0.5868410326086957,
+        "lgb_bag_variance": 0.566351902173913,
+        "conformal_width": 0.4995380434782608,
+        "ad_max_tanimoto": 0.5063858695652174
+      },
+      "C": {
+        "rf_variance": 0.5560901377274963,
+        "lgb_bag_variance": 0.5007839399901624,
+        "conformal_width": 0.5,
+        "ad_max_tanimoto": 0.5414612026561731
+      }
+    },
+    "JAK3": {
+      "A": {
+        "rf_variance": 0.7764497407354551,
+        "lgb_bag_variance": 0.6910827267970124,
+        "conformal_width": 0.5164835164835164,
+        "ad_max_tanimoto": 0.7344560201703059
+      },
+      "B": {
+        "rf_variance": 0.7168845500848896,
+        "lgb_bag_variance": 0.5678862478777589,
+        "conformal_width": 0.5442105263157895,
+        "ad_max_tanimoto": 0.4606876061120543
+      },
+      "C": {
+        "rf_variance": 0.5206807056344943,
+        "lgb_bag_variance": 0.4578080239469583,
+        "conformal_width": 0.4978896266390844,
+        "ad_max_tanimoto": 0.4161427475130722
+      }
+    },
+    "SYK": {
+      "A": {
+        "rf_variance": 0.7984619140625,
+        "lgb_bag_variance": 0.7755126953125,
+        "conformal_width": 0.5055629185267857,
+        "ad_max_tanimoto": 0.7281668526785714
+      },
+      "B": {
+        "rf_variance": 0.4032508630609897,
+        "lgb_bag_variance": 0.6083716915995397,
+        "conformal_width": 0.5504109814236396,
+        "ad_max_tanimoto": 0.3243629787933585
+      },
+      "C": {
+        "rf_variance": 0.6789473684210526,
+        "lgb_bag_variance": 0.7140350877192982,
+        "conformal_width": 0.5403996101364522,
+        "ad_max_tanimoto": 0.5769980506822612
+      }
+    },
+    "MAPK14": {
+      "A": {
+        "rf_variance": 0.7646304467733038,
+        "lgb_bag_variance": 0.5919608383894098,
+        "conformal_width": 0.488996138996139,
+        "ad_max_tanimoto": 0.735603971318257
+      },
+      "B": {
+        "rf_variance": 0.6503267973856208,
+        "lgb_bag_variance": 0.49991726648465296,
+        "conformal_width": 0.5098039215686274,
+        "ad_max_tanimoto": 0.7418921154959874
+      },
+      "C": {
+        "rf_variance": 0.5695555555555556,
+        "lgb_bag_variance": 0.5488,
+        "conformal_width": 0.5,
+        "ad_max_tanimoto": 0.5831999999999999
+      }
+    }
+  },
+  "pooled": {
+    "A": {
+      "ad_max_tanimoto": 0.7094421967641908,
+      "rf_variance": 0.7779449902869394,
+      "lgb_bag_variance": 0.6811898606345235,
+      "conformal_width": 0.5002739897035174
+    },
+    "B": {
+      "ad_max_tanimoto": 0.5376286474161879,
+      "rf_variance": 0.5946718132899386,
+      "lgb_bag_variance": 0.5604873830246332,
+      "conformal_width": 0.5070148254531356
+    },
+    "C": {
+      "ad_max_tanimoto": 0.5456310771353267,
+      "rf_variance": 0.587821351045454,
+      "lgb_bag_variance": 0.5597424163548785,
+      "conformal_width": 0.5046073101477997
+    }
+  },
+  "drops_AB": {
+    "ad_max_tanimoto": {
+      "mean": -0.17181354934800294,
+      "ci": [
+        -0.29247835165754776,
+        -0.06602425737170653
+      ]
+    },
+    "rf_variance": {
+      "mean": -0.18327317699700085,
+      "ci": [
+        -0.27900394616513396,
+        -0.10240264003545245
+      ]
+    },
+    "lgb_bag_variance": {
+      "mean": -0.12070247760989028,
+      "ci": [
+        -0.14991129457175878,
+        -0.09065561683293176
+      ]
+    },
+    "conformal_width": {
+      "mean": 0.006740835749618146,
+      "ci": [
+        -0.027395178650067197,
+        0.030474081837236638
+      ]
+    }
+  },
+  "verdict": "PARTIAL (A\u2192B drop holds for variance-based scores \u2014 RF tree variance and bagged-LightGBM variance, CIs excluding 0 \u2014 but the split-conformal normalized-residual width is at chance in every cell: its learned difficulty model transfers nothing across cells)",
+  "n_bags": 10,
+  "elapsed_s": 1456.8
+}

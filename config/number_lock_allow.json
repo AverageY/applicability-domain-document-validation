@@ -1,0 +1,13 @@
+{
+  "_comment": "Structural numbers: not measured results, so they have no artifact to trace to. Each entry must pin both the number and the context it appears in, so an allowlisted pattern cannot absorb an unrelated wrong value.",
+  "entries": [
+    {"number": "^2,048$", "context": "bit (ECFP4 fingerprint|Morgan fingerprints)", "why": "fingerprint width, a fixed design parameter"},
+    {"number": "^4,273$", "context": "features in total", "why": "feature count, determined by the fingerprint widths above"},
+    {"number": "^2026$", "context": "ChEMBL web API on 13.16 November", "why": "data retrieval date"},
+    {"number": "^2026$", "context": "BindingDB_All, November", "why": "snapshot release date"},
+    {"number": "^2026\\.03$", "context": "Software: RDKit", "why": "software version"},
+    {"number": "^(2015|2022)$", "context": "it counts as a 2015 molecule", "why": "worked example of the first-year rule"},
+    {"number": "^2023$", "context": "training through 2019 to", "why": "temporal-cut grid endpoint"},
+    {"number": "^1,891$", "context": "molecule endpoint", "why": "sample size quoted from reference 8, not measured here"}
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "thresholds": [
+    0.7,
+    0.6
+  ],
+  "results": {
+    "0.7": {
+      "A": {
+        "hi": {
+          "n": 8285,
+          "prev": 0.09824984912492456,
+          "mae": 0.4503925548148075,
+          "auc_pooled": 0.5806447502003653
+        },
+        "lo": {
+          "n": 5126,
+          "prev": 0.24795161919625439,
+          "mae": 0.7021380628845851,
+          "auc_pooled": 0.6043387305970462
+        },
+        "per_target": {},
+        "auc_equal_target_hi": null,
+        "n_targets_hi": 0,
+        "auc_equal_target_lo": null,
+        "n_targets_lo": 0
+      },
+      "B": {
+        "hi": {
+          "n": 1183,
+          "prev": 0.20794590025359255,
+          "mae": 0.6250152010961391,
+          "auc_pooled": 0.4982277811038516
+        },
+        "lo": {
+          "n": 12912,
+          "prev": 0.38344175960346966,
+          "mae": 0.9906048991168588,
+          "auc_pooled": 0.5126579126361595
+        },
+        "per_target": {},
+        "auc_equal_target_hi": null,
+        "n_targets_hi": 0,
+        "auc_equal_target_lo": null,
+        "n_targets_lo": 0
+      },
+      "C": {
+        "hi": {
+          "n": 996,
+          "prev": 0.27710843373493976,
+          "mae": 0.8086236191280457,
+          "auc_pooled": 0.5679498792270531
+        },
+        "lo": {
+          "n": 21393,
+          "prev": 0.4059739167017249,
+          "mae": 0.9472560374122768,
+          "auc_pooled": 0.5201950176580412
+        },
+        "per_target": {},
+        "auc_equal_target_hi": null,
+        "n_targets_hi": 0,
+        "auc_equal_target_lo": null,
+        "n_targets_lo": 0
+      }
+    },
+    "0.6": {
+      "A": {
+        "hi": {
+          "n": 10979,
+          "prev": 0.12268876946898624,
+          "mae": 0.49135926274963443,
+          "auc_pooled": 0.6278658955424508
+        },
+        "lo": {
+          "n": 2432,
+          "prev": 0.3034539473684211,
+          "mae": 0.7960644248597146,
+          "auc_pooled": 0.5865696880109297
+        },
+        "per_target": {},
+        "auc_equal_target_hi": null,
+        "n_targets_hi": 0,
+        "auc_equal_target_lo": null,
+        "n_targets_lo": 0
+      },
+      "B": {
+        "hi": {
+          "n": 3198,
+          "prev": 0.24296435272045028,
+          "mae": 0.7111285004170146,
+          "auc_pooled": 0.5538249348658271
+        },
+        "lo": {
+          "n": 10897,
+          "prev": 0.40561622464898595,
+          "mae": 1.0329351652711756,
+          "auc_pooled": 0.4616986524541765
+        },
+        "per_target": {},
+        "auc_equal_target_hi": null,
+        "n_targets_hi": 0,
+        "auc_equal_target_lo": null,
+        "n_targets_lo": 0
+      },
+      "C": {
+        "hi": {
+          "n": 2795,
+          "prev": 0.3413237924865832,
+          "mae": 0.9016780291336376,
+          "auc_pooled": 0.5631800463926154
+        },
+        "lo": {
+          "n": 19594,
+          "prev": 0.4086455037256303,
+          "mae": 0.9467105972024016,
+          "auc_pooled": 0.5179019805413423
+        },
+        "per_target": {},
+        "auc_equal_target_hi": null,
+        "n_targets_hi": 0,
+        "auc_equal_target_lo": null,
+        "n_targets_lo": 0
+      }
+    }
+  },
+  "err_gap_Bhi_minus_Ahi": 0.109696051128668,
+  "verdict": "PROVENANCE-MATTERS \u2014 even with a close (>= 0.7) other-paper neighbour, B-Hi compounds keep high error (0.208 vs A-Hi 0.098) and the within-group AUC stays at 0.498. Same-paper provenance matters beyond similarity; the thesis strengthens."
+}

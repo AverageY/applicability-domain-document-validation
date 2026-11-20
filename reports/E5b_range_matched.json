@@ -1,0 +1,200 @@
+{
+  "n_compounds": 3122,
+  "targets": [
+    "BTK",
+    "EGFR",
+    "JAK3",
+    "MAPK14",
+    "PIK3CA",
+    "SYK"
+  ],
+  "premise": {
+    "share_sim_same_ge_06": 0.8616271620755925,
+    "share_sim_other_ge_06": 0.08648302370275464,
+    "share_sim_same_ge_07": 0.6748878923766816,
+    "share_sim_other_ge_07": 0.030429212043561818,
+    "share_same_ge_other": 0.9698910954516335,
+    "median_sim_same": 0.7536231875419617,
+    "median_sim_other": 0.35384616255760193
+  },
+  "common_bins": [
+    "[0.25,0.30)",
+    "[0.30,0.35)",
+    "[0.35,0.40)",
+    "[0.40,0.45)",
+    "[0.45,0.50)",
+    "[0.50,0.55)",
+    "[0.55,0.60)",
+    "[0.60,0.65)",
+    "[0.65,0.70)",
+    "[0.70,0.75)",
+    "[0.75,0.80)"
+  ],
+  "aucs": {
+    "same_all": 0.7163391832150121,
+    "other_all": 0.48823559920453374,
+    "same_common_support": 0.6705601907032182,
+    "other_common_support": 0.49071267322806944,
+    "n_same_cs": 2093,
+    "n_other_cs": 2641
+  },
+  "bin_table": [
+    {
+      "bin": "[0.25, 0.30)",
+      "rate_same": 0.5777777777777777,
+      "n_same": 45,
+      "rate_other": 0.15567765567765568,
+      "n_other": 546
+    },
+    {
+      "bin": "[0.30, 0.35)",
+      "rate_same": 0.4166666666666667,
+      "n_same": 48,
+      "rate_other": 0.14677103718199608,
+      "n_other": 511
+    },
+    {
+      "bin": "[0.35, 0.40)",
+      "rate_same": 0.4074074074074074,
+      "n_same": 27,
+      "rate_other": 0.16709511568123395,
+      "n_other": 389
+    },
+    {
+      "bin": "[0.40, 0.45)",
+      "rate_same": 0.3448275862068966,
+      "n_same": 29,
+      "rate_other": 0.1558073654390935,
+      "n_other": 353
+    },
+    {
+      "bin": "[0.45, 0.50)",
+      "rate_same": 0.3125,
+      "n_same": 48,
+      "rate_other": 0.19736842105263158,
+      "n_other": 228
+    },
+    {
+      "bin": "[0.50, 0.55)",
+      "rate_same": 0.2876712328767123,
+      "n_same": 73,
+      "rate_other": 0.21962616822429906,
+      "n_other": 214
+    },
+    {
+      "bin": "[0.55, 0.60)",
+      "rate_same": 0.2971014492753623,
+      "n_same": 138,
+      "rate_other": 0.14383561643835616,
+      "n_other": 146
+    },
+    {
+      "bin": "[0.60, 0.65)",
+      "rate_same": 0.28837209302325584,
+      "n_same": 215,
+      "rate_other": 0.1271186440677966,
+      "n_other": 118
+    },
+    {
+      "bin": "[0.65, 0.70)",
+      "rate_same": 0.20923913043478262,
+      "n_same": 368,
+      "rate_other": 0.08771929824561403,
+      "n_other": 57
+    },
+    {
+      "bin": "[0.70, 0.75)",
+      "rate_same": 0.125,
+      "n_same": 496,
+      "rate_other": 0.13725490196078433,
+      "n_other": 51
+    },
+    {
+      "bin": "[0.75, 0.80)",
+      "rate_same": 0.11551155115511551,
+      "n_same": 606,
+      "rate_other": 0.10714285714285714,
+      "n_other": 28
+    }
+  ],
+  "high_sim_other": {
+    "n_sim_other_ge_06": 270,
+    "err_rate_other_ge_06": 0.11481481481481481,
+    "err_rate_other_lt_06": 0.16129032258064516,
+    "auc_other_ge_06": 0.5466324740180861,
+    "median_sim_same_of_those": 0.7861550748348236
+  },
+  "within_band": [
+    {
+      "same_band": "[0.2,0.3)",
+      "n": 60,
+      "auc_other_within": 0.6606334841628959,
+      "auc_same_within": 0.4100678733031674
+    },
+    {
+      "same_band": "[0.3,0.4)",
+      "n": 75,
+      "auc_other_within": 0.5410557184750733,
+      "auc_same_within": 0.48423753665689145
+    },
+    {
+      "same_band": "[0.4,0.5)",
+      "n": 77,
+      "auc_other_within": 0.46807692307692306,
+      "auc_same_within": 0.5111538461538462
+    },
+    {
+      "same_band": "[0.5,0.6)",
+      "n": 211,
+      "auc_other_within": 0.47986577181208057,
+      "auc_same_within": 0.5179151331457025
+    },
+    {
+      "same_band": "[0.6,0.7)",
+      "n": 583,
+      "auc_other_within": 0.4590786829995463,
+      "auc_same_within": 0.5746321861429775
+    },
+    {
+      "same_band": "[0.7,0.8)",
+      "n": 1102,
+      "auc_other_within": 0.41642455482661667,
+      "auc_same_within": 0.5501679162761637
+    },
+    {
+      "same_band": "[0.8,0.9)",
+      "n": 729,
+      "auc_other_within": 0.43600802087975044,
+      "auc_same_within": 0.5911579349417532
+    },
+    {
+      "same_band": "[0.9,1.0)",
+      "n": 276,
+      "auc_other_within": 0.4133545310015898,
+      "auc_same_within": 0.6508062684533273
+    }
+  ],
+  "mean_within_band_auc_other": 0.4843122109043095,
+  "cross_tab": {
+    "same_hi_other_hi": {
+      "n": 254,
+      "err_rate": 0.10236220472440945
+    },
+    "same_hi_other_lo": {
+      "n": 2436,
+      "err_rate": 0.12643678160919541
+    },
+    "same_lo_other_hi": {
+      "n": 16,
+      "err_rate": 0.3125
+    },
+    "same_lo_other_lo": {
+      "n": 416,
+      "err_rate": 0.36538461538461536
+    }
+  },
+  "mean_bin_gap_other_minus_same": -0.15787798306469628,
+  "note_bin_table": "the raw bin table is COMPOSITIONAL/confounded: its two columns are different compounds (a compound in a low same-doc bin usually sits in a high other-doc bin). Use the within-band AUCs and the 2x2 table for the unconfounded comparison.",
+  "verdict": "PASS (document beyond range): even within same-doc similarity bands the other-doc score carries no rank information (mean within-band AUC < 0.55), and on common support AD_other stays at chance while AD_same stays high. The E5 same/other split is not range restriction.",
+  "elapsed_s": 12.5
+}

@@ -1,0 +1,899 @@
+{
+  "targets": [
+    "ACHE",
+    "BTK",
+    "COX2",
+    "DPP4",
+    "EGFR",
+    "ERALPHA",
+    "GR",
+    "GSK3B",
+    "JAK2",
+    "JAK3",
+    "KDR",
+    "MAOA",
+    "MAPK14",
+    "MET",
+    "PIK3CA",
+    "PIK3CB",
+    "PIK3CD",
+    "SRC"
+  ],
+  "n_reps_A_sub": 5,
+  "tol": 0.02,
+  "per_target": {
+    "ACHE": {
+      "n_test": 518,
+      "n_same_tr": 1362,
+      "n_other_tr": 822,
+      "auc_A_raw": 0.7008731433159374,
+      "mae_A_raw": 0.6520596997824906,
+      "mean_sim_A_raw": 0.7060877680778503,
+      "auc_other_only": 0.5275076300267248,
+      "mae_other_only": 1.0066405083338077,
+      "mean_sim_other_only": 0.4217701256275177,
+      "auc_A_sub": 0.6656098427035821,
+      "mae_A_sub": 0.7618536206970012,
+      "mean_sim_A_sub": 0.6395055055618286,
+      "match_coverage": 0.11003861003861004,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 84,
+          "match_coverage": 0.42857142857142855
+        },
+        "[0.5,0.6)": {
+          "n": 73,
+          "match_coverage": 0.1095890410958904
+        },
+        "[0.6,0.7)": {
+          "n": 93,
+          "match_coverage": 0.13978494623655913
+        },
+        "[0.7,1.0)": {
+          "n": 204,
+          "match_coverage": 0.0
+        }
+      },
+      "n_coverage": 57,
+      "auc_coverage_subset": {
+        "A_raw": 0.6609848484848485,
+        "A_sub_mean": 0.5816962327778512,
+        "other_only": 0.6890394088669951
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.6585312385823895,
+        "other_only": 0.5053226068584431
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.42105263157894735,
+        "other_only": 0.5087719298245614,
+        "A_sub_mean": 0.45263157894736833
+      }
+    },
+    "BTK": {
+      "n_test": 486,
+      "n_same_tr": 2109,
+      "n_other_tr": 327,
+      "auc_A_raw": 0.669080629963656,
+      "mae_A_raw": 0.6159908072665723,
+      "mean_sim_A_raw": 0.7562591433525085,
+      "auc_other_only": 0.48181248305773927,
+      "mae_other_only": 1.1233742672598026,
+      "mean_sim_other_only": 0.40500473976135254,
+      "auc_A_sub": 0.6046746820008587,
+      "mae_A_sub": 0.7858127606360569,
+      "mean_sim_A_sub": 0.6356855869293213,
+      "match_coverage": 0.03497942386831276,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 16,
+          "match_coverage": 0.3125
+        },
+        "[0.5,0.6)": {
+          "n": 24,
+          "match_coverage": 0.16666666666666666
+        },
+        "[0.6,0.7)": {
+          "n": 93,
+          "match_coverage": 0.021505376344086023
+        },
+        "[0.7,1.0)": {
+          "n": 353,
+          "match_coverage": 0.0169971671388102
+        }
+      },
+      "n_coverage": 17,
+      "auc_coverage_subset": {
+        "A_raw": 0.7,
+        "A_sub_mean": 0.7027146464646463,
+        "other_only": 0.36363636363636365
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.661946643213134,
+        "other_only": 0.4771817089598428
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.29411764705882354,
+        "other_only": 0.35294117647058826,
+        "A_sub_mean": 0.3294117647058824
+      }
+    },
+    "COX2": {
+      "n_test": 364,
+      "n_same_tr": 586,
+      "n_other_tr": 666,
+      "auc_A_raw": 0.6066131872432009,
+      "mae_A_raw": 0.7011756667130948,
+      "mean_sim_A_raw": 0.5521228313446045,
+      "auc_other_only": 0.5244702402006495,
+      "mae_other_only": 0.8971819799769114,
+      "mean_sim_other_only": 0.3418727219104767,
+      "auc_A_sub": 0.564447467552258,
+      "mae_A_sub": 0.7300806745339006,
+      "mean_sim_A_sub": 0.5157794833183289,
+      "match_coverage": 0.2032967032967033,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 149,
+          "match_coverage": 0.44966442953020136
+        },
+        "[0.5,0.6)": {
+          "n": 65,
+          "match_coverage": 0.07692307692307693
+        },
+        "[0.6,0.7)": {
+          "n": 73,
+          "match_coverage": 0.0273972602739726
+        },
+        "[0.7,1.0)": {
+          "n": 77,
+          "match_coverage": 0.0
+        }
+      },
+      "n_coverage": 74,
+      "auc_coverage_subset": {
+        "A_raw": 0.6004081632653061,
+        "A_sub_mean": 0.5831333014253639,
+        "other_only": 0.6677966101694915
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.6014610389610389,
+        "other_only": 0.4694574551131928
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.33783783783783783,
+        "other_only": 0.20270270270270271,
+        "A_sub_mean": 0.32162162162162156
+      }
+    },
+    "DPP4": {
+      "n_test": 367,
+      "n_same_tr": 1022,
+      "n_other_tr": 332,
+      "auc_A_raw": 0.5602393617021277,
+      "mae_A_raw": 0.5492651996534896,
+      "mean_sim_A_raw": 0.6636611819267273,
+      "auc_other_only": 0.5896629213483147,
+      "mae_other_only": 0.7603774784537732,
+      "mean_sim_other_only": 0.43421149253845215,
+      "auc_A_sub": 0.5795266407761861,
+      "mae_A_sub": 0.6341515691042274,
+      "mean_sim_A_sub": 0.5809455990791321,
+      "match_coverage": 0.07356948228882834,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 46,
+          "match_coverage": 0.2826086956521739
+        },
+        "[0.5,0.6)": {
+          "n": 57,
+          "match_coverage": 0.12280701754385964
+        },
+        "[0.6,0.7)": {
+          "n": 109,
+          "match_coverage": 0.045871559633027525
+        },
+        "[0.7,1.0)": {
+          "n": 154,
+          "match_coverage": 0.012987012987012988
+        }
+      },
+      "n_coverage": 27,
+      "auc_coverage_subset": {
+        "A_raw": null,
+        "A_sub_mean": 0.32582972582972586,
+        "other_only": null
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.5680282555282555,
+        "other_only": 0.5855288277968691
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.1111111111111111,
+        "other_only": 0.1111111111111111,
+        "A_sub_mean": 0.16296296296296292
+      }
+    },
+    "EGFR": {
+      "n_test": 482,
+      "n_same_tr": 1600,
+      "n_other_tr": 775,
+      "auc_A_raw": 0.6540694099417074,
+      "mae_A_raw": 0.6382074861421105,
+      "mean_sim_A_raw": 0.7029407024383545,
+      "auc_other_only": 0.5119901565526992,
+      "mae_other_only": 0.9913289468231291,
+      "mean_sim_other_only": 0.4684094190597534,
+      "auc_A_sub": 0.6592516690504102,
+      "mae_A_sub": 0.7263664511976055,
+      "mean_sim_A_sub": 0.6414657950401306,
+      "match_coverage": 0.0912863070539419,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 66,
+          "match_coverage": 0.3939393939393939
+        },
+        "[0.5,0.6)": {
+          "n": 37,
+          "match_coverage": 0.16216216216216217
+        },
+        "[0.6,0.7)": {
+          "n": 93,
+          "match_coverage": 0.08602150537634409
+        },
+        "[0.7,1.0)": {
+          "n": 278,
+          "match_coverage": 0.014388489208633094
+        }
+      },
+      "n_coverage": 44,
+      "auc_coverage_subset": {
+        "A_raw": 0.7233250620347396,
+        "A_sub_mean": 0.5091429219600726,
+        "other_only": 0.4989106753812636
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.6500060916179338,
+        "other_only": 0.5137459942654748
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.29545454545454547,
+        "other_only": 0.38636363636363635,
+        "A_sub_mean": 0.36363636363636365
+      }
+    },
+    "ERALPHA": {
+      "n_test": 185,
+      "n_same_tr": 294,
+      "n_other_tr": 459,
+      "auc_A_raw": 0.6179304566401341,
+      "mae_A_raw": 0.5721331237651883,
+      "mean_sim_A_raw": 0.5970807671546936,
+      "auc_other_only": 0.6162548923679061,
+      "mae_other_only": 0.9129735358737218,
+      "mean_sim_other_only": 0.4189065396785736,
+      "auc_A_sub": 0.6383138269633558,
+      "mae_A_sub": 0.624313542141396,
+      "mean_sim_A_sub": 0.5743847727775574,
+      "match_coverage": 0.25405405405405407,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 73,
+          "match_coverage": 0.4931506849315068
+        },
+        "[0.5,0.6)": {
+          "n": 24,
+          "match_coverage": 0.16666666666666666
+        },
+        "[0.6,0.7)": {
+          "n": 29,
+          "match_coverage": 0.10344827586206896
+        },
+        "[0.7,1.0)": {
+          "n": 56,
+          "match_coverage": 0.07142857142857142
+        }
+      },
+      "n_coverage": 47,
+      "auc_coverage_subset": {
+        "A_raw": 0.5994152046783625,
+        "A_sub_mean": 0.5990078890407837,
+        "other_only": 0.7056451612903225
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.6267633228840126,
+        "other_only": 0.5671431665583714
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.19148936170212766,
+        "other_only": 0.3404255319148936,
+        "A_sub_mean": 0.24680851063829784
+      }
+    },
+    "GR": {
+      "n_test": 99,
+      "n_same_tr": 359,
+      "n_other_tr": 240,
+      "auc_A_raw": 0.7837078651685393,
+      "mae_A_raw": 0.47755876386191237,
+      "mean_sim_A_raw": 0.7398256063461304,
+      "auc_other_only": 0.5488683127572016,
+      "mae_other_only": 0.7843925857273621,
+      "mean_sim_other_only": 0.4300982654094696,
+      "auc_A_sub": 0.6657722763733833,
+      "mae_A_sub": 0.5559795724265099,
+      "mean_sim_A_sub": 0.6678862690925598,
+      "match_coverage": 0.10101010101010101,
+      "match_coverage_by_band": {
+        "[0.6,0.7)": {
+          "n": 16,
+          "match_coverage": 0.0
+        },
+        "[0.7,1.0)": {
+          "n": 71,
+          "match_coverage": 0.056338028169014086
+        }
+      },
+      "n_coverage": 10,
+      "auc_coverage_subset": {
+        "A_raw": null,
+        "A_sub_mean": null,
+        "other_only": null
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.7569686411149825,
+        "other_only": 0.5299736495388669
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.3,
+        "other_only": 0.4,
+        "A_sub_mean": 0.4
+      }
+    },
+    "GSK3B": {
+      "n_test": 268,
+      "n_same_tr": 648,
+      "n_other_tr": 404,
+      "auc_A_raw": 0.6370204285002492,
+      "mae_A_raw": 0.5725420027373183,
+      "mean_sim_A_raw": 0.6234634518623352,
+      "auc_other_only": 0.5377241805813234,
+      "mae_other_only": 0.9670858041343294,
+      "mean_sim_other_only": 0.4144954979419708,
+      "auc_A_sub": 0.6493365136381961,
+      "mae_A_sub": 0.6959114381204973,
+      "mean_sim_A_sub": 0.5592458128929139,
+      "match_coverage": 0.10820895522388059,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 63,
+          "match_coverage": 0.2698412698412698
+        },
+        "[0.5,0.6)": {
+          "n": 41,
+          "match_coverage": 0.1951219512195122
+        },
+        "[0.6,0.7)": {
+          "n": 56,
+          "match_coverage": 0.03571428571428571
+        },
+        "[0.7,1.0)": {
+          "n": 108,
+          "match_coverage": 0.018518518518518517
+        }
+      },
+      "n_coverage": 29,
+      "auc_coverage_subset": {
+        "A_raw": 0.6920289855072463,
+        "A_sub_mean": 0.8007607952688044,
+        "other_only": 0.7684210526315789
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.6233333333333333,
+        "other_only": 0.5012668918918919
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.20689655172413793,
+        "other_only": 0.3448275862068966,
+        "A_sub_mean": 0.29655172413793107
+      }
+    },
+    "JAK2": {
+      "n_test": 865,
+      "n_same_tr": 4079,
+      "n_other_tr": 377,
+      "auc_A_raw": 0.6001983533680203,
+      "mae_A_raw": 0.5455777927292359,
+      "mean_sim_A_raw": 0.7438228130340576,
+      "auc_other_only": 0.5741661476342862,
+      "mae_other_only": 1.2338961298269164,
+      "mean_sim_other_only": 0.31873613595962524,
+      "auc_A_sub": 0.6231070112339637,
+      "mae_A_sub": 0.7418346270316059,
+      "mean_sim_A_sub": 0.6002220153808594,
+      "match_coverage": 0.005780346820809248,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 17,
+          "match_coverage": 0.17647058823529413
+        },
+        "[0.5,0.6)": {
+          "n": 60,
+          "match_coverage": 0.016666666666666666
+        },
+        "[0.6,0.7)": {
+          "n": 195,
+          "match_coverage": 0.0
+        },
+        "[0.7,1.0)": {
+          "n": 587,
+          "match_coverage": 0.0017035775127768314
+        }
+      },
+      "n_coverage": 5,
+      "auc_coverage_subset": {
+        "A_raw": null,
+        "A_sub_mean": null,
+        "other_only": null
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.5920970625798212,
+        "other_only": 0.5760417345586478
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": null,
+        "other_only": null,
+        "A_sub_mean": NaN
+      }
+    },
+    "JAK3": {
+      "n_test": 553,
+      "n_same_tr": 2165,
+      "n_other_tr": 275,
+      "auc_A_raw": 0.7350744493601636,
+      "mae_A_raw": 0.5563966313589941,
+      "mean_sim_A_raw": 0.7281596660614014,
+      "auc_other_only": 0.4791736343366778,
+      "mae_other_only": 0.9539197071700457,
+      "mean_sim_other_only": 0.35669171810150146,
+      "auc_A_sub": 0.6764719011174585,
+      "mae_A_sub": 0.7381790963665384,
+      "mean_sim_A_sub": 0.6011492609977722,
+      "match_coverage": 0.02531645569620253,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 36,
+          "match_coverage": 0.2777777777777778
+        },
+        "[0.5,0.6)": {
+          "n": 37,
+          "match_coverage": 0.0
+        },
+        "[0.6,0.7)": {
+          "n": 120,
+          "match_coverage": 0.025
+        },
+        "[0.7,1.0)": {
+          "n": 360,
+          "match_coverage": 0.002777777777777778
+        }
+      },
+      "n_coverage": 14,
+      "auc_coverage_subset": {
+        "A_raw": 0.5714285714285714,
+        "A_sub_mean": 0.7746485260770974,
+        "other_only": null
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.7222658294086866,
+        "other_only": 0.47384401521802755
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.5,
+        "other_only": 0.2857142857142857,
+        "A_sub_mean": 0.5571428571428572
+      }
+    },
+    "KDR": {
+      "n_test": 834,
+      "n_same_tr": 2800,
+      "n_other_tr": 843,
+      "auc_A_raw": 0.6610273049047699,
+      "mae_A_raw": 0.5566359641620411,
+      "mean_sim_A_raw": 0.7102891206741333,
+      "auc_other_only": 0.5833722575134789,
+      "mae_other_only": 0.8215300005253439,
+      "mean_sim_other_only": 0.4165087342262268,
+      "auc_A_sub": 0.6592319488855184,
+      "mae_A_sub": 0.6507832435762401,
+      "mean_sim_A_sub": 0.6221681356430053,
+      "match_coverage": 0.05275779376498801,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 83,
+          "match_coverage": 0.30120481927710846
+        },
+        "[0.5,0.6)": {
+          "n": 75,
+          "match_coverage": 0.14666666666666667
+        },
+        "[0.6,0.7)": {
+          "n": 169,
+          "match_coverage": 0.03550295857988166
+        },
+        "[0.7,1.0)": {
+          "n": 507,
+          "match_coverage": 0.0039447731755424065
+        }
+      },
+      "n_coverage": 44,
+      "auc_coverage_subset": {
+        "A_raw": 0.5705882352941176,
+        "A_sub_mean": 0.6018326662561576,
+        "other_only": 0.5471464019851118
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.6650590457066361,
+        "other_only": 0.5878337750261675
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.22727272727272727,
+        "other_only": 0.29545454545454547,
+        "A_sub_mean": 0.3136363636363636
+      }
+    },
+    "MAOA": {
+      "n_test": 247,
+      "n_same_tr": 487,
+      "n_other_tr": 372,
+      "auc_A_raw": 0.6426932367149758,
+      "mae_A_raw": 0.5773201329943253,
+      "mean_sim_A_raw": 0.5712432265281677,
+      "auc_other_only": 0.5116603826281245,
+      "mae_other_only": 0.8441357965927231,
+      "mean_sim_other_only": 0.3308544158935547,
+      "auc_A_sub": 0.6413260382088477,
+      "mae_A_sub": 0.6670349345459267,
+      "mean_sim_A_sub": 0.503818827867508,
+      "match_coverage": 0.1214574898785425,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 101,
+          "match_coverage": 0.2871287128712871
+        },
+        "[0.5,0.6)": {
+          "n": 38,
+          "match_coverage": 0.0
+        },
+        "[0.6,0.7)": {
+          "n": 39,
+          "match_coverage": 0.02564102564102564
+        },
+        "[0.7,1.0)": {
+          "n": 59,
+          "match_coverage": 0.0
+        }
+      },
+      "n_coverage": 30,
+      "auc_coverage_subset": {
+        "A_raw": 0.5902777777777778,
+        "A_sub_mean": 0.5202419688584549,
+        "other_only": 0.5158371040723982
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.580026455026455,
+        "other_only": 0.5103558394160584
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.4,
+        "other_only": 0.43333333333333335,
+        "A_sub_mean": 0.42000000000000004
+      }
+    },
+    "MAPK14": {
+      "n_test": 468,
+      "n_same_tr": 1426,
+      "n_other_tr": 254,
+      "auc_A_raw": 0.735603971318257,
+      "mae_A_raw": 0.5983210967551206,
+      "mean_sim_A_raw": 0.6741279363632202,
+      "auc_other_only": 0.5827483393719808,
+      "mae_other_only": 0.8662488086541207,
+      "mean_sim_other_only": 0.39339545369148254,
+      "auc_A_sub": 0.7047845930958075,
+      "mae_A_sub": 0.7316818850043262,
+      "mean_sim_A_sub": 0.5624495148658752,
+      "match_coverage": 0.023504273504273504,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 69,
+          "match_coverage": 0.14492753623188406
+        },
+        "[0.5,0.6)": {
+          "n": 51,
+          "match_coverage": 0.0
+        },
+        "[0.6,0.7)": {
+          "n": 100,
+          "match_coverage": 0.0
+        },
+        "[0.7,1.0)": {
+          "n": 248,
+          "match_coverage": 0.004032258064516129
+        }
+      },
+      "n_coverage": 11,
+      "auc_coverage_subset": {
+        "A_raw": null,
+        "A_sub_mean": 0.725,
+        "other_only": 0.6333333333333333
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.7162428095670602,
+        "other_only": 0.5788398206562712
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.7272727272727273,
+        "other_only": 0.5454545454545454,
+        "A_sub_mean": 0.6
+      }
+    },
+    "MET": {
+      "n_test": 435,
+      "n_same_tr": 1597,
+      "n_other_tr": 408,
+      "auc_A_raw": 0.7375883575883576,
+      "mae_A_raw": 0.5114309847521411,
+      "mean_sim_A_raw": 0.7399847507476807,
+      "auc_other_only": 0.6354432968606198,
+      "mae_other_only": 0.7571532146157868,
+      "mean_sim_other_only": 0.4721202850341797,
+      "auc_A_sub": 0.6714163822558179,
+      "mae_A_sub": 0.6435686085670173,
+      "mean_sim_A_sub": 0.6314453125,
+      "match_coverage": 0.059770114942528735,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 25,
+          "match_coverage": 0.6
+        },
+        "[0.5,0.6)": {
+          "n": 38,
+          "match_coverage": 0.07894736842105263
+        },
+        "[0.6,0.7)": {
+          "n": 82,
+          "match_coverage": 0.036585365853658534
+        },
+        "[0.7,1.0)": {
+          "n": 290,
+          "match_coverage": 0.017241379310344827
+        }
+      },
+      "n_coverage": 26,
+      "auc_coverage_subset": {
+        "A_raw": 0.36875,
+        "A_sub_mean": 0.6138989429374045,
+        "other_only": 0.3137254901960784
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.7431946584488957,
+        "other_only": 0.6648028423321102
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.38461538461538464,
+        "other_only": 0.34615384615384615,
+        "A_sub_mean": 0.4384615384615384
+      }
+    },
+    "PIK3CA": {
+      "n_test": 565,
+      "n_same_tr": 2060,
+      "n_other_tr": 454,
+      "auc_A_raw": 0.7422607666393517,
+      "mae_A_raw": 0.4010881111641266,
+      "mean_sim_A_raw": 0.7541044354438782,
+      "auc_other_only": 0.37663993672094487,
+      "mae_other_only": 0.8568562333115677,
+      "mean_sim_other_only": 0.3691260814666748,
+      "auc_A_sub": 0.7386106882486342,
+      "mae_A_sub": 0.5275926685125893,
+      "mean_sim_A_sub": 0.65079665184021,
+      "match_coverage": 0.017699115044247787,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 24,
+          "match_coverage": 0.2916666666666667
+        },
+        "[0.5,0.6)": {
+          "n": 41,
+          "match_coverage": 0.04878048780487805
+        },
+        "[0.6,0.7)": {
+          "n": 92,
+          "match_coverage": 0.0
+        },
+        "[0.7,1.0)": {
+          "n": 404,
+          "match_coverage": 0.0024752475247524753
+        }
+      },
+      "n_coverage": 10,
+      "auc_coverage_subset": {
+        "A_raw": null,
+        "A_sub_mean": null,
+        "other_only": null
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.7478646673626269,
+        "other_only": 0.37259154929577465
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.1,
+        "other_only": 0.2,
+        "A_sub_mean": 0.22000000000000003
+      }
+    },
+    "PIK3CB": {
+      "n_test": 175,
+      "n_same_tr": 540,
+      "n_other_tr": 238,
+      "auc_A_raw": 0.7249612803304079,
+      "mae_A_raw": 0.5011026481477067,
+      "mean_sim_A_raw": 0.7149969935417175,
+      "auc_other_only": 0.551333150082463,
+      "mae_other_only": 0.8718602619785824,
+      "mean_sim_other_only": 0.4432976543903351,
+      "auc_A_sub": 0.7525374664376296,
+      "mae_A_sub": 0.6298555071396311,
+      "mean_sim_A_sub": 0.635820460319519,
+      "match_coverage": 0.08571428571428572,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 33,
+          "match_coverage": 0.09090909090909091
+        },
+        "[0.5,0.6)": {
+          "n": 13,
+          "match_coverage": 0.23076923076923078
+        },
+        "[0.6,0.7)": {
+          "n": 31,
+          "match_coverage": 0.16129032258064516
+        },
+        "[0.7,1.0)": {
+          "n": 98,
+          "match_coverage": 0.04081632653061224
+        }
+      },
+      "n_coverage": 15,
+      "auc_coverage_subset": {
+        "A_raw": null,
+        "A_sub_mean": null,
+        "other_only": null
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.7555555555555555,
+        "other_only": 0.5074145712443585
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.06666666666666667,
+        "other_only": 0.13333333333333333,
+        "A_sub_mean": 0.17333333333333334
+      }
+    },
+    "PIK3CD": {
+      "n_test": 786,
+      "n_same_tr": 2887,
+      "n_other_tr": 344,
+      "auc_A_raw": 0.6756244164332399,
+      "mae_A_raw": 0.4200236834470102,
+      "mean_sim_A_raw": 0.7497991919517517,
+      "auc_other_only": 0.5122883652295418,
+      "mae_other_only": 0.9912008433592137,
+      "mean_sim_other_only": 0.36034929752349854,
+      "auc_A_sub": 0.6723197777567498,
+      "mae_A_sub": 0.5802650304063753,
+      "mean_sim_A_sub": 0.6252573013305665,
+      "match_coverage": 0.020356234096692113,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 17,
+          "match_coverage": 0.29411764705882354
+        },
+        "[0.5,0.6)": {
+          "n": 66,
+          "match_coverage": 0.10606060606060606
+        },
+        "[0.6,0.7)": {
+          "n": 132,
+          "match_coverage": 0.022727272727272728
+        },
+        "[0.7,1.0)": {
+          "n": 571,
+          "match_coverage": 0.0017513134851138354
+        }
+      },
+      "n_coverage": 16,
+      "auc_coverage_subset": {
+        "A_raw": 0.5818181818181818,
+        "A_sub_mean": 0.70002886002886,
+        "other_only": 0.6825396825396826
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.6697097726162926,
+        "other_only": 0.5092585034013606
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.3125,
+        "other_only": 0.4375,
+        "A_sub_mean": 0.3875
+      }
+    },
+    "SRC": {
+      "n_test": 156,
+      "n_same_tr": 582,
+      "n_other_tr": 229,
+      "auc_A_raw": 0.6362404533136241,
+      "mae_A_raw": 0.6153677849055242,
+      "mean_sim_A_raw": 0.6755245327949524,
+      "auc_other_only": 0.5838065579776517,
+      "mae_other_only": 0.8349453752252984,
+      "mean_sim_other_only": 0.4014545977115631,
+      "auc_A_sub": 0.673501959294101,
+      "mae_A_sub": 0.7368751714686315,
+      "mean_sim_A_sub": 0.5888432383537292,
+      "match_coverage": 0.09615384615384616,
+      "match_coverage_by_band": {
+        "[0.0,0.5)": {
+          "n": 23,
+          "match_coverage": 0.6086956521739131
+        },
+        "[0.6,0.7)": {
+          "n": 38,
+          "match_coverage": 0.02631578947368421
+        },
+        "[0.7,1.0)": {
+          "n": 86,
+          "match_coverage": 0.0
+        }
+      },
+      "n_coverage": 15,
+      "auc_coverage_subset": {
+        "A_raw": 0.6296296296296297,
+        "A_sub_mean": 0.6478571428571429,
+        "other_only": 0.7407407407407407
+      },
+      "auc_noncoverage_subset": {
+        "A_raw": 0.5272435897435898,
+        "other_only": 0.5267104029990628
+      },
+      "err_rate_coverage_subset": {
+        "A_raw": 0.6,
+        "other_only": 0.6,
+        "A_sub_mean": 0.5599999999999999
+      }
+    }
+  },
+  "pooled": {
+    "auc_A_raw": 0.6733781706914843,
+    "auc_A_sub": 0.6577911491995976,
+    "auc_other_only": 0.5404957158471293,
+    "match_coverage": 0.08249742180282492,
+    "mean_sim_A_raw": 0.689083006646898,
+    "mean_sim_A_sub": 0.6020483079883788,
+    "mean_sim_other_only": 0.39985017644034493,
+    "auc_coverage_subset": {
+      "A_raw": 0.6073878883265651,
+      "A_sub_mean": 0.6204138299844547,
+      "other_only": 0.5938976687369467
+    },
+    "auc_noncoverage_subset": {
+      "A_raw": 0.6592387784028166,
+      "other_only": 0.5254062975072663
+    }
+  },
+  "preserved_fraction_coverage": 0.720904642441118,
+  "verdict": "PASS (similarity operative): on the score-preserving coverage subset, removing same-paper training costs little \u2014 equal-similarity other-paper neighbours do the same job.",
+  "elapsed_s": 296.3
+}
