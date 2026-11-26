@@ -1,0 +1,87 @@
+{
+  "source": [
+    "R26_journal_only.json",
+    "panel_ad_pool_lgbm.json"
+  ],
+  "n_targets": 30,
+  "targets": [
+    "ACHE",
+    "AKT1",
+    "ALOX5",
+    "AURKA",
+    "BTK",
+    "CHK1",
+    "COX2",
+    "DPP4",
+    "EGFR",
+    "ERALPHA",
+    "FGFR1",
+    "FXA",
+    "GR",
+    "GSK3B",
+    "JAK1",
+    "JAK2",
+    "JAK3",
+    "KDR",
+    "LCK",
+    "MAOA",
+    "MAPK14",
+    "MET",
+    "MTOR",
+    "PDE5A",
+    "PIK3CA",
+    "PIK3CB",
+    "PIK3CD",
+    "PIM1",
+    "SRC",
+    "THROMBIN"
+  ],
+  "excluded": [
+    "ABL1",
+    "BRAF",
+    "CDK4",
+    "CDK9",
+    "ERK2",
+    "IGF1R",
+    "ROCK1",
+    "SYK",
+    "TYK2"
+  ],
+  "definition": "all-document condition A/B/C AUC reduced to the 30 targets with viable journal-only cells; equal weight per target; target-level percentile bootstrap",
+  "cells": {
+    "A": {
+      "auc": 0.6663886866726917,
+      "ci": [
+        0.6409362574776905,
+        0.6903904422467141
+      ],
+      "n_targets": 30,
+      "journal_only_auc": 0.6559832178140167
+    },
+    "B": {
+      "auc": 0.5785423866123602,
+      "ci": [
+        0.533973494718338,
+        0.6236639556280942
+      ],
+      "n_targets": 30,
+      "journal_only_auc": 0.5292337638796625
+    },
+    "C": {
+      "auc": 0.5055968391513461,
+      "ci": [
+        0.4690517705580147,
+        0.5374064595000065
+      ],
+      "n_targets": 30,
+      "journal_only_auc": 0.5458963613323278
+    }
+  },
+  "journal_minus_all_document": {
+    "A": -0.010405468858674993,
+    "B": -0.04930862273269776,
+    "C": 0.04029952218098165,
+    "A_to_B_step_all_document": 0.08784630006033145,
+    "A_to_B_step_journal_only": 0.12674945393435422
+  }
+}

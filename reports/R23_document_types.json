@@ -1,0 +1,1431 @@
+{
+  "n_targets": 39,
+  "targets_missing_raw_extract": [],
+  "definition": "document_journal from the frozen raw ChEMBL extract; a document with no journal is a patent or deposited set. Computed on the curated per-compound panel.",
+  "pooled": {
+    "seen_same": {
+      "n_targets": 39,
+      "n_compounds": 13411,
+      "frac_compounds_no_journal_pooled": 0.4847513235403773,
+      "frac_compounds_no_journal_target_mean": 0.38761478608682726,
+      "frac_docs_no_journal_target_mean": 0.187905374412791,
+      "n_targets_largest_doc_non_journal": 21
+    },
+    "unseen_same": {
+      "n_targets": 39,
+      "n_compounds": 14095,
+      "frac_compounds_no_journal_pooled": 0.5492018446257538,
+      "frac_compounds_no_journal_target_mean": 0.39319612863328585,
+      "frac_docs_no_journal_target_mean": 0.1413340000620971,
+      "n_targets_largest_doc_non_journal": 21
+    },
+    "unseen_future": {
+      "n_targets": 39,
+      "n_compounds": 22389,
+      "frac_compounds_no_journal_pooled": 0.46728304077895394,
+      "frac_compounds_no_journal_target_mean": 0.30316297974281076,
+      "frac_docs_no_journal_target_mean": 0.18087712327726374,
+      "n_targets_largest_doc_non_journal": 20
+    }
+  },
+  "per_target": {
+    "ABL1": {
+      "seen_same": {
+        "n_compounds": 92,
+        "n_compounds_unmapped": 0,
+        "n_docs": 39,
+        "frac_docs_no_journal": 0.10256410256410253,
+        "frac_compounds_no_journal": 0.14130434782608692,
+        "largest_doc": "CHEMBL1145434",
+        "largest_doc_n": 8,
+        "largest_doc_share": 0.08695652173913043,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 69,
+        "n_compounds_unmapped": 0,
+        "n_docs": 20,
+        "frac_docs_no_journal": 0.09999999999999998,
+        "frac_compounds_no_journal": 0.1159420289855072,
+        "largest_doc": "CHEMBL1158470",
+        "largest_doc_n": 18,
+        "largest_doc_share": 0.2608695652173913,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 392,
+        "n_compounds_unmapped": 0,
+        "n_docs": 44,
+        "frac_docs_no_journal": 0.25,
+        "frac_compounds_no_journal": 0.6964285714285714,
+        "largest_doc": "CHEMBL5727746",
+        "largest_doc_n": 82,
+        "largest_doc_share": 0.20918367346938777,
+        "largest_doc_is_article": false
+      }
+    },
+    "ACHE": {
+      "seen_same": {
+        "n_compounds": 518,
+        "n_compounds_unmapped": 0,
+        "n_docs": 153,
+        "frac_docs_no_journal": 0.006535947712418277,
+        "frac_compounds_no_journal": 0.00579150579150578,
+        "largest_doc": "CHEMBL1148720",
+        "largest_doc_n": 20,
+        "largest_doc_share": 0.03861003861003861,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 488,
+        "n_compounds_unmapped": 0,
+        "n_docs": 52,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL4145472",
+        "largest_doc_n": 33,
+        "largest_doc_share": 0.06762295081967214,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 1030,
+        "n_compounds_unmapped": 0,
+        "n_docs": 139,
+        "frac_docs_no_journal": 0.021582733812949617,
+        "frac_compounds_no_journal": 0.003883495145631022,
+        "largest_doc": "CHEMBL4765338",
+        "largest_doc_n": 47,
+        "largest_doc_share": 0.04563106796116505,
+        "largest_doc_is_article": true
+      }
+    },
+    "AKT1": {
+      "seen_same": {
+        "n_compounds": 230,
+        "n_compounds_unmapped": 0,
+        "n_docs": 33,
+        "frac_docs_no_journal": 0.24242424242424243,
+        "frac_compounds_no_journal": 0.3521739130434782,
+        "largest_doc": "CHEMBL1145373",
+        "largest_doc_n": 42,
+        "largest_doc_share": 0.1826086956521739,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 347,
+        "n_compounds_unmapped": 0,
+        "n_docs": 15,
+        "frac_docs_no_journal": 0.1333333333333333,
+        "frac_compounds_no_journal": 0.659942363112392,
+        "largest_doc": "CHEMBL3638978",
+        "largest_doc_n": 222,
+        "largest_doc_share": 0.6397694524495677,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 38,
+        "n_compounds_unmapped": 0,
+        "n_docs": 14,
+        "frac_docs_no_journal": 0.2142857142857143,
+        "frac_compounds_no_journal": 0.07894736842105265,
+        "largest_doc": "CHEMBL5365525",
+        "largest_doc_n": 22,
+        "largest_doc_share": 0.5789473684210527,
+        "largest_doc_is_article": true
+      }
+    },
+    "ALOX5": {
+      "seen_same": {
+        "n_compounds": 132,
+        "n_compounds_unmapped": 0,
+        "n_docs": 36,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL5257022",
+        "largest_doc_n": 14,
+        "largest_doc_share": 0.10606060606060606,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 143,
+        "n_compounds_unmapped": 0,
+        "n_docs": 11,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL3351894",
+        "largest_doc_n": 43,
+        "largest_doc_share": 0.3006993006993007,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 144,
+        "n_compounds_unmapped": 0,
+        "n_docs": 22,
+        "frac_docs_no_journal": 0.045454545454545414,
+        "frac_compounds_no_journal": 0.01388888888888884,
+        "largest_doc": "CHEMBL5241111",
+        "largest_doc_n": 27,
+        "largest_doc_share": 0.1875,
+        "largest_doc_is_article": true
+      }
+    },
+    "AURKA": {
+      "seen_same": {
+        "n_compounds": 327,
+        "n_compounds_unmapped": 0,
+        "n_docs": 46,
+        "frac_docs_no_journal": 0.15217391304347827,
+        "frac_compounds_no_journal": 0.6513761467889908,
+        "largest_doc": "CHEMBL3639326",
+        "largest_doc_n": 194,
+        "largest_doc_share": 0.5932721712538226,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 663,
+        "n_compounds_unmapped": 0,
+        "n_docs": 6,
+        "frac_docs_no_journal": 0.16666666666666663,
+        "frac_compounds_no_journal": 0.9487179487179487,
+        "largest_doc": "CHEMBL3639326",
+        "largest_doc_n": 629,
+        "largest_doc_share": 0.9487179487179487,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 136,
+        "n_compounds_unmapped": 0,
+        "n_docs": 48,
+        "frac_docs_no_journal": 0.10416666666666663,
+        "frac_compounds_no_journal": 0.05147058823529416,
+        "largest_doc": "CHEMBL6096727",
+        "largest_doc_n": 21,
+        "largest_doc_share": 0.15441176470588236,
+        "largest_doc_is_article": true
+      }
+    },
+    "BRAF": {
+      "seen_same": {
+        "n_compounds": 155,
+        "n_compounds_unmapped": 0,
+        "n_docs": 19,
+        "frac_docs_no_journal": 0.10526315789473684,
+        "frac_compounds_no_journal": 0.6903225806451613,
+        "largest_doc": "CHEMBL3882735",
+        "largest_doc_n": 64,
+        "largest_doc_share": 0.4129032258064516,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 235,
+        "n_compounds_unmapped": 0,
+        "n_docs": 21,
+        "frac_docs_no_journal": 0.04761904761904767,
+        "frac_compounds_no_journal": 0.5319148936170213,
+        "largest_doc": "CHEMBL3882735",
+        "largest_doc_n": 125,
+        "largest_doc_share": 0.5319148936170213,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 132,
+        "n_compounds_unmapped": 0,
+        "n_docs": 30,
+        "frac_docs_no_journal": 0.19999999999999996,
+        "frac_compounds_no_journal": 0.11363636363636365,
+        "largest_doc": "CHEMBL4840354",
+        "largest_doc_n": 33,
+        "largest_doc_share": 0.25,
+        "largest_doc_is_article": true
+      }
+    },
+    "BTK": {
+      "seen_same": {
+        "n_compounds": 486,
+        "n_compounds_unmapped": 0,
+        "n_docs": 75,
+        "frac_docs_no_journal": 0.5333333333333333,
+        "frac_compounds_no_journal": 0.8209876543209876,
+        "largest_doc": "CHEMBL5726507",
+        "largest_doc_n": 55,
+        "largest_doc_share": 0.11316872427983539,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 457,
+        "n_compounds_unmapped": 0,
+        "n_docs": 22,
+        "frac_docs_no_journal": 0.36363636363636365,
+        "frac_compounds_no_journal": 0.8336980306345734,
+        "largest_doc": "CHEMBL5726845",
+        "largest_doc_n": 164,
+        "largest_doc_share": 0.3588621444201313,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 2886,
+        "n_compounds_unmapped": 0,
+        "n_docs": 93,
+        "frac_docs_no_journal": 0.5053763440860215,
+        "frac_compounds_no_journal": 0.8423423423423424,
+        "largest_doc": "CHEMBL5728039",
+        "largest_doc_n": 725,
+        "largest_doc_share": 0.2512127512127512,
+        "largest_doc_is_article": false
+      }
+    },
+    "CDK4": {
+      "seen_same": {
+        "n_compounds": 104,
+        "n_compounds_unmapped": 0,
+        "n_docs": 11,
+        "frac_docs_no_journal": 0.36363636363636365,
+        "frac_compounds_no_journal": 0.8365384615384616,
+        "largest_doc": "CHEMBL3639038",
+        "largest_doc_n": 56,
+        "largest_doc_share": 0.5384615384615384,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 201,
+        "n_compounds_unmapped": 0,
+        "n_docs": 15,
+        "frac_docs_no_journal": 0.2666666666666667,
+        "frac_compounds_no_journal": 0.845771144278607,
+        "largest_doc": "CHEMBL3639029",
+        "largest_doc_n": 136,
+        "largest_doc_share": 0.6766169154228856,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 368,
+        "n_compounds_unmapped": 0,
+        "n_docs": 38,
+        "frac_docs_no_journal": 0.1842105263157895,
+        "frac_compounds_no_journal": 0.8342391304347826,
+        "largest_doc": "CHEMBL5727719",
+        "largest_doc_n": 135,
+        "largest_doc_share": 0.36684782608695654,
+        "largest_doc_is_article": false
+      }
+    },
+    "CDK9": {
+      "seen_same": {
+        "n_compounds": 194,
+        "n_compounds_unmapped": 0,
+        "n_docs": 10,
+        "frac_docs_no_journal": 0.30000000000000004,
+        "frac_compounds_no_journal": 0.9432989690721649,
+        "largest_doc": "CHEMBL3639207",
+        "largest_doc_n": 122,
+        "largest_doc_share": 0.6288659793814433,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 394,
+        "n_compounds_unmapped": 0,
+        "n_docs": 15,
+        "frac_docs_no_journal": 0.19999999999999996,
+        "frac_compounds_no_journal": 0.9390862944162437,
+        "largest_doc": "CHEMBL3639207",
+        "largest_doc_n": 367,
+        "largest_doc_share": 0.9314720812182741,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 441,
+        "n_compounds_unmapped": 0,
+        "n_docs": 43,
+        "frac_docs_no_journal": 0.18604651162790697,
+        "frac_compounds_no_journal": 0.3718820861678005,
+        "largest_doc": "CHEMBL5727855",
+        "largest_doc_n": 72,
+        "largest_doc_share": 0.16326530612244897,
+        "largest_doc_is_article": false
+      }
+    },
+    "CHK1": {
+      "seen_same": {
+        "n_compounds": 191,
+        "n_compounds_unmapped": 0,
+        "n_docs": 27,
+        "frac_docs_no_journal": 0.03703703703703709,
+        "frac_compounds_no_journal": 0.005235602094240788,
+        "largest_doc": "CHEMBL1145314",
+        "largest_doc_n": 69,
+        "largest_doc_share": 0.3612565445026178,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 133,
+        "n_compounds_unmapped": 0,
+        "n_docs": 14,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL1926634",
+        "largest_doc_n": 36,
+        "largest_doc_share": 0.2706766917293233,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 213,
+        "n_compounds_unmapped": 0,
+        "n_docs": 18,
+        "frac_docs_no_journal": 0.2222222222222222,
+        "frac_compounds_no_journal": 0.2535211267605634,
+        "largest_doc": "CHEMBL4828771",
+        "largest_doc_n": 66,
+        "largest_doc_share": 0.30985915492957744,
+        "largest_doc_is_article": true
+      }
+    },
+    "COX2": {
+      "seen_same": {
+        "n_compounds": 364,
+        "n_compounds_unmapped": 0,
+        "n_docs": 86,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL1138688",
+        "largest_doc_n": 34,
+        "largest_doc_share": 0.09340659340659341,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 212,
+        "n_compounds_unmapped": 0,
+        "n_docs": 26,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL4390656",
+        "largest_doc_n": 22,
+        "largest_doc_share": 0.10377358490566038,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 724,
+        "n_compounds_unmapped": 0,
+        "n_docs": 80,
+        "frac_docs_no_journal": 0.025000000000000022,
+        "frac_compounds_no_journal": 0.002762430939226568,
+        "largest_doc": "CHEMBL5241111",
+        "largest_doc_n": 209,
+        "largest_doc_share": 0.2886740331491713,
+        "largest_doc_is_article": true
+      }
+    },
+    "DPP4": {
+      "seen_same": {
+        "n_compounds": 367,
+        "n_compounds_unmapped": 0,
+        "n_docs": 69,
+        "frac_docs_no_journal": 0.13043478260869568,
+        "frac_compounds_no_journal": 0.04087193460490468,
+        "largest_doc": "CHEMBL1148001",
+        "largest_doc_n": 28,
+        "largest_doc_share": 0.07629427792915532,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 270,
+        "n_compounds_unmapped": 0,
+        "n_docs": 19,
+        "frac_docs_no_journal": 0.052631578947368474,
+        "frac_compounds_no_journal": 0.007407407407407418,
+        "largest_doc": "CHEMBL1140588",
+        "largest_doc_n": 39,
+        "largest_doc_share": 0.14444444444444443,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 274,
+        "n_compounds_unmapped": 0,
+        "n_docs": 23,
+        "frac_docs_no_journal": 0.17391304347826086,
+        "frac_compounds_no_journal": 0.13868613138686137,
+        "largest_doc": "CHEMBL5244277",
+        "largest_doc_n": 55,
+        "largest_doc_share": 0.20072992700729927,
+        "largest_doc_is_article": true
+      }
+    },
+    "EGFR": {
+      "seen_same": {
+        "n_compounds": 482,
+        "n_compounds_unmapped": 0,
+        "n_docs": 100,
+        "frac_docs_no_journal": 0.18000000000000005,
+        "frac_compounds_no_journal": 0.3506224066390041,
+        "largest_doc": "CHEMBL5727286",
+        "largest_doc_n": 45,
+        "largest_doc_share": 0.09336099585062241,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 505,
+        "n_compounds_unmapped": 0,
+        "n_docs": 63,
+        "frac_docs_no_journal": 0.06349206349206349,
+        "frac_compounds_no_journal": 0.26534653465346536,
+        "largest_doc": "CHEMBL5725990",
+        "largest_doc_n": 94,
+        "largest_doc_share": 0.18613861386138614,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 1885,
+        "n_compounds_unmapped": 0,
+        "n_docs": 187,
+        "frac_docs_no_journal": 0.14438502673796794,
+        "frac_compounds_no_journal": 0.6403183023872678,
+        "largest_doc": "CHEMBL5728555",
+        "largest_doc_n": 901,
+        "largest_doc_share": 0.4779840848806366,
+        "largest_doc_is_article": false
+      }
+    },
+    "ERALPHA": {
+      "seen_same": {
+        "n_compounds": 185,
+        "n_compounds_unmapped": 0,
+        "n_docs": 35,
+        "frac_docs_no_journal": 0.02857142857142858,
+        "frac_compounds_no_journal": 0.01621621621621616,
+        "largest_doc": "CHEMBL3774369",
+        "largest_doc_n": 22,
+        "largest_doc_share": 0.11891891891891893,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 174,
+        "n_compounds_unmapped": 0,
+        "n_docs": 21,
+        "frac_docs_no_journal": 0.04761904761904767,
+        "frac_compounds_no_journal": 0.05747126436781613,
+        "largest_doc": "CHEMBL1140390",
+        "largest_doc_n": 22,
+        "largest_doc_share": 0.12643678160919541,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 174,
+        "n_compounds_unmapped": 0,
+        "n_docs": 26,
+        "frac_docs_no_journal": 0.038461538461538436,
+        "frac_compounds_no_journal": 0.005747126436781658,
+        "largest_doc": "CHEMBL4699562",
+        "largest_doc_n": 20,
+        "largest_doc_share": 0.11494252873563218,
+        "largest_doc_is_article": true
+      }
+    },
+    "ERK2": {
+      "seen_same": {
+        "n_compounds": 450,
+        "n_compounds_unmapped": 0,
+        "n_docs": 36,
+        "frac_docs_no_journal": 0.38888888888888884,
+        "frac_compounds_no_journal": 0.8466666666666667,
+        "largest_doc": "CHEMBL5727368",
+        "largest_doc_n": 137,
+        "largest_doc_share": 0.30444444444444446,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 573,
+        "n_compounds_unmapped": 0,
+        "n_docs": 11,
+        "frac_docs_no_journal": 0.18181818181818177,
+        "frac_compounds_no_journal": 0.8778359511343805,
+        "largest_doc": "CHEMBL3638680",
+        "largest_doc_n": 465,
+        "largest_doc_share": 0.8115183246073299,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 224,
+        "n_compounds_unmapped": 0,
+        "n_docs": 20,
+        "frac_docs_no_journal": 0.44999999999999996,
+        "frac_compounds_no_journal": 0.40625,
+        "largest_doc": "CHEMBL5518249",
+        "largest_doc_n": 50,
+        "largest_doc_share": 0.22321428571428573,
+        "largest_doc_is_article": true
+      }
+    },
+    "FGFR1": {
+      "seen_same": {
+        "n_compounds": 286,
+        "n_compounds_unmapped": 0,
+        "n_docs": 47,
+        "frac_docs_no_journal": 0.276595744680851,
+        "frac_compounds_no_journal": 0.7027972027972028,
+        "largest_doc": "CHEMBL3879910",
+        "largest_doc_n": 70,
+        "largest_doc_share": 0.24475524475524477,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 477,
+        "n_compounds_unmapped": 0,
+        "n_docs": 31,
+        "frac_docs_no_journal": 0.22580645161290325,
+        "frac_compounds_no_journal": 0.570230607966457,
+        "largest_doc": "CHEMBL5725726",
+        "largest_doc_n": 140,
+        "largest_doc_share": 0.29350104821802936,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 463,
+        "n_compounds_unmapped": 0,
+        "n_docs": 59,
+        "frac_docs_no_journal": 0.2033898305084746,
+        "frac_compounds_no_journal": 0.32181425485961124,
+        "largest_doc": "CHEMBL5729165",
+        "largest_doc_n": 52,
+        "largest_doc_share": 0.11231101511879049,
+        "largest_doc_is_article": false
+      }
+    },
+    "FXA": {
+      "seen_same": {
+        "n_compounds": 214,
+        "n_compounds_unmapped": 0,
+        "n_docs": 44,
+        "frac_docs_no_journal": 0.022727272727272707,
+        "frac_compounds_no_journal": 0.01869158878504673,
+        "largest_doc": "CHEMBL1155925",
+        "largest_doc_n": 28,
+        "largest_doc_share": 0.1308411214953271,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 204,
+        "n_compounds_unmapped": 0,
+        "n_docs": 15,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL3351225",
+        "largest_doc_n": 47,
+        "largest_doc_share": 0.23039215686274508,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 146,
+        "n_compounds_unmapped": 0,
+        "n_docs": 15,
+        "frac_docs_no_journal": 0.1333333333333333,
+        "frac_compounds_no_journal": 0.0273972602739726,
+        "largest_doc": "CHEMBL4602655",
+        "largest_doc_n": 39,
+        "largest_doc_share": 0.2671232876712329,
+        "largest_doc_is_article": true
+      }
+    },
+    "GR": {
+      "seen_same": {
+        "n_compounds": 99,
+        "n_compounds_unmapped": 0,
+        "n_docs": 29,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL1139605",
+        "largest_doc_n": 12,
+        "largest_doc_share": 0.12121212121212122,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 159,
+        "n_compounds_unmapped": 0,
+        "n_docs": 12,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL1147539",
+        "largest_doc_n": 43,
+        "largest_doc_share": 0.27044025157232704,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 40,
+        "n_compounds_unmapped": 0,
+        "n_docs": 6,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL5236596",
+        "largest_doc_n": 24,
+        "largest_doc_share": 0.6,
+        "largest_doc_is_article": true
+      }
+    },
+    "GSK3B": {
+      "seen_same": {
+        "n_compounds": 268,
+        "n_compounds_unmapped": 0,
+        "n_docs": 61,
+        "frac_docs_no_journal": 0.032786885245901676,
+        "frac_compounds_no_journal": 0.026119402985074647,
+        "largest_doc": "CHEMBL4052768",
+        "largest_doc_n": 22,
+        "largest_doc_share": 0.08208955223880597,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 245,
+        "n_compounds_unmapped": 0,
+        "n_docs": 30,
+        "frac_docs_no_journal": 0.09999999999999998,
+        "frac_compounds_no_journal": 0.1959183673469388,
+        "largest_doc": "CHEMBL5725936",
+        "largest_doc_n": 42,
+        "largest_doc_share": 0.17142857142857143,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 496,
+        "n_compounds_unmapped": 0,
+        "n_docs": 68,
+        "frac_docs_no_journal": 0.08823529411764708,
+        "frac_compounds_no_journal": 0.08870967741935487,
+        "largest_doc": "CHEMBL5321202",
+        "largest_doc_n": 54,
+        "largest_doc_share": 0.10887096774193548,
+        "largest_doc_is_article": true
+      }
+    },
+    "IGF1R": {
+      "seen_same": {
+        "n_compounds": 176,
+        "n_compounds_unmapped": 0,
+        "n_docs": 28,
+        "frac_docs_no_journal": 0.1428571428571429,
+        "frac_compounds_no_journal": 0.5738636363636364,
+        "largest_doc": "CHEMBL3639315",
+        "largest_doc_n": 88,
+        "largest_doc_share": 0.5,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 127,
+        "n_compounds_unmapped": 0,
+        "n_docs": 23,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL3822394",
+        "largest_doc_n": 27,
+        "largest_doc_share": 0.2125984251968504,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 36,
+        "n_compounds_unmapped": 0,
+        "n_docs": 11,
+        "frac_docs_no_journal": 0.2727272727272727,
+        "frac_compounds_no_journal": 0.11111111111111116,
+        "largest_doc": "CHEMBL5352421",
+        "largest_doc_n": 20,
+        "largest_doc_share": 0.5555555555555556,
+        "largest_doc_is_article": true
+      }
+    },
+    "JAK1": {
+      "seen_same": {
+        "n_compounds": 697,
+        "n_compounds_unmapped": 0,
+        "n_docs": 63,
+        "frac_docs_no_journal": 0.47619047619047616,
+        "frac_compounds_no_journal": 0.8177905308464849,
+        "largest_doc": "CHEMBL5726986",
+        "largest_doc_n": 130,
+        "largest_doc_share": 0.18651362984218078,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 817,
+        "n_compounds_unmapped": 0,
+        "n_docs": 11,
+        "frac_docs_no_journal": 0.36363636363636365,
+        "frac_compounds_no_journal": 0.8837209302325582,
+        "largest_doc": "CHEMBL3638646",
+        "largest_doc_n": 561,
+        "largest_doc_share": 0.6866585067319462,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 1467,
+        "n_compounds_unmapped": 0,
+        "n_docs": 77,
+        "frac_docs_no_journal": 0.3246753246753247,
+        "frac_compounds_no_journal": 0.725289706884799,
+        "largest_doc": "CHEMBL5729474",
+        "largest_doc_n": 332,
+        "largest_doc_share": 0.22631220177232447,
+        "largest_doc_is_article": false
+      }
+    },
+    "JAK2": {
+      "seen_same": {
+        "n_compounds": 865,
+        "n_compounds_unmapped": 0,
+        "n_docs": 77,
+        "frac_docs_no_journal": 0.4415584415584416,
+        "frac_compounds_no_journal": 0.7364161849710983,
+        "largest_doc": "CHEMBL5726283",
+        "largest_doc_n": 109,
+        "largest_doc_share": 0.1260115606936416,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 861,
+        "n_compounds_unmapped": 0,
+        "n_docs": 19,
+        "frac_docs_no_journal": 0.26315789473684215,
+        "frac_compounds_no_journal": 0.867595818815331,
+        "largest_doc": "CHEMBL5726986",
+        "largest_doc_n": 329,
+        "largest_doc_share": 0.3821138211382114,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 1414,
+        "n_compounds_unmapped": 0,
+        "n_docs": 90,
+        "frac_docs_no_journal": 0.2777777777777778,
+        "frac_compounds_no_journal": 0.6902404526166903,
+        "largest_doc": "CHEMBL5728991",
+        "largest_doc_n": 333,
+        "largest_doc_share": 0.2355021216407355,
+        "largest_doc_is_article": false
+      }
+    },
+    "JAK3": {
+      "seen_same": {
+        "n_compounds": 553,
+        "n_compounds_unmapped": 0,
+        "n_docs": 74,
+        "frac_docs_no_journal": 0.43243243243243246,
+        "frac_compounds_no_journal": 0.7468354430379747,
+        "largest_doc": "CHEMBL3638802",
+        "largest_doc_n": 107,
+        "largest_doc_share": 0.19349005424954793,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 535,
+        "n_compounds_unmapped": 0,
+        "n_docs": 23,
+        "frac_docs_no_journal": 0.3913043478260869,
+        "frac_compounds_no_journal": 0.8448598130841122,
+        "largest_doc": "CHEMBL5726221",
+        "largest_doc_n": 201,
+        "largest_doc_share": 0.37570093457943926,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 1299,
+        "n_compounds_unmapped": 0,
+        "n_docs": 96,
+        "frac_docs_no_journal": 0.30208333333333337,
+        "frac_compounds_no_journal": 0.7428791377983064,
+        "largest_doc": "CHEMBL5728365",
+        "largest_doc_n": 173,
+        "largest_doc_share": 0.1331793687451886,
+        "largest_doc_is_article": false
+      }
+    },
+    "KDR": {
+      "seen_same": {
+        "n_compounds": 834,
+        "n_compounds_unmapped": 0,
+        "n_docs": 151,
+        "frac_docs_no_journal": 0.11258278145695366,
+        "frac_compounds_no_journal": 0.3705035971223022,
+        "largest_doc": "CHEMBL3639299",
+        "largest_doc_n": 83,
+        "largest_doc_share": 0.09952038369304557,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 891,
+        "n_compounds_unmapped": 0,
+        "n_docs": 73,
+        "frac_docs_no_journal": 0.09589041095890416,
+        "frac_compounds_no_journal": 0.3602693602693603,
+        "largest_doc": "CHEMBL3638801",
+        "largest_doc_n": 277,
+        "largest_doc_share": 0.3108866442199775,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 1008,
+        "n_compounds_unmapped": 0,
+        "n_docs": 122,
+        "frac_docs_no_journal": 0.17213114754098358,
+        "frac_compounds_no_journal": 0.3581349206349206,
+        "largest_doc": "CHEMBL5728123",
+        "largest_doc_n": 92,
+        "largest_doc_share": 0.09126984126984126,
+        "largest_doc_is_article": false
+      }
+    },
+    "LCK": {
+      "seen_same": {
+        "n_compounds": 100,
+        "n_compounds_unmapped": 0,
+        "n_docs": 37,
+        "frac_docs_no_journal": 0.027027027027026973,
+        "frac_compounds_no_journal": 0.010000000000000009,
+        "largest_doc": "CHEMBL1145338",
+        "largest_doc_n": 12,
+        "largest_doc_share": 0.12,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 137,
+        "n_compounds_unmapped": 0,
+        "n_docs": 24,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL1136039",
+        "largest_doc_n": 51,
+        "largest_doc_share": 0.3722627737226277,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 135,
+        "n_compounds_unmapped": 0,
+        "n_docs": 32,
+        "frac_docs_no_journal": 0.15625,
+        "frac_compounds_no_journal": 0.28148148148148144,
+        "largest_doc": "CHEMBL5728954",
+        "largest_doc_n": 33,
+        "largest_doc_share": 0.24444444444444444,
+        "largest_doc_is_article": false
+      }
+    },
+    "MAOA": {
+      "seen_same": {
+        "n_compounds": 247,
+        "n_compounds_unmapped": 0,
+        "n_docs": 66,
+        "frac_docs_no_journal": 0.030303030303030276,
+        "frac_compounds_no_journal": 0.10931174089068829,
+        "largest_doc": "CHEMBL3856248",
+        "largest_doc_n": 21,
+        "largest_doc_share": 0.08502024291497975,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 140,
+        "n_compounds_unmapped": 0,
+        "n_docs": 27,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL3603740",
+        "largest_doc_n": 19,
+        "largest_doc_share": 0.1357142857142857,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 360,
+        "n_compounds_unmapped": 0,
+        "n_docs": 62,
+        "frac_docs_no_journal": 0.032258064516129004,
+        "frac_compounds_no_journal": 0.05277777777777781,
+        "largest_doc": "CHEMBL6103551",
+        "largest_doc_n": 36,
+        "largest_doc_share": 0.1,
+        "largest_doc_is_article": true
+      }
+    },
+    "MAPK14": {
+      "seen_same": {
+        "n_compounds": 468,
+        "n_compounds_unmapped": 0,
+        "n_docs": 79,
+        "frac_docs_no_journal": 0.12658227848101267,
+        "frac_compounds_no_journal": 0.26068376068376065,
+        "largest_doc": "CHEMBL3085714",
+        "largest_doc_n": 34,
+        "largest_doc_share": 0.07264957264957266,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 339,
+        "n_compounds_unmapped": 0,
+        "n_docs": 31,
+        "frac_docs_no_journal": 0.06451612903225812,
+        "frac_compounds_no_journal": 0.04424778761061943,
+        "largest_doc": "CHEMBL3120150",
+        "largest_doc_n": 42,
+        "largest_doc_share": 0.12389380530973451,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 325,
+        "n_compounds_unmapped": 0,
+        "n_docs": 34,
+        "frac_docs_no_journal": 0.3529411764705882,
+        "frac_compounds_no_journal": 0.43692307692307697,
+        "largest_doc": "CHEMBL5729246",
+        "largest_doc_n": 102,
+        "largest_doc_share": 0.31384615384615383,
+        "largest_doc_is_article": false
+      }
+    },
+    "MET": {
+      "seen_same": {
+        "n_compounds": 435,
+        "n_compounds_unmapped": 0,
+        "n_docs": 81,
+        "frac_docs_no_journal": 0.13580246913580252,
+        "frac_compounds_no_journal": 0.1471264367816092,
+        "largest_doc": "CHEMBL1821609",
+        "largest_doc_n": 61,
+        "largest_doc_share": 0.14022988505747128,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 526,
+        "n_compounds_unmapped": 0,
+        "n_docs": 18,
+        "frac_docs_no_journal": 0.11111111111111116,
+        "frac_compounds_no_journal": 0.07034220532319391,
+        "largest_doc": "CHEMBL1821609",
+        "largest_doc_n": 302,
+        "largest_doc_share": 0.5741444866920152,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 597,
+        "n_compounds_unmapped": 0,
+        "n_docs": 64,
+        "frac_docs_no_journal": 0.125,
+        "frac_compounds_no_journal": 0.371859296482412,
+        "largest_doc": "CHEMBL5728706",
+        "largest_doc_n": 143,
+        "largest_doc_share": 0.23953098827470687,
+        "largest_doc_is_article": false
+      }
+    },
+    "MTOR": {
+      "seen_same": {
+        "n_compounds": 752,
+        "n_compounds_unmapped": 0,
+        "n_docs": 47,
+        "frac_docs_no_journal": 0.2978723404255319,
+        "frac_compounds_no_journal": 0.8696808510638298,
+        "largest_doc": "CHEMBL3638592",
+        "largest_doc_n": 291,
+        "largest_doc_share": 0.386968085106383,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 440,
+        "n_compounds_unmapped": 0,
+        "n_docs": 3,
+        "frac_docs_no_journal": 0.6666666666666667,
+        "frac_compounds_no_journal": 0.9954545454545455,
+        "largest_doc": "CHEMBL3638644",
+        "largest_doc_n": 398,
+        "largest_doc_share": 0.9045454545454545,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 464,
+        "n_compounds_unmapped": 0,
+        "n_docs": 52,
+        "frac_docs_no_journal": 0.05769230769230771,
+        "frac_compounds_no_journal": 0.1724137931034483,
+        "largest_doc": "CHEMBL5729432",
+        "largest_doc_n": 60,
+        "largest_doc_share": 0.12931034482758622,
+        "largest_doc_is_article": false
+      }
+    },
+    "PDE5A": {
+      "seen_same": {
+        "n_compounds": 155,
+        "n_compounds_unmapped": 0,
+        "n_docs": 26,
+        "frac_docs_no_journal": 0.15384615384615385,
+        "frac_compounds_no_journal": 0.11612903225806448,
+        "largest_doc": "CHEMBL1649422",
+        "largest_doc_n": 20,
+        "largest_doc_share": 0.12903225806451613,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 147,
+        "n_compounds_unmapped": 0,
+        "n_docs": 13,
+        "frac_docs_no_journal": 0.07692307692307687,
+        "frac_compounds_no_journal": 0.04081632653061229,
+        "largest_doc": "CHEMBL3297680",
+        "largest_doc_n": 45,
+        "largest_doc_share": 0.30612244897959184,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 198,
+        "n_compounds_unmapped": 0,
+        "n_docs": 34,
+        "frac_docs_no_journal": 0.1470588235294118,
+        "frac_compounds_no_journal": 0.2222222222222222,
+        "largest_doc": "CHEMBL5150062",
+        "largest_doc_n": 27,
+        "largest_doc_share": 0.13636363636363635,
+        "largest_doc_is_article": true
+      }
+    },
+    "PIK3CA": {
+      "seen_same": {
+        "n_compounds": 565,
+        "n_compounds_unmapped": 0,
+        "n_docs": 88,
+        "frac_docs_no_journal": 0.18181818181818177,
+        "frac_compounds_no_journal": 0.5079646017699115,
+        "largest_doc": "CHEMBL5725430",
+        "largest_doc_n": 85,
+        "largest_doc_share": 0.1504424778761062,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 620,
+        "n_compounds_unmapped": 0,
+        "n_docs": 24,
+        "frac_docs_no_journal": 0.25,
+        "frac_compounds_no_journal": 0.7451612903225806,
+        "largest_doc": "CHEMBL3639030",
+        "largest_doc_n": 171,
+        "largest_doc_share": 0.27580645161290324,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 1236,
+        "n_compounds_unmapped": 0,
+        "n_docs": 109,
+        "frac_docs_no_journal": 0.09174311926605505,
+        "frac_compounds_no_journal": 0.18527508090614886,
+        "largest_doc": "CHEMBL5729432",
+        "largest_doc_n": 152,
+        "largest_doc_share": 0.12297734627831715,
+        "largest_doc_is_article": false
+      }
+    },
+    "PIK3CB": {
+      "seen_same": {
+        "n_compounds": 175,
+        "n_compounds_unmapped": 0,
+        "n_docs": 50,
+        "frac_docs_no_journal": 0.09999999999999998,
+        "frac_compounds_no_journal": 0.2171428571428572,
+        "largest_doc": "CHEMBL5727163",
+        "largest_doc_n": 32,
+        "largest_doc_share": 0.18285714285714286,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 173,
+        "n_compounds_unmapped": 0,
+        "n_docs": 18,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL4414631",
+        "largest_doc_n": 70,
+        "largest_doc_share": 0.4046242774566474,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 323,
+        "n_compounds_unmapped": 0,
+        "n_docs": 76,
+        "frac_docs_no_journal": 0.052631578947368474,
+        "frac_compounds_no_journal": 0.20433436532507743,
+        "largest_doc": "CHEMBL5728361",
+        "largest_doc_n": 62,
+        "largest_doc_share": 0.19195046439628483,
+        "largest_doc_is_article": false
+      }
+    },
+    "PIK3CD": {
+      "seen_same": {
+        "n_compounds": 786,
+        "n_compounds_unmapped": 0,
+        "n_docs": 82,
+        "frac_docs_no_journal": 0.3414634146341463,
+        "frac_compounds_no_journal": 0.7379134860050891,
+        "largest_doc": "CHEMBL5726624",
+        "largest_doc_n": 135,
+        "largest_doc_share": 0.1717557251908397,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 553,
+        "n_compounds_unmapped": 0,
+        "n_docs": 12,
+        "frac_docs_no_journal": 0.25,
+        "frac_compounds_no_journal": 0.918625678119349,
+        "largest_doc": "CHEMBL5726624",
+        "largest_doc_n": 447,
+        "largest_doc_share": 0.8083182640144665,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 1127,
+        "n_compounds_unmapped": 0,
+        "n_docs": 94,
+        "frac_docs_no_journal": 0.17021276595744683,
+        "frac_compounds_no_journal": 0.35581188997338065,
+        "largest_doc": "CHEMBL5727502",
+        "largest_doc_n": 117,
+        "largest_doc_share": 0.10381543921916593,
+        "largest_doc_is_article": false
+      }
+    },
+    "PIM1": {
+      "seen_same": {
+        "n_compounds": 181,
+        "n_compounds_unmapped": 0,
+        "n_docs": 44,
+        "frac_docs_no_journal": 0.022727272727272707,
+        "frac_compounds_no_journal": 0.027624309392265234,
+        "largest_doc": "CHEMBL4118246",
+        "largest_doc_n": 34,
+        "largest_doc_share": 0.1878453038674033,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 177,
+        "n_compounds_unmapped": 0,
+        "n_docs": 10,
+        "frac_docs_no_journal": 0.0,
+        "frac_compounds_no_journal": 0.0,
+        "largest_doc": "CHEMBL2016532",
+        "largest_doc_n": 40,
+        "largest_doc_share": 0.22598870056497175,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 170,
+        "n_compounds_unmapped": 0,
+        "n_docs": 28,
+        "frac_docs_no_journal": 0.1071428571428571,
+        "frac_compounds_no_journal": 0.02352941176470591,
+        "largest_doc": "CHEMBL4680285",
+        "largest_doc_n": 44,
+        "largest_doc_share": 0.25882352941176473,
+        "largest_doc_is_article": true
+      }
+    },
+    "ROCK1": {
+      "seen_same": {
+        "n_compounds": 84,
+        "n_compounds_unmapped": 0,
+        "n_docs": 17,
+        "frac_docs_no_journal": 0.2941176470588235,
+        "frac_compounds_no_journal": 0.6071428571428572,
+        "largest_doc": "CHEMBL5726860",
+        "largest_doc_n": 35,
+        "largest_doc_share": 0.4166666666666667,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 125,
+        "n_compounds_unmapped": 0,
+        "n_docs": 11,
+        "frac_docs_no_journal": 0.18181818181818177,
+        "frac_compounds_no_journal": 0.632,
+        "largest_doc": "CHEMBL5726102",
+        "largest_doc_n": 76,
+        "largest_doc_share": 0.608,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 436,
+        "n_compounds_unmapped": 0,
+        "n_docs": 34,
+        "frac_docs_no_journal": 0.32352941176470584,
+        "frac_compounds_no_journal": 0.6697247706422018,
+        "largest_doc": "CHEMBL5729205",
+        "largest_doc_n": 109,
+        "largest_doc_share": 0.25,
+        "largest_doc_is_article": false
+      }
+    },
+    "SRC": {
+      "seen_same": {
+        "n_compounds": 156,
+        "n_compounds_unmapped": 0,
+        "n_docs": 57,
+        "frac_docs_no_journal": 0.052631578947368474,
+        "frac_compounds_no_journal": 0.13461538461538458,
+        "largest_doc": "CHEMBL3882733",
+        "largest_doc_n": 19,
+        "largest_doc_share": 0.12179487179487179,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 253,
+        "n_compounds_unmapped": 0,
+        "n_docs": 45,
+        "frac_docs_no_journal": 0.022222222222222254,
+        "frac_compounds_no_journal": 0.3596837944664032,
+        "largest_doc": "CHEMBL3882733",
+        "largest_doc_n": 91,
+        "largest_doc_share": 0.35968379446640314,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 105,
+        "n_compounds_unmapped": 0,
+        "n_docs": 41,
+        "frac_docs_no_journal": 0.14634146341463417,
+        "frac_compounds_no_journal": 0.3904761904761904,
+        "largest_doc": "CHEMBL5728954",
+        "largest_doc_n": 33,
+        "largest_doc_share": 0.3142857142857143,
+        "largest_doc_is_article": false
+      }
+    },
+    "SYK": {
+      "seen_same": {
+        "n_compounds": 568,
+        "n_compounds_unmapped": 0,
+        "n_docs": 46,
+        "frac_docs_no_journal": 0.5652173913043479,
+        "frac_compounds_no_journal": 0.875,
+        "largest_doc": "CHEMBL3639055",
+        "largest_doc_n": 102,
+        "largest_doc_share": 0.1795774647887324,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 928,
+        "n_compounds_unmapped": 0,
+        "n_docs": 15,
+        "frac_docs_no_journal": 0.2666666666666667,
+        "frac_compounds_no_journal": 0.875,
+        "largest_doc": "CHEMBL3639055",
+        "largest_doc_n": 720,
+        "largest_doc_share": 0.7758620689655172,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 204,
+        "n_compounds_unmapped": 0,
+        "n_docs": 22,
+        "frac_docs_no_journal": 0.31818181818181823,
+        "frac_compounds_no_journal": 0.13235294117647056,
+        "largest_doc": "CHEMBL5620426",
+        "largest_doc_n": 35,
+        "largest_doc_share": 0.1715686274509804,
+        "largest_doc_is_article": true
+      }
+    },
+    "THROMBIN": {
+      "seen_same": {
+        "n_compounds": 167,
+        "n_compounds_unmapped": 0,
+        "n_docs": 39,
+        "frac_docs_no_journal": 0.05128205128205132,
+        "frac_compounds_no_journal": 0.029940119760479056,
+        "largest_doc": "CHEMBL3739403",
+        "largest_doc_n": 26,
+        "largest_doc_share": 0.15568862275449102,
+        "largest_doc_is_article": true
+      },
+      "unseen_same": {
+        "n_compounds": 155,
+        "n_compounds_unmapped": 0,
+        "n_docs": 17,
+        "frac_docs_no_journal": 0.05882352941176472,
+        "frac_compounds_no_journal": 0.02580645161290318,
+        "largest_doc": "CHEMBL1142732",
+        "largest_doc_n": 37,
+        "largest_doc_share": 0.23870967741935484,
+        "largest_doc_is_article": true
+      },
+      "unseen_future": {
+        "n_compounds": 252,
+        "n_compounds_unmapped": 0,
+        "n_docs": 14,
+        "frac_docs_no_journal": 0.1428571428571429,
+        "frac_compounds_no_journal": 0.17460317460317465,
+        "largest_doc": "CHEMBL5352455",
+        "largest_doc_n": 75,
+        "largest_doc_share": 0.2976190476190476,
+        "largest_doc_is_article": true
+      }
+    },
+    "TYK2": {
+      "seen_same": {
+        "n_compounds": 303,
+        "n_compounds_unmapped": 0,
+        "n_docs": 41,
+        "frac_docs_no_journal": 0.4390243902439024,
+        "frac_compounds_no_journal": 0.7722772277227723,
+        "largest_doc": "CHEMBL5725597",
+        "largest_doc_n": 127,
+        "largest_doc_share": 0.41914191419141916,
+        "largest_doc_is_article": false
+      },
+      "unseen_same": {
+        "n_compounds": 202,
+        "n_compounds_unmapped": 0,
+        "n_docs": 12,
+        "frac_docs_no_journal": 0.5,
+        "frac_compounds_no_journal": 0.8217821782178218,
+        "largest_doc": "CHEMBL5725665",
+        "largest_doc_n": 82,
+        "largest_doc_share": 0.40594059405940597,
+        "largest_doc_is_article": false
+      },
+      "unseen_future": {
+        "n_compounds": 1027,
+        "n_compounds_unmapped": 0,
+        "n_docs": 55,
+        "frac_docs_no_journal": 0.2909090909090909,
+        "frac_compounds_no_journal": 0.6299902629016554,
+        "largest_doc": "CHEMBL5728991",
+        "largest_doc_n": 366,
+        "largest_doc_share": 0.3563777994157741,
+        "largest_doc_is_article": false
+      }
+    }
+  },
+  "extreme_holdout_targets": {
+    "CDK9": {
+      "largest_doc": "CHEMBL3639207",
+      "largest_doc_share": 0.9314720812182741,
+      "is_article": false
+    },
+    "AURKA": {
+      "largest_doc": "CHEMBL3639326",
+      "largest_doc_share": 0.9487179487179487,
+      "is_article": false
+    },
+    "BRAF": {
+      "largest_doc": "CHEMBL3882735",
+      "largest_doc_share": 0.5319148936170213,
+      "is_article": false
+    },
+    "AKT1": {
+      "largest_doc": "CHEMBL3638978",
+      "largest_doc_share": 0.6397694524495677,
+      "is_article": false
+    },
+    "SYK": {
+      "largest_doc": "CHEMBL3639055",
+      "largest_doc_share": 0.7758620689655172,
+      "is_article": false
+    },
+    "PIK3CD": {
+      "largest_doc": "CHEMBL5726624",
+      "largest_doc_share": 0.8083182640144665,
+      "is_article": false
+    }
+  },
+  "elapsed_s": 1.4
+}

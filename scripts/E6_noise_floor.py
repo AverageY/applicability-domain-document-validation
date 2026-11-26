@@ -18,7 +18,7 @@ split), reframe as "the AD cannot beat inter-lab label noise".
 Output: reports/E6_noise_floor.json / .md
 """
 from __future__ import annotations
-import json, sys, time
+import json, zlib, sys, time
 from pathlib import Path
 import numpy as np, pandas as pd
 from sklearn.metrics import roc_auc_score
@@ -177,7 +177,11 @@ def main():
         tr_same = tr[tr["doc_id"].isin(te_docs)]
         reps = []
         for rep in range(N_REPS):
-            rng = np.random.default_rng(1000 * (rep + 1) + hash(name) % 997)
+            # crc32, not hash(): Python salts string hashing per process, so a
+            # hash()-derived seed makes this simulation irreproducible. Same fix
+            # as det_seed() in E4_group_means.py.
+            rng = np.random.default_rng(
+                1000 * (rep + 1) + zlib.crc32(name.encode()) % 997)
             all_docs = list(te_docs | tr_docs)
             off = {d: rng.normal(0, sig) for d in all_docs}
             tr_p = tr.copy()

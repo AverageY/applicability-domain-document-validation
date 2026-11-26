@@ -22,9 +22,12 @@
     "rest_err_pooled": 0.16695727986050568,
     "overall_err_pooled": 0.1547936607563157,
     "share_sub_pooled": 0.2800878707045348,
-    "n_total": 12746
+    "n_total": 12746,
+    "n_band_targets": 23,
+    "n_band_cells": 45,
+    "n_sample_targets": 34
   },
   "sub_n_total": 3570,
   "definition": "per-compound own/other publications; condition A; capped matched training",
-  "elapsed_s": 491.2
+  "elapsed_s": 48.4
 }

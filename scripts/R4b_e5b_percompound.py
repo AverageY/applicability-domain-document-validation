@@ -50,6 +50,9 @@ def full_sim(te_s, tr_s, chunk=200):
 
 def main():
     t0 = time.time()
+    n_band_targets = 0
+    n_band_cells = 0
+    n_sample_targets = 0
     pm = json.loads((REPORTS / "panel_matched_lgbm.json").read_text())["targets"]
     per = {}
     agg = {"share_own07": [], "share_other07": [], "share_any07": [], "share_both07": [],
@@ -108,10 +111,13 @@ def main():
                         wb.append(roc_auc_score(y[m], r_other[m]))
             if wb:
                 agg["within_band"].append(np.mean(wb))
+                n_band_targets += 1
+                n_band_cells += len(wb)
 
             # subgroup: cross-pub >=0.6 neighbour
             sub = s_other >= 0.6
             if sub.sum() >= 10 and (~sub).sum() >= 10:
+                n_sample_targets += 1
                 agg["sub_n"].append(int(sub.sum())); agg["sub_share"].append(sub.mean())
                 agg["sub_err"].append(y[sub].mean()); agg["rest_err"].append(y[~sub].mean())
                 agg["sub_med_own"].append(float(np.median(s_own[sub])))
@@ -129,6 +135,9 @@ def main():
         "overall_err_pooled": acc["err_num"] / acc["n_den"] if acc["n_den"] else None,
         "share_sub_pooled": acc["sub_n_den"] / acc["n_den"] if acc["n_den"] else None,
         "n_total": acc["n_den"],
+        "n_band_targets": n_band_targets,
+        "n_band_cells": n_band_cells,
+        "n_sample_targets": n_sample_targets,
     }
     out = {"n_targets": len(per), "pooled": pooled, "pooled_rates": pooled_rates,
            "sub_n_total": int(np.sum(agg["sub_n"])),

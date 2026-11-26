@@ -48,9 +48,13 @@ def butina_labels(smiles, cutoff):
     n = len(fps)
     if n == 0:
         return labels
+    # RDKit's Butina.ClusterData reads isDistData as the LOWER triangle, filled
+    # row-major -- np.tril_indices(n, -1), i.e. (1,0), (2,0), (2,1), (3,0), ...
+    # Supplying the upper triangle instead attaches every distance to the wrong
+    # pair, which silently produces clusters unrelated to chemical similarity.
     dists = []
-    for i in range(n):
-        sims = DataStructs.BulkTanimotoSimilarity(fps[i], fps[i + 1:])
+    for i in range(1, n):
+        sims = DataStructs.BulkTanimotoSimilarity(fps[i], fps[:i])
         dists.extend(1.0 - x for x in sims)
     clusters = Butina.ClusterData(dists, n, cutoff, isDistData=True)
     for ci, members in enumerate(clusters):
@@ -268,10 +272,16 @@ def main():
               "(21 targets) — the ~0.05 gap is the imprecision of the weighted "
               "combination on a smaller subset, not a contradiction.", "",
               "Notes: (i) Butina labels are computed PER CELL with deterministic "
-              "sorted-SMILES ordering — independent verification (2026-11-20) found "
-              "the earlier union-of-cells construction order-unstable (A-cell "
-              "retention 0.45–0.57 across constructions; per-cell is primary here, "
-              "and it is the LOWER/stricter value); (ii) the random-group null is "
+              "sorted-SMILES ordering. CORRECTED 2026-11-26: the distance list was "
+              "previously built as the UPPER triangle while RDKit's "
+              "Butina.ClusterData reads isDistData as the LOWER triangle, so every "
+              "distance was attached to the wrong pair and the clusters were not "
+              "chemical series (only 2–32% of pairs at Tanimoto >= 0.7 shared a "
+              "cluster, against 94–97% after the fix). The earlier A-cell range of "
+              "0.45–0.57 'across constructions' was an artifact of that ordering. "
+              "The corrected A-cell retentions are 0.99 (Butina 0.4), 0.88 "
+              "(Butina 0.6) and 0.86 (Butina 0.4, groups of >= 5); (ii) the "
+              "random-group null is "
               f"the mean of {N_RANDOM_DRAWS} deterministic draws per target — single "
               "draws range widely (verification: A-cell 0.39 ± 0.05, B-cell "
               "0.20 ± 0.09 across draws), and the original hash()-salted seed was "

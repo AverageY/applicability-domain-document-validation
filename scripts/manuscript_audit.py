@@ -198,6 +198,33 @@ def main():
     dsa = cvd["deltas"]["S_minus_A"]
     dba = cvd["deltas"]["B_minus_A"]
     point_share = dsa["mean"] / dba["mean"] if dba["mean"] != 0 else float("nan")
+    # Derived, not hardcoded. An earlier version stated the conclusion in prose,
+    # which then contradicted its own numbers once the Butina ordering was fixed.
+    # The share is a ratio of two noisy means, so it needs its own interval:
+    # quoting it as a bare point overstates the precision considerably.
+    _cvd_pt = cvd.get("per_target", {})
+    _sa = np.array([v["delta_S_minus_A"] for v in _cvd_pt.values()], float)
+    _ba = np.array([v["delta_B_minus_A"] for v in _cvd_pt.values()], float)
+    _rng = np.random.default_rng(42)
+    _draws = []
+    for _ in range(10000):
+        _i = _rng.integers(0, len(_sa), len(_sa))
+        _den = _ba[_i].mean()
+        if _den != 0:
+            _draws.append(_sa[_i].mean() / _den)
+    share_ci = [float(np.percentile(_draws, 2.5)), float(np.percentile(_draws, 97.5))]
+    _excl = dsa["ci"][1] < 0 or dsa["ci"][0] > 0
+    a7_note = (
+        f"Delta S-A = {dsa['mean']:+.3f} [{dsa['ci'][0]:+.3f}, {dsa['ci'][1]:+.3f}]; "
+        f"Delta B-A = {dba['mean']:+.3f} [{dba['ci'][0]:+.3f}, {dba['ci'][1]:+.3f}]. "
+        + ("Cluster holdout COSTS AD skill and the interval excludes zero, so the "
+           f"share of the A->B degradation attributable to chemical-cluster removal "
+           f"is {100*point_share:.0f}% [{100*share_ci[0]:.0f}%, {100*share_ci[1]:.0f}%]."
+           if (dsa["mean"] < 0 and _excl) else
+           "The interval includes zero, so no cluster effect is detectable; a point "
+           "ratio should not be read as a share.")
+        + " Both deltas come from cluster_vs_doc.json; check its n_targets, which "
+          "changes when cluster viability changes.")
 
     # ---- A5, A6, A4 ----
     cov = coverage_rmse()
@@ -224,12 +251,8 @@ def main():
         "A6_threshold_deltas": thr_tab,
         "A7_cluster_share": {
             "S_minus_A": dsa, "B_minus_A": dba,
-            "point_share": float(point_share),
-            "note": "S−A is +0.009 (a small GAIN, CI includes 0); the point "
-                    "ratio |S−A|/|B−A| ≈ 10% has the WRONG SIGN for 'explains "
-                    "10% of the degradation'. Correct claim: clusters account "
-                    "for none of the degradation (point estimate slightly "
-                    "positive, CI includes zero)."},
+            "point_share": float(point_share), "point_share_ci": share_ci,
+            "note": a7_note},
     }
     (REPORTS / "manuscript_audit.json").write_text(json.dumps(out, indent=2))
 
@@ -305,12 +328,7 @@ def main():
           f"cluster_vs_doc.json: Δ S−A = {dsa['mean']:+.3f} "
           f"[{dsa['ci'][0]:+.3f}, {dsa['ci'][1]:+.3f}]; Δ B−A = {dba['mean']:+.3f} "
           f"[{dba['ci'][0]:+.3f}, {dba['ci'][1]:+.3f}].",
-          "", "The point ratio |Δ S−A| / |Δ B−A| ≈ 10% has the WRONG SIGN for "
-          "'clusters explain 10% of the degradation' — S is slightly ABOVE A, so "
-          "cluster holdout costs nothing (point estimate is a small gain; CI includes "
-          "zero). §3.3's 'approximately 10%' must be replaced with 'none detectable' "
-          "(point estimate +0.009, CI includes zero), matching the abstract and the "
-          "plain-language summary."]
+          "", a7_note]
     (REPORTS / "manuscript_audit.md").write_text("\n".join(L) + "\n")
     print("wrote reports/manuscript_audit.md")
 

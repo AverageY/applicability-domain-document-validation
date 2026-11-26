@@ -136,11 +136,8 @@
       }
     },
     "cluster_vs_doc": {
-      "n": 37,
-      "skipped": {
-        "ABL1": "cell not viable",
-        "ERALPHA": "cell not viable"
-      }
+      "n": 39,
+      "skipped": {}
     },
     "decomposition_table5": {
       "n": 21
@@ -259,20 +256,24 @@
   },
   "A7_cluster_share": {
     "S_minus_A": {
-      "mean": 0.008973369670516358,
+      "mean": -0.054076290878710936,
       "ci": [
-        -0.023556963932525394,
-        0.04044454242140219
+        -0.08792957817664522,
+        -0.020573712421558168
       ]
     },
     "B_minus_A": {
-      "mean": -0.0903333552741985,
+      "mean": -0.09734211761376975,
       "ci": [
-        -0.13231476295063793,
-        -0.045957627320430655
+        -0.1417709454273486,
+        -0.052780513681300247
       ]
     },
-    "point_share": -0.09933617148702745,
-    "note": "S\u2212A is +0.009 (a small GAIN, CI includes 0); the point ratio |S\u2212A|/|B\u2212A| \u2248 10% has the WRONG SIGN for 'explains 10% of the degradation'. Correct claim: clusters account for none of the degradation (point estimate slightly positive, CI includes zero)."
+    "point_share": 0.5555281948279852,
+    "point_share_ci": [
+      0.23229889193201178,
+      1.0308043948140964
+    ],
+    "note": "Delta S-A = -0.054 [-0.088, -0.021]; Delta B-A = -0.097 [-0.142, -0.053]. Cluster holdout COSTS AD skill and the interval excludes zero, so the share of the A->B degradation attributable to chemical-cluster removal is 56% [23%, 103%]. Both deltas come from cluster_vs_doc.json; check its n_targets, which changes when cluster viability changes."
   }
 }

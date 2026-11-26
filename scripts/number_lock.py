@@ -21,6 +21,23 @@ are still bound, deterministically, but counted and reported: a coincidental
 binding means a later legitimate change to the real source would not propagate,
 so that count is the honest measure of how much of the lock is load-bearing.
 
+Read that count before trusting this module. In practice it is 606 of 608, and
+it was 597 of 598 for v5, so almost every binding is to *a* path that renders
+the same string rather than to the number's true source. What this module
+therefore guarantees is narrow but real: a value bound here cannot silently
+change, and a mistyped digit in the manuscript fails the check (the selftest
+confirms 300 of 300 corruptions caught). It is a drift-and-typo detector, not
+a provenance verifier -- despite "binds" above. Provenance is established in
+`fill_placeholders.py`, where every number must resolve from a named artifact
+path or cite one in prose, and the build fails if it cannot.
+
+Two blind spots follow from CLAIM below, which matches only values with two to
+four decimal places: integer percentages are invisible to it, and so are
+one-decimal values. An unsourced integer percentage can therefore pass every
+check here. The fill gate covers both at their source, which is the stronger
+place to catch them; extending CLAIM would also require wiring
+`config/number_lock_allow.json`, which nothing currently reads.
+
 Usage:
     python scripts/number_lock.py --build      # construct/refresh the registry
     python scripts/number_lock.py              # check against frozen artifacts

@@ -1,126 +1,176 @@
 {
   "definition": "share of S2 test publications contributing at least one training compound (build_S2 doc_overlap_frac)",
-  "n_targets": 23,
-  "mean": 0.6596081185109112,
-  "median": 0.6615384615384615,
-  "min": 0.3780487804878049,
-  "max": 0.8833333333333333,
+  "n_targets": 33,
+  "mean": 0.6029578640730578,
+  "median": 0.6153846153846154,
+  "min": 0.25,
+  "max": 0.8571428571428571,
   "per_target": {
+    "ABL1": {
+      "doc_overlap_frac": 0.4375,
+      "n_train": 320,
+      "tau": 0.999957275390625
+    },
     "ACHE": {
-      "doc_overlap_frac": 0.5277777777777778,
-      "n_train": 1222,
-      "tau": 0.499993896484375
+      "doc_overlap_frac": 0.5952380952380952,
+      "n_train": 1634,
+      "tau": 0.492559814453125
+    },
+    "AKT1": {
+      "doc_overlap_frac": 0.5,
+      "n_train": 546,
+      "tau": 0.46478881835937497
+    },
+    "ALOX5": {
+      "doc_overlap_frac": 0.5833333333333334,
+      "n_train": 385,
+      "tau": 0.40625610351562497
+    },
+    "AURKA": {
+      "doc_overlap_frac": 0.25,
+      "n_train": 468,
+      "tau": 0.34345092773437497
     },
     "BTK": {
-      "doc_overlap_frac": 0.6145833333333334,
-      "n_train": 505,
-      "tau": 0.613299560546875
+      "doc_overlap_frac": 0.7272727272727273,
+      "n_train": 2225,
+      "tau": 0.666705322265625
+    },
+    "CHK1": {
+      "doc_overlap_frac": 0.8,
+      "n_train": 409,
+      "tau": 0.43026733398437494
     },
     "COX2": {
-      "doc_overlap_frac": 0.525,
-      "n_train": 918,
-      "tau": 0.4035217285156249
+      "doc_overlap_frac": 0.5909090909090909,
+      "n_train": 1032,
+      "tau": 0.422576904296875
     },
     "DPP4": {
-      "doc_overlap_frac": 0.864406779661017,
-      "n_train": 846,
-      "tau": 0.575360107421875
+      "doc_overlap_frac": 0.7777777777777778,
+      "n_train": 1205,
+      "tau": 0.607147216796875
     },
     "EGFR": {
-      "doc_overlap_frac": 0.3780487804878049,
-      "n_train": 860,
-      "tau": 0.473675537109375
+      "doc_overlap_frac": 0.3561643835616438,
+      "n_train": 1583,
+      "tau": 0.482733154296875
+    },
+    "ERALPHA": {
+      "doc_overlap_frac": 0.42424242424242425,
+      "n_train": 482,
+      "tau": 0.444451904296875
     },
     "ERK2": {
-      "doc_overlap_frac": 0.8611111111111112,
-      "n_train": 634,
-      "tau": 0.6363708496093752
+      "doc_overlap_frac": 0.8571428571428571,
+      "n_train": 2113,
+      "tau": 0.680889892578125
+    },
+    "FGFR1": {
+      "doc_overlap_frac": 0.5588235294117647,
+      "n_train": 1490,
+      "tau": 0.7049011230468751
     },
     "FXA": {
-      "doc_overlap_frac": 0.5,
-      "n_train": 358,
-      "tau": 0.5128112792968751
+      "doc_overlap_frac": 0.7272727272727273,
+      "n_train": 767,
+      "tau": 0.587493896484375
+    },
+    "GR": {
+      "doc_overlap_frac": 0.6153846153846154,
+      "n_train": 394,
+      "tau": 0.47615356445312496
     },
     "GSK3B": {
-      "doc_overlap_frac": 0.6595744680851063,
-      "n_train": 552,
-      "tau": 0.49153442382812507
+      "doc_overlap_frac": 0.6037735849056604,
+      "n_train": 983,
+      "tau": 0.566986083984375
     },
     "JAK1": {
-      "doc_overlap_frac": 0.7291666666666666,
-      "n_train": 813,
-      "tau": 0.558441162109375
+      "doc_overlap_frac": 0.6666666666666666,
+      "n_train": 2148,
+      "tau": 0.568438720703125
     },
     "JAK2": {
-      "doc_overlap_frac": 0.8648648648648649,
-      "n_train": 1703,
-      "tau": 0.585101318359375
+      "doc_overlap_frac": 0.7068965517241379,
+      "n_train": 3000,
+      "tau": 0.638336181640625
     },
     "JAK3": {
-      "doc_overlap_frac": 0.6666666666666666,
-      "n_train": 710,
-      "tau": 0.552203369140625
+      "doc_overlap_frac": 0.7380952380952381,
+      "n_train": 1575,
+      "tau": 0.560406494140625
     },
     "KDR": {
-      "doc_overlap_frac": 0.55,
-      "n_train": 1032,
-      "tau": 0.422235107421875
+      "doc_overlap_frac": 0.42342342342342343,
+      "n_train": 2403,
+      "tau": 0.43838500976562494
+    },
+    "LCK": {
+      "doc_overlap_frac": 0.28125,
+      "n_train": 327,
+      "tau": 0.45786743164062504
     },
     "MAOA": {
-      "doc_overlap_frac": 0.5555555555555556,
-      "n_train": 613,
-      "tau": 0.400018310546875
+      "doc_overlap_frac": 0.5142857142857142,
+      "n_train": 679,
+      "tau": 0.42103881835937496
     },
     "MAPK14": {
-      "doc_overlap_frac": 0.6615384615384615,
-      "n_train": 583,
-      "tau": 0.489569091796875
+      "doc_overlap_frac": 0.6346153846153846,
+      "n_train": 1112,
+      "tau": 0.49512329101562497
     },
     "MET": {
-      "doc_overlap_frac": 0.6714285714285714,
-      "n_train": 1024,
-      "tau": 0.5999694824218751
+      "doc_overlap_frac": 0.640625,
+      "n_train": 1759,
+      "tau": 0.657135009765625
     },
     "MTOR": {
-      "doc_overlap_frac": 0.85,
-      "n_train": 931,
-      "tau": 0.6097961425781249
+      "doc_overlap_frac": 0.6923076923076923,
+      "n_train": 1499,
+      "tau": 0.999957275390625
     },
     "PIK3CA": {
-      "doc_overlap_frac": 0.5352112676056338,
-      "n_train": 784,
-      "tau": 0.499993896484375
+      "doc_overlap_frac": 0.625,
+      "n_train": 1638,
+      "tau": 0.521099853515625
     },
     "PIK3CB": {
-      "doc_overlap_frac": 0.5918367346938775,
-      "n_train": 478,
-      "tau": 0.613299560546875
+      "doc_overlap_frac": 0.5925925925925926,
+      "n_train": 739,
+      "tau": 0.642864990234375
     },
     "PIK3CD": {
-      "doc_overlap_frac": 0.8833333333333333,
-      "n_train": 2268,
-      "tau": 0.689178466796875
+      "doc_overlap_frac": 0.8541666666666666,
+      "n_train": 3000,
+      "tau": 0.999957275390625
     },
     "PIM1": {
-      "doc_overlap_frac": 0.7666666666666667,
-      "n_train": 376,
-      "tau": 0.485296630859375
+      "doc_overlap_frac": 0.7931034482758621,
+      "n_train": 565,
+      "tau": 0.49315795898437503
     },
     "SRC": {
-      "doc_overlap_frac": 0.5416666666666666,
-      "n_train": 542,
-      "tau": 0.6363708496093752
+      "doc_overlap_frac": 0.43636363636363634,
+      "n_train": 623,
+      "tau": 0.999957275390625
+    },
+    "SYK": {
+      "doc_overlap_frac": 0.4375,
+      "n_train": 482,
+      "tau": 0.37361450195312496
     },
     "THROMBIN": {
-      "doc_overlap_frac": 0.6666666666666666,
-      "n_train": 358,
-      "tau": 0.657135009765625
+      "doc_overlap_frac": 0.75,
+      "n_train": 462,
+      "tau": 0.7794128417968751
     },
     "TYK2": {
       "doc_overlap_frac": 0.7058823529411765,
-      "n_train": 585,
-      "tau": 0.635174560546875
+      "n_train": 1018,
+      "tau": 0.684906005859375
     }
   },
-  "elapsed_s": 51.5
+  "elapsed_s": 60.9
 }

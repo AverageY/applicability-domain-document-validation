@@ -11,18 +11,18 @@
       "unseen_future": NaN
     },
     "butina_04": {
-      "seen_same": 0.5313121483489907,
-      "unseen_same": 0.4616856672844518,
+      "seen_same": 0.988569440855595,
+      "unseen_same": 0.9235096393883867,
       "unseen_future": NaN
     },
     "butina_04_min5": {
-      "seen_same": 0.3578614491818124,
-      "unseen_same": 0.254868850543798,
+      "seen_same": 0.8567617597148883,
+      "unseen_same": 1.0167671932903652,
       "unseen_future": NaN
     },
     "butina_06": {
-      "seen_same": 0.41319390777605836,
-      "unseen_same": 0.40340102419603296,
+      "seen_same": 0.8769723966508449,
+      "unseen_same": 0.9420985675910697,
       "unseen_future": NaN
     },
     "scaffold": {
@@ -51,8 +51,8 @@
       "unseen_future": NaN
     }
   },
-  "verdict": "PASS",
+  "verdict": "FAIL",
   "k_match": 3,
   "n_targets": 39,
-  "elapsed_s": 22.5
+  "elapsed_s": 21.1
 }

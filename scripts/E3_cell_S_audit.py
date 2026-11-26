@@ -65,9 +65,10 @@ def butina_labels_from_fps(fps, n, cutoff):
     """Butina cluster on precomputed fingerprints; identical result to
     cluster_vs_doc.butina_clusters (same distance order), faster via Bulk.
     cutoff is a Tanimoto DISTANCE cutoff."""
+    # Lower triangle, row-major: see the note in cluster_vs_doc.butina_clusters.
     dists = []
-    for i in range(n):
-        sims = DataStructs.BulkTanimotoSimilarity(fps[i], fps[i + 1:])
+    for i in range(1, n):
+        sims = DataStructs.BulkTanimotoSimilarity(fps[i], fps[:i])
         dists.extend(1.0 - s for s in sims)
     from rdkit.ML.Cluster import Butina
     clusters = Butina.ClusterData(dists, n, cutoff, isDistData=True)

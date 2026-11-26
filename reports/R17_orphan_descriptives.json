@@ -90,8 +90,8 @@
     }
   },
   "cond_B_plain_restriction": {
-    "n_targets": 23,
-    "auc": 0.6041768920442248
+    "n_targets": 33,
+    "auc": 0.5759081673004681
   },
   "swap_mae": {
     "before": 0.6756744667486709,

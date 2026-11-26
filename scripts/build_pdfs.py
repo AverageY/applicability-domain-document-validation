@@ -97,25 +97,12 @@ def _size_images(html: str, base: Path) -> str:
 # preprint_chemrxiv.pdf. Each entry must match the manuscript exactly, and the
 # build fails loudly if one stops matching, so the two versions cannot drift
 # apart silently.
-PREPRINT_SUBSTITUTIONS = [
-    (
-        "**AI-tool use disclosure (ACS policy).** AI-assisted tools were used for "
-        "analysis-code generation, manuscript drafting and independent numerical "
-        "verification. All results, claims and text were reviewed, verified and "
-        "approved by the authors, who take full responsibility for the content.",
-
-        "**AI-tool use disclosure.** This work used AI coding assistants throughout. "
-        "OpenCode and Claude Code (Anthropic Claude models) were used to generate and "
-        "revise the analysis scripts in the released repository, to draft and revise "
-        "manuscript text, and to run automated verification passes that checked numeric "
-        "claims in the manuscript against the frozen analysis artifacts. The research "
-        "question, the experimental design, the choice of evaluation conditions and the "
-        "conclusions are the authors'. Every analysis script and every frozen artifact "
-        "is released, so all reported numbers can be recomputed independently of the "
-        "tools used to produce them. The authors reviewed and approved all content and "
-        "take full responsibility for it, including any errors the tools introduced."
-    ),
-]
+# Empty by design. The manuscript and the preprint now carry one identical
+# AI-tool disclosure (2.8), so there is nothing to swap and no way for the two
+# versions to drift apart. Add an entry here only if a venue ever requires
+# wording the other must not carry; the guard in build() still enforces that
+# any entry added must keep matching the manuscript.
+PREPRINT_SUBSTITUTIONS: list[tuple[str, str]] = []
 
 
 def md_to_html(md_path: Path, preprint: bool = False) -> str:

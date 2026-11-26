@@ -222,7 +222,10 @@ def render_md(report: dict) -> str:
     c_eq_a, c_eq_b, c_eq_c = c["A"], c["B"], c["C"]
     c_dab_eq, c_dab_ci, shrink_c = c["dAB"], c["dAB_ci"], c["shrinkage"]
     ipw_aucs, ipw_dab = report["d_ipw"]["aucs"], report["d_ipw"]["dAB"]
-    shrink_ipw = (ipw_dab / raw_dab_eq) if raw_dab_eq else float("nan")
+    # IPW is compound-pooled, so its raw denominator is the compound-pooled
+    # A->B drop, not the equal-target drop used by the (b)/(c) rows.
+    raw_dab_compound = (raw[CELLS[1]]["compound"] - raw[CELLS[0]]["compound"])
+    shrink_ipw = (ipw_dab / raw_dab_compound) if raw_dab_compound else float("nan")
     verdict = report["verdict"]
     ovl = " ".join(f"{c}: {r['mean_rate']:.3f}" for c, r in overlap_report.items())
     lines = ["# E1: Matched-composition control — is A→B just test-set difficulty?", "",
@@ -266,10 +269,10 @@ def render_md(report: dict) -> str:
               "confound; it is the signal itself. The AD detects errors precisely "
               "because same-document training compounds make similar test compounds "
               "well-predicted. Forcing cell A's (similarity, error) relationship onto "
-              "cell B's deletes the mechanism, not a nuisance. This is confirmed "
-              "independently by E5: an AD built only from same-document training "
-              "compounds (AD_same AUC 0.713) carries the entire signal, while an AD "
-              "built only from other-document compounds is at chance (0.501).", "",
+              "cell B's deletes the mechanism, not a nuisance. The per-compound "
+              "decomposition in R4 and R4b corroborates this, separating own-publication "
+              "from other-publication training without the publication-set approximation "
+              "used here.", "",
               "## Relation to §3.6 ('not consistently detectable under common support')", "",
               "The manuscript's statement reflects the (c)-style conditioning: once the "
               "common-support comparison also matches error prevalence within "

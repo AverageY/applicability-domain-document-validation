@@ -74,12 +74,12 @@
 |---|---|
 | raw_A | 0.664 |
 | raw_B | 0.568 |
-| auc_pert | 0.671 |
-| auc_true | 0.640 |
-| auc_same_pert | 0.673 |
-| auc_other_pert | 0.524 |
+| auc_pert | 0.665 |
+| auc_true | 0.632 |
+| auc_same_pert | 0.669 |
+| auc_other_pert | 0.513 |
 | prev_pert | — |
 
-**Interpretation: SUFFICIENT — document-level offsets at the measured inter-document noise SD could produce the full cell-A AD signal (0.671 vs raw 0.664, and ~70% of the same/other split). This is a sufficiency result only: E6b's cross-document-label analysis (BTK 0.642, EGFR 0.802, JAK3 0.879) indicates the signal is not purely a label-noise artifact, so noise is not established as necessary. The necessity side is tested directly in E6d (document-centered labels).**
+**Interpretation: REPRODUCED: document-level offsets at the estimated inter-document noise SD generate a same-document AD signal at least as large as the observed cell-A signal — the AD cannot beat inter-lab label noise.**
 
-Same-doc minus other-doc AUC under perturbation: +0.149 (positive = offsets generate a same-document AD signal).
+Same-doc minus other-doc AUC under perturbation: +0.155 (positive = offsets generate a same-document AD signal).

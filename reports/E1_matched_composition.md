@@ -17,13 +17,13 @@ P(err>1) vs 0.05-wide max-sim bins, pooled across targets. Rate ranges: seen_sam
 
 **Verdict: INCONCLUSIVE**
 
-PASS requires A→B CI excluding 0 under (b) AND (c) with ≥50% retention. FAIL requires CI including 0 and |Δ| < 0.03 under both. Observed: retention is a RANGE — a third to three quarters (IPW 31%, sim-equalized 73%; sim+err-equalized 5% deletes the signal). The (b) CI excludes 0 (-0.070 [-0.133, -0.011]); (c) retains 5% (-0.005 [-0.012, +0.002]) — the two criteria disagree, hence INCONCLUSIVE.
+PASS requires A→B CI excluding 0 under (b) AND (c) with ≥50% retention. FAIL requires CI including 0 and |Δ| < 0.03 under both. Observed: retention is a RANGE — a third to three quarters (IPW 22%, sim-equalized 73%; sim+err-equalized 5% deletes the signal). The (b) CI excludes 0 (-0.070 [-0.133, -0.011]); (c) retains 5% (-0.005 [-0.012, +0.002]) — the two criteria disagree, hence INCONCLUSIVE.
 
 ## Interpretation: why (c) kills the delta
 
 Equalizing similarity alone (b) — the legitimate confound control — leaves the A→B drop largely intact (73% retained, CI excludes zero): range restriction and test-set difficulty do NOT explain the drop.
 
-Equalizing error prevalence within similarity bins (c) also removes the outcome's dependence on similarity — but that dependence is not a confound; it is the signal itself. The AD detects errors precisely because same-document training compounds make similar test compounds well-predicted. Forcing cell A's (similarity, error) relationship onto cell B's deletes the mechanism, not a nuisance. This is confirmed independently by E5: an AD built only from same-document training compounds (AD_same AUC 0.713) carries the entire signal, while an AD built only from other-document compounds is at chance (0.501).
+Equalizing error prevalence within similarity bins (c) also removes the outcome's dependence on similarity — but that dependence is not a confound; it is the signal itself. The AD detects errors precisely because same-document training compounds make similar test compounds well-predicted. Forcing cell A's (similarity, error) relationship onto cell B's deletes the mechanism, not a nuisance. The per-compound decomposition in R4 and R4b corroborates this, separating own-publication from other-publication training without the publication-set approximation used here.
 
 ## Relation to §3.6 ('not consistently detectable under common support')
 

@@ -1,0 +1,626 @@
+{
+ "_comment": "Each entry binds a manuscript claim to a predicate over frozen artifacts. Checked by scripts/claim_lock.py. A failure means the text asserts something the artifacts no longer support -- re-read the named sections before editing this file. severity=warn is reported but does not fail the build.",
+ "claims": [
+  {
+   "id": "verdict__E11_neighbor_stratified",
+   "claim": "E11_neighbor_stratified's pre-registered verdict is unchanged",
+   "sections": [
+    "3.3"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E11_neighbor_stratified.json:verdict",
+    "expected": "PROVENANCE-MATTERS \u2014 even with a close (>= 0.7) other-paper neighbour, B-Hi compounds keep",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E1_matched_composition",
+   "claim": "E1_matched_composition's pre-registered verdict is unchanged",
+   "sections": [
+    "3.6"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E1_matched_composition.json:verdict",
+    "expected": "INCONCLUSIVE",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E2b_similarity_swap",
+   "claim": "E2b_similarity_swap's pre-registered verdict is unchanged",
+   "sections": [],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E2b_similarity_swap.json:verdict",
+    "expected": "FAIL (paper beyond similarity): even on the coverage subset \u2014 where each compound's AD sco",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E2b_similarity_swap_full",
+   "claim": "E2b_similarity_swap_full's pre-registered verdict is unchanged",
+   "sections": [
+    "3.5"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E2b_similarity_swap_full.json:verdict",
+    "expected": "PASS (similarity operative): on the score-preserving coverage subset, removing same-paper ",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E3_cell_S_audit",
+   "claim": "E3_cell_S_audit's pre-registered verdict is unchanged",
+   "sections": [
+    "3.5",
+    "4.1",
+    "4.2"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E3_cell_S_audit.json:verdict",
+    "expected": "FAIL",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E4_group_means",
+   "claim": "E4_group_means's pre-registered verdict is unchanged",
+   "sections": [
+    "3.4",
+    "3.5"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E4_group_means.json:verdict",
+    "expected": "FAIL",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E5_coverage_conditioning",
+   "claim": "E5_coverage_conditioning's pre-registered verdict is unchanged",
+   "sections": [],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E5_coverage_conditioning.json:verdict",
+    "expected": "PASS",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E5_coverage_conditioning_full",
+   "claim": "E5_coverage_conditioning_full's pre-registered verdict is unchanged",
+   "sections": [
+    "3.3"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E5_coverage_conditioning_full.json:verdict",
+    "expected": "PASS",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E5b_range_matched",
+   "claim": "E5b_range_matched's pre-registered verdict is unchanged",
+   "sections": [],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E5b_range_matched.json:verdict",
+    "expected": "PASS (document beyond range): even within same-doc similarity bands the other-doc score ca",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E5b_range_matched_full",
+   "claim": "E5b_range_matched_full's pre-registered verdict is unchanged",
+   "sections": [
+    "3.5"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E5b_range_matched_full.json:verdict",
+    "expected": "PASS (document beyond range): even within same-doc similarity bands the other-doc score ca",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E6_noise_floor",
+   "claim": "E6_noise_floor's pre-registered verdict is unchanged",
+   "sections": [
+    "3.6"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E6_noise_floor.json:interpretation",
+    "expected": "REPRODUCED: document-level offsets at the estimated inter-document noise SD generate a sam",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E6d_necessity",
+   "claim": "E6d_necessity's pre-registered verdict is unchanged",
+   "sections": [
+    "3.6"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E6d_necessity.json:verdict",
+    "expected": "NOT NECESSARY \u2014 the AD signal survives removal of document-level label structure (retentio",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E8b_model_scores",
+   "claim": "E8b_model_scores's pre-registered verdict is unchanged",
+   "sections": [],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E8b_model_scores.json:verdict",
+    "expected": "PARTIAL (A\u2192B drop holds for variance-based scores \u2014 RF tree variance and bagged-LightGBM v",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__E8b_model_scores_full",
+   "claim": "E8b_model_scores_full's pre-registered verdict is unchanged",
+   "sections": [
+    "3.7"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "E8b_model_scores_full.json:verdict",
+    "expected": "PARTIAL (A\u2192B drop holds for variance-based scores \u2014 RF tree variance and bagged-LightGBM v",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__R10_calibrated_gate",
+   "claim": "R10_calibrated_gate's pre-registered verdict is unchanged",
+   "sections": [
+    "3.8"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "R10_calibrated_gate.json:verdict",
+    "expected": "CALIBRATION-IS-CONDITION-DEPENDENT \u2014 under conventional validation the gate calibrates hon",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "verdict__R11_between_publication_channel",
+   "claim": "R11_between_publication_channel's pre-registered verdict is unchanged",
+   "sections": [
+    "3.4"
+   ],
+   "check": {
+    "kind": "verdict_equals",
+    "value": "R11_between_publication_channel.json:verdict",
+    "expected": "CHANNEL-COLLAPSES \u2014 the between-publication component of the AD signal falls from 0.624 to",
+    "prefix": true
+   },
+   "note": "A flipped verdict is the signal that prose needs re-reading. E4 flipping PASS->FAIL is what exposed the Butina ordering bug."
+  },
+  {
+   "id": "headline_ladder_monotone",
+   "claim": "The AD's error-detection AUC falls across A, B and C (equal-target pooling)",
+   "sections": [
+    "Abstract",
+    "3.1",
+    "5"
+   ],
+   "check": {
+    "kind": "ordered_decreasing",
+    "values": [
+     "E1_matched_composition.json:raw.AUCs.seen_same.equal",
+     "E1_matched_composition.json:raw.AUCs.unseen_same.equal",
+     "E1_matched_composition.json:raw.AUCs.unseen_future.equal"
+    ]
+   }
+  },
+  {
+   "id": "cluster_holdout_costs_skill",
+   "claim": "A Butina-0.4 cluster holdout costs AD skill; its interval excludes zero",
+   "sections": [
+    "Abstract",
+    "1",
+    "3.5",
+    "4.2",
+    "5"
+   ],
+   "check": {
+    "kind": "ci_excludes_zero",
+    "ci": "cluster_vs_doc.json:deltas.S_minus_A.ci",
+    "direction": "negative"
+   },
+   "forbid": [
+    "removing chemical families does nothing",
+    "cluster holdout costs nothing",
+    "leaves the ad unchanged",
+    "the ad did not change",
+    "leaves those neighbours in place"
+   ],
+   "note": "This is the claim that was false for six review rounds."
+  },
+  {
+   "id": "publication_holdout_costs_more_than_cluster",
+   "claim": "Removing papers costs more than removing chemical families",
+   "sections": [
+    "3.5",
+    "4.2"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "cluster_vs_doc.json:deltas.S_minus_A.mean",
+    "right": "cluster_vs_doc.json:deltas.B_minus_A.mean"
+   }
+  },
+  {
+   "id": "document_effect_beyond_clusters_undetermined",
+   "claim": "The document effect beyond chemical clusters is not established; B-S covers zero",
+   "sections": [
+    "3.5",
+    "4.2"
+   ],
+   "check": {
+    "kind": "ci_includes_zero",
+    "ci": "cluster_vs_doc.json:deltas.B_minus_S.ci"
+   },
+   "forbid": [
+    "beyond chemical-series structure is established"
+   ]
+  },
+  {
+   "id": "s2_reaches_publication_holdout_level",
+   "claim": "S2 (look-alikes removed, papers kept) is indistinguishable from B",
+   "sections": [
+    "3.5",
+    "4.1"
+   ],
+   "check": {
+    "kind": "ci_includes_zero",
+    "ci": "E3_cell_S_audit.json:deltas.S2-B.ci"
+   }
+  },
+  {
+   "id": "removal_ladder_monotone",
+   "claim": "AD skill falls monotonically A > S > S2 as more look-alikes are removed",
+   "sections": [
+    "3.5"
+   ],
+   "check": {
+    "kind": "ordered_decreasing",
+    "values": [
+     "E3_cell_S_audit.json:pooled.A",
+     "E3_cell_S_audit.json:pooled.S",
+     "E3_cell_S_audit.json:pooled.S2"
+    ]
+   }
+  },
+  {
+   "id": "lookalike_supply_falls_with_each_removal",
+   "claim": "The share of test molecules retaining a >=0.7 look-alike falls A > S > B",
+   "sections": [
+    "3.5",
+    "Table 4"
+   ],
+   "check": {
+    "kind": "ordered_decreasing",
+    "values": [
+     "R2_S_neighbour_shares.json:pooled.A.share_ge_07",
+     "R2_S_neighbour_shares.json:pooled.S.share_ge_07",
+     "R2_S_neighbour_shares.json:pooled.B.share_ge_07"
+    ]
+   }
+  },
+  {
+   "id": "clusters_retain_more_size_controlled",
+   "claim": "Among groups of >=5 members, cluster means retain more than document means",
+   "sections": [
+    "3.4"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "E4_group_means.json:retention.butina_04_min5.seen_same",
+    "right": "E4_group_means.json:retention.document_min5.seen_same"
+   },
+   "note": "The all-groups comparison is inflated by singleton clusters, so 3.4 must rest on this size-controlled column, not on 0.99 vs 0.89."
+  },
+  {
+   "id": "s2_keeps_publications_in_training",
+   "claim": "S2 keeps papers in training, so its collapse is not paper removal",
+   "sections": [
+    "3.5"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "R19_s2_publication_share.json:mean",
+    "right": "R19_s2_publication_share.json:min",
+    "margin": 0.0
+   }
+  },
+  {
+   "id": "gate_separates_in_A",
+   "claim": "At the 0.35 cutoff the gate separates errors in condition A",
+   "sections": [
+    "3.2",
+    "Table 2"
+   ],
+   "check": {
+    "kind": "ratio_within",
+    "numerator": "R1_gate_threshold_sweep.json:0.35.seen_same.prev_out",
+    "denominator": "R1_gate_threshold_sweep.json:0.35.seen_same.prev_in",
+    "range": [
+     2.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "gate_fails_to_separate_in_B",
+   "claim": "At the same cutoff it does not separate errors on withheld publications",
+   "sections": [
+    "Abstract",
+    "3.2",
+    "5"
+   ],
+   "check": {
+    "kind": "ratio_within",
+    "numerator": "R1_gate_threshold_sweep.json:0.35.unseen_same.prev_out",
+    "denominator": "R1_gate_threshold_sweep.json:0.35.unseen_same.prev_in",
+    "range": [
+     0.85,
+     1.15
+    ]
+   }
+  },
+  {
+   "id": "calibration_feasible_in_A_every_split",
+   "claim": "A cutoff meeting the 15% promise exists in every condition-A split",
+   "sections": [
+    "3.8",
+    "Table 5"
+   ],
+   "check": {
+    "kind": "equals",
+    "value": "R10_calibrated_gate.json:results.A.n_feasible",
+    "expected": 20
+   }
+  },
+  {
+   "id": "noise_simulation_does_not_manufacture_signal",
+   "claim": "Added document-level offsets leave the AD near its observed value",
+   "sections": [
+    "3.6"
+   ],
+   "check": {
+    "kind": "ratio_within",
+    "numerator": "E6_noise_floor.json:pooled_simulation.auc_pert",
+    "denominator": "E1_matched_composition.json:raw.AUCs.seen_same.equal",
+    "range": [
+     0.97,
+     1.03
+    ]
+   }
+  },
+  {
+   "id": "below_chance_cells_sit_below_their_own_null",
+   "claim": "The cells reported as below chance fall below their own permutation null",
+   "sections": [
+    "3.7"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "E7_permutation_null.json:results.AURKA_unseen_same.null_mean",
+    "right": "E7_permutation_null.json:results.AURKA_unseen_same.obs_auc"
+   }
+  },
+  {
+   "id": "cdk4_is_above_its_null_not_below",
+   "claim": "CDK4 in condition C departs from its null ABOVE it, so it is not anti-signal",
+   "sections": [
+    "3.7"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "E7_permutation_null.json:results.CDK4_unseen_future.obs_auc",
+    "right": "E7_permutation_null.json:results.CDK4_unseen_future.null_mean"
+   },
+   "note": "3.7 must keep saying this; it was listed as below-chance without the caveat."
+  },
+  {
+   "id": "cluster_share_interval_is_wide",
+   "claim": "The chemical-cluster share of the A->B drop is imprecise (interval spans more than half its own width), so it is never quoted as a bare point estimate",
+   "sections": [
+    "1"
+   ],
+   "check": {
+    "kind": "ci_width_at_least",
+    "ci": "manuscript_audit.json:A7_cluster_share.point_share_ci",
+    "min_width": 0.5
+   },
+   "note": "[0.23, 1.03] spans a quarter of the drop to all of it. If this ever narrows below 0.5 the wording in 1 can be firmed up; while it holds, the share must carry its interval."
+  },
+  {
+   "id": "standin_below_other_ge07_share",
+   "claim": "The stand-in share (an other-publication neighbour within 0.02 of the best own-publication one) is a SMALLER quantity than the share with any other-publication look-alike at similarity >= 0.7. The two are different measurements and must not be described with each other's definition.",
+   "sections": [
+    "3.3",
+    "3.5",
+    "4.1",
+    "4.4"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "fig_neighbor_provenance.json:thresholds.0.7.target_mean.A.other_paper",
+    "right": "R4d_swap_percompound.json:groups.standin.share"
+   },
+   "forbid": [
+    "from a different paper exists for only 4.5%",
+    "look-alike from a different paper exists for only 4.5%",
+    "(at similarity of at least 0.7) from a different paper exists for only"
+   ],
+   "note": "Added 2026-11-26. Two sentences had attached the >=0.7 look-alike definition to the stand-in share. number_lock saw a digit that matched its artifact and fill_placeholders saw a token that resolved, so nothing caught it."
+  },
+  {
+   "id": "atleast_exceeds_standin",
+   "claim": "The 'at least as close' share strictly exceeds the near-tie stand-in share, because it also counts molecules whose other-publication neighbour is strictly closer. A claim about whether another paper COULD have supplied the neighbour must use the larger one.",
+   "sections": [
+    "3.3",
+    "3.5",
+    "4.1",
+    "4.4"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "R4d_swap_percompound.json:groups.atleast.share",
+    "right": "R4d_swap_percompound.json:groups.standin.share"
+   },
+   "note": "Added 2026-11-26. atleast = standin + othercloser by construction, so a failure means the R4d predicates were changed."
+  },
+  {
+   "id": "standin_contrast_is_paired",
+   "claim": "The stand-in cost contrast reported in 3.5 and 4.4 is the paired one (stand-in against own-closer on the targets viable for both), not stand-in against 'rest'. 'rest' absorbs the two groups that cannot lose a neighbour, so a stand-in-vs-rest gap nearly reproduces the whole-population drop and is close to uninformative.",
+   "sections": [
+    "3.5",
+    "4.4"
+   ],
+   "check": {
+    "kind": "ci_excludes_zero",
+    "ci": "R4d_swap_percompound.json:paired_standin_vs_owncloser.diff_ci",
+    "direction": "positive"
+   },
+   "forbid": [
+    "For the rest it costs 0.110"
+   ],
+   "note": "Added 2026-11-26. Pairs with the n_targets disclosure: the stand-in cell scores on only 13 of 39 targets."
+  },
+  {
+   "id": "reinstatement_preserves_AB_drop",
+   "claim": "Reinstating the scaffold-pruned test molecules leaves the A to B drop large. If this ever falls below 0.05 the pruning bias is no longer a tenth of the effect and 4.4 must be rewritten.",
+   "sections": [
+    "4.4",
+    "3.1"
+   ],
+   "check": {
+    "kind": "equals",
+    "value": "R20_prune_reinstatement.json:drop_A_B_reinstated",
+    "expected": 0.087,
+    "tol": 0.02
+   },
+   "note": "Added 2026-11-26. Pinned to the measured bound with a 0.02 band; drifting outside it means 4.4's 'about a tenth' no longer holds."
+  },
+  {
+   "id": "reinstated_C_stays_at_chance",
+   "claim": "With the pruned molecules reinstated, condition C's interval still covers 0.5, so the coin-flip description survives.",
+   "sections": [
+    "3.1",
+    "4.4",
+    "5"
+   ],
+   "check": {
+    "kind": "ci_covers",
+    "ci": "R20_prune_reinstatement.json:equal_target.C_full.auc_ci",
+    "value": 0.5
+   },
+   "note": "Added 2026-11-26. Uses the ci_covers predicate added the same day."
+  },
+  {
+   "id": "own_other_ratio_not_a_scaffold_artifact",
+   "claim": "The own-to-other close-neighbour ratio survives a random split, so the 6:1 dominance is a property of ChEMBL and not of Bemis-Murcko grouping.",
+   "sections": [
+    "3.3",
+    "4.3"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "R21_split_provenance.json:equal_target.random.ratio_ge07",
+    "right": "R21_split_provenance.json:equal_target.scaffold.ratio_ge07",
+    "margin": -2.0
+   },
+   "note": "Added 2026-11-26. Passes while the random-split ratio stays within 2 of the scaffold one; a collapse would falsify 4.3's diagnostic."
+  },
+  {
+   "id": "descriptor_ad_weaker_than_fingerprint",
+   "claim": "Leverage and Mahalanobis in descriptor space are weaker error detectors than the fingerprint AD even under conventional validation, which is why 3.7 presents them as having less skill to lose.",
+   "sections": [
+    "3.7"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "R22_descriptor_ad.json:equal_target.A.max_tanimoto.auc",
+    "right": "R22_descriptor_ad.json:equal_target.A.leverage.auc",
+    "margin": 0.05
+   },
+   "note": "Added 2026-11-26."
+  },
+  {
+   "id": "block_null_exceeds_observed_below_chance",
+   "claim": "Under the across-publication permutation null the panel expects MORE cells below 0.45 than are observed, so there is no excess of below-chance targets. 3.7 rests on this and not on the within-publication null, which is circular.",
+   "sections": [
+    "3.7",
+    "2.7"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "R24_resampling_diagnostics.json:block_permutation.total.expected_below_block_null",
+    "right": "R24_resampling_diagnostics.json:block_permutation.total.observed_below"
+   },
+   "forbid": [
+    "relative to the proper null"
+   ],
+   "note": "Added 2026-11-26. The forbidden phrase was the old circular claim."
+  },
+  {
+   "id": "bootstrap_dropout_spares_the_publication_step",
+   "claim": "Stratified publication resampling, which cannot empty a target-cell, leaves the A to B drop at least as large as the plug-in estimate. The dropout bias documented in 2.7 therefore touches the time step and not the publication step.",
+   "sections": [
+    "2.7",
+    "3.1"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "R24_resampling_diagnostics.json:dropout_audit.drop_bias.seen_same->unseen_same.bootstrap_drop_stratified",
+    "right": "R24_resampling_diagnostics.json:dropout_audit.drop_bias.unseen_same->unseen_future.bootstrap_drop_stratified"
+   },
+   "note": "Added 2026-11-26."
+  },
+  {
+   "id": "nonjournal_documents_are_material",
+   "claim": "Documents with no journal carry a large share of the compounds, which is why 2.2 and 4.4 must name them rather than calling every document a paper.",
+   "sections": [
+    "2.2",
+    "4.4"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "R23_document_types.json:pooled.unseen_same.frac_compounds_no_journal_pooled",
+    "right": "R23_document_types.json:pooled.seen_same.frac_docs_no_journal_target_mean"
+   },
+   "forbid": [
+    "which we cannot separate",
+    "we cannot separate these types"
+   ],
+   "note": "Added 2026-11-26. The forbidden phrases were false on our own frozen extract."
+  }
+ ]
+}

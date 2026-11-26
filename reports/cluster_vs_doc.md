@@ -1,21 +1,20 @@
 # Chemical-cluster vs. document holdout
 
-n = 37 targets (Butina clusters, ECFP4, Tanimoto cutoff 0.4)
+n = 39 targets (Butina clusters, ECFP4, Tanimoto cutoff 0.4)
 
 | cell | pooled AUC |
 |---|---|
-| A | 0.666 |
-| S | 0.675 |
-| B | 0.575 |
+| A | 0.664 |
+| S | 0.610 |
+| B | 0.567 |
 
-Δ S−A (cluster-only): +0.009 [-0.023556963932525394, 0.04044454242140219]
-Δ B−A (document-only): -0.090 [-0.13231476295063793, -0.045957627320430655]
-Δ B−S (document beyond cluster): -0.099 [-0.1495274214504595, -0.0461025547169341]
+Δ S−A (cluster-only): -0.054 [-0.08792957817664522, -0.020573712421558168]
+Δ B−A (document-only): -0.097 [-0.1417709454273486, -0.052780513681300247]
+Δ B−S (document beyond cluster): -0.043 [-0.08777631418950542, 0.0029156324076663256]
 
-Fraction of A→B collapse explained by chemical clusters: 10%
-Targets where cluster holdout explains ≥80% of the doc effect: 16/37
+Fraction of A→B collapse explained by chemical clusters: 56%
+Targets where cluster holdout explains ≥80% of the doc effect: 18/39
 
-**Interpretation: chemical-cluster holdout explains little of the A→B degradation.**
-The 'document effect' is substantially beyond chemical-series identity: something
-about publication provenance (assay context, potency range, lab-specific protocols)
-carries information that chemical clustering does not capture.
+**Interpretation: both chemical-series and document-level information contribute.**
+Chemical clusters explain approximately 56% of the A→B degradation;
+the remainder is document-associated information beyond chemical-series structure.

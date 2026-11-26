@@ -69,9 +69,17 @@ def butina_clusters(smiles: list[str], cutoff: float = CLUSTER_CUTOFF) -> list[i
         return [0] * len(smiles)
     from rdkit.ML.Cluster import Butina
     n = len(fps)
+    # RDKit's Butina.ClusterData reads isDistData as the LOWER triangle, filled
+    # row-major -- np.tril_indices(n, -1), i.e. (1,0), (2,0), (2,1), (3,0), ...
+    # as its own docstring specifies: "for i in range(nPts): for j in range(i)".
+    # Supplying the upper triangle instead attaches every distance to the wrong
+    # pair. The resulting clusters are not chemical series: on the first 600
+    # unique SMILES of each seen_same cell for BTK, EGFR and ACHE, only 2-32%
+    # of pairs at Tanimoto >= 0.7 landed in the same cluster, against 94-97%
+    # with this ordering.
     dists = []
     for i in range(n):
-        for j in range(i + 1, n):
+        for j in range(i):
             sim = DataStructs.TanimotoSimilarity(fps[i], fps[j])
             dists.append(1.0 - sim)
     clusters = Butina.ClusterData(dists, n, cutoff, isDistData=True)

@@ -1,0 +1,879 @@
+{
+  "n_targets": 39,
+  "descriptors": [
+    "mw",
+    "logp",
+    "tpsa",
+    "hbd",
+    "hba",
+    "rotb",
+    "rings",
+    "aromatic_rings",
+    "heavy_atoms",
+    "fraction_csp3"
+  ],
+  "definition": "leverage and Mahalanobis distance on the 10 standardised RDKit descriptors as risk scores for err>1log, against the frozen LightGBM predictions; max_tanimoto recomputed as a reproduction anchor",
+  "equal_target": {
+    "A": {
+      "max_tanimoto": {
+        "auc": 0.6639226775967261,
+        "ci": [
+          0.6389310218305152,
+          0.6885675327653976
+        ],
+        "n_targets": 39
+      },
+      "leverage": {
+        "auc": 0.5441016248159135,
+        "ci": [
+          0.5182954200765318,
+          0.572113650921393
+        ],
+        "n_targets": 39
+      },
+      "mahalanobis": {
+        "auc": 0.544061424638086,
+        "ci": [
+          0.5188402646449629,
+          0.5728929305003342
+        ],
+        "n_targets": 39
+      }
+    },
+    "B": {
+      "max_tanimoto": {
+        "auc": 0.5682751664492023,
+        "ci": [
+          0.5274261665649626,
+          0.6084639885776955
+        ],
+        "n_targets": 39
+      },
+      "leverage": {
+        "auc": 0.5204593728410958,
+        "ci": [
+          0.4922287593845564,
+          0.5470852103890067
+        ],
+        "n_targets": 39
+      },
+      "mahalanobis": {
+        "auc": 0.5204372740907873,
+        "ci": [
+          0.49261374299282507,
+          0.5489394256636697
+        ],
+        "n_targets": 39
+      }
+    },
+    "C": {
+      "max_tanimoto": {
+        "auc": 0.4944805278095625,
+        "ci": [
+          0.46130383425707233,
+          0.5256629553983594
+        ],
+        "n_targets": 39
+      },
+      "leverage": {
+        "auc": 0.502183927589569,
+        "ci": [
+          0.4744052025691571,
+          0.5304815857875015
+        ],
+        "n_targets": 39
+      },
+      "mahalanobis": {
+        "auc": 0.50215395051699,
+        "ci": [
+          0.4741295790598073,
+          0.5282157593043193
+        ],
+        "n_targets": 39
+      }
+    }
+  },
+  "per_target": {
+    "ABL1": {
+      "seen_same": {
+        "max_tanimoto": 0.6531343283582088,
+        "leverage": 0.5358208955223881,
+        "mahalanobis": 0.5358208955223881,
+        "n": 92
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.42769376181474483,
+        "leverage": 0.4248582230623818,
+        "mahalanobis": 0.42391304347826086,
+        "n": 69
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.6831923890063425,
+        "leverage": 0.3827563424947146,
+        "mahalanobis": 0.38276955602537,
+        "n": 392
+      }
+    },
+    "ACHE": {
+      "seen_same": {
+        "max_tanimoto": 0.7001329787234042,
+        "leverage": 0.478183962264151,
+        "mahalanobis": 0.4781839622641509,
+        "n": 518
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.5072214323131035,
+        "leverage": 0.42325825039287585,
+        "mahalanobis": 0.4232956671406122,
+        "n": 488
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5772373500260823,
+        "leverage": 0.5438685446009389,
+        "mahalanobis": 0.5438643714136672,
+        "n": 1030
+      }
+    },
+    "AKT1": {
+      "seen_same": {
+        "max_tanimoto": 0.5444376026272577,
+        "leverage": 0.45191912972085385,
+        "mahalanobis": 0.45176518883415434,
+        "n": 230
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.43970037453183525,
+        "leverage": 0.5057350187265918,
+        "mahalanobis": 0.5057116104868914,
+        "n": 347
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.2053872053872053,
+        "leverage": 0.43771043771043766,
+        "mahalanobis": 0.43771043771043766,
+        "n": 38
+      }
+    },
+    "ALOX5": {
+      "seen_same": {
+        "max_tanimoto": 0.7213801356202633,
+        "leverage": 0.5301156761069006,
+        "mahalanobis": 0.5301156761069006,
+        "n": 132
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.5964566929133858,
+        "leverage": 0.35580708661417326,
+        "mahalanobis": 0.35580708661417326,
+        "n": 143
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5051627384960719,
+        "leverage": 0.5113355780022446,
+        "mahalanobis": 0.5113355780022446,
+        "n": 144
+      }
+    },
+    "AURKA": {
+      "seen_same": {
+        "max_tanimoto": 0.5145353687020353,
+        "leverage": 0.5773481815148482,
+        "mahalanobis": 0.5774315982649316,
+        "n": 327
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.35421090609215544,
+        "leverage": 0.3967219874239769,
+        "mahalanobis": 0.39671167920832906,
+        "n": 663
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5357589397349337,
+        "leverage": 0.6174043510877719,
+        "mahalanobis": 0.6174043510877719,
+        "n": 136
+      }
+    },
+    "BRAF": {
+      "seen_same": {
+        "max_tanimoto": 0.48742903487429035,
+        "leverage": 0.6291565287915653,
+        "mahalanobis": 0.6289537712895377,
+        "n": 155
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.4409701928696668,
+        "leverage": 0.5518215468536918,
+        "mahalanobis": 0.5519189557763491,
+        "n": 235
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.3942642723130528,
+        "leverage": 0.6777003484320557,
+        "mahalanobis": 0.6777003484320557,
+        "n": 132
+      }
+    },
+    "BTK": {
+      "seen_same": {
+        "max_tanimoto": 0.6644770494009961,
+        "leverage": 0.4966348095302194,
+        "mahalanobis": 0.4966348095302194,
+        "n": 486
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.6149673579109063,
+        "leverage": 0.5644969278033793,
+        "mahalanobis": 0.5645353302611367,
+        "n": 457
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5933301812286973,
+        "leverage": 0.49524872183888935,
+        "mahalanobis": 0.49524586416160943,
+        "n": 2886
+      }
+    },
+    "CDK4": {
+      "seen_same": {
+        "max_tanimoto": 0.6594202898550725,
+        "leverage": 0.6942934782608695,
+        "mahalanobis": 0.6942934782608696,
+        "n": 104
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.6671415004748338,
+        "leverage": 0.49485596707818924,
+        "mahalanobis": 0.49485596707818924,
+        "n": 201
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.34112850313993814,
+        "leverage": 0.35373512044240324,
+        "mahalanobis": 0.35371949885962445,
+        "n": 368
+      }
+    },
+    "CDK9": {
+      "seen_same": {
+        "max_tanimoto": 0.6500919117647059,
+        "leverage": 0.5331801470588236,
+        "mahalanobis": 0.5331801470588236,
+        "n": 194
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.36250815571987816,
+        "leverage": 0.5655448020878643,
+        "mahalanobis": 0.5655448020878643,
+        "n": 394
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.42561883899233294,
+        "leverage": 0.4933187294633078,
+        "mahalanobis": 0.49328587075575026,
+        "n": 441
+      }
+    },
+    "CHK1": {
+      "seen_same": {
+        "max_tanimoto": 0.6349826388888887,
+        "leverage": 0.4164186507936508,
+        "mahalanobis": 0.41648065476190477,
+        "n": 191
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.38380809595202403,
+        "leverage": 0.564967516241879,
+        "mahalanobis": 0.564967516241879,
+        "n": 133
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.4713831478537361,
+        "leverage": 0.5027380321497968,
+        "mahalanobis": 0.5026938703409292,
+        "n": 213
+      }
+    },
+    "COX2": {
+      "seen_same": {
+        "max_tanimoto": 0.6066131872432009,
+        "leverage": 0.4367834083349638,
+        "mahalanobis": 0.4367834083349638,
+        "n": 364
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.5095264780050435,
+        "leverage": 0.5329223872233118,
+        "mahalanobis": 0.5329223872233118,
+        "n": 212
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5619668568323825,
+        "leverage": 0.42969689913455195,
+        "mahalanobis": 0.4297046610005045,
+        "n": 724
+      }
+    },
+    "DPP4": {
+      "seen_same": {
+        "max_tanimoto": 0.5602393617021277,
+        "leverage": 0.5290226063829788,
+        "mahalanobis": 0.5290226063829787,
+        "n": 367
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.6245470085470086,
+        "leverage": 0.5318290598290598,
+        "mahalanobis": 0.531931623931624,
+        "n": 270
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5577006039689387,
+        "leverage": 0.4987327437446074,
+        "mahalanobis": 0.49873274374460747,
+        "n": 274
+      }
+    },
+    "EGFR": {
+      "seen_same": {
+        "max_tanimoto": 0.6541923899943429,
+        "leverage": 0.4575226898197112,
+        "mahalanobis": 0.45751039181444775,
+        "n": 482
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.577475956619603,
+        "leverage": 0.5210422208580587,
+        "mahalanobis": 0.5210507468794762,
+        "n": 505
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5626542807317556,
+        "leverage": 0.640134003835582,
+        "mahalanobis": 0.6401267577738166,
+        "n": 1885
+      }
+    },
+    "ERALPHA": {
+      "seen_same": {
+        "max_tanimoto": 0.6174067867616255,
+        "leverage": 0.5097402597402597,
+        "mahalanobis": 0.5091118558860495,
+        "n": 185
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.5473839351510685,
+        "leverage": 0.5339719970523213,
+        "mahalanobis": 0.5340456890198969,
+        "n": 174
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.6673344017094017,
+        "leverage": 0.6444978632478633,
+        "mahalanobis": 0.6443643162393162,
+        "n": 174
+      }
+    },
+    "ERK2": {
+      "seen_same": {
+        "max_tanimoto": 0.6194594594594593,
+        "leverage": 0.5354560810810811,
+        "mahalanobis": 0.5354560810810811,
+        "n": 450
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.6593476940946649,
+        "leverage": 0.5943744885298698,
+        "mahalanobis": 0.5943678889152874,
+        "n": 573
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.33812288340590224,
+        "leverage": 0.38611514271891634,
+        "mahalanobis": 0.3860183841315917,
+        "n": 224
+      }
+    },
+    "FGFR1": {
+      "seen_same": {
+        "max_tanimoto": 0.7878255208333333,
+        "leverage": 0.5716145833333334,
+        "mahalanobis": 0.5716145833333334,
+        "n": 286
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.5936455248829878,
+        "leverage": 0.6271611424204795,
+        "mahalanobis": 0.6271611424204795,
+        "n": 477
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.6273781996673563,
+        "leverage": 0.4915013589712385,
+        "mahalanobis": 0.4915216421240517,
+        "n": 463
+      }
+    },
+    "FXA": {
+      "seen_same": {
+        "max_tanimoto": 0.5760024549918168,
+        "leverage": 0.5072626841243864,
+        "mahalanobis": 0.5072626841243862,
+        "n": 214
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.70875,
+        "leverage": 0.6257692307692307,
+        "mahalanobis": 0.6257692307692307,
+        "n": 204
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.3392216134517287,
+        "leverage": 0.578405441148687,
+        "mahalanobis": 0.578405441148687,
+        "n": 146
+      }
+    },
+    "GR": {
+      "seen_same": {
+        "max_tanimoto": 0.7786516853932584,
+        "leverage": 0.5550561797752809,
+        "mahalanobis": 0.5550561797752809,
+        "n": 99
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.7197188921041753,
+        "leverage": 0.6128565522943366,
+        "mahalanobis": 0.6128565522943366,
+        "n": 159
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.44191919191919193,
+        "leverage": 0.40404040404040403,
+        "mahalanobis": 0.40404040404040403,
+        "n": 40
+      }
+    },
+    "GSK3B": {
+      "seen_same": {
+        "max_tanimoto": 0.6350274040857,
+        "leverage": 0.4484803188839063,
+        "mahalanobis": 0.4483806676631789,
+        "n": 268
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.4539827391058291,
+        "leverage": 0.3794567062818336,
+        "mahalanobis": 0.3794920769666101,
+        "n": 245
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.559885535900104,
+        "leverage": 0.43927332639611516,
+        "mahalanobis": 0.43918661116892127,
+        "n": 496
+      }
+    },
+    "IGF1R": {
+      "seen_same": {
+        "max_tanimoto": 0.847883597883598,
+        "leverage": 0.8009259259259259,
+        "mahalanobis": 0.8007054673721341,
+        "n": 176
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.6054639804639805,
+        "leverage": 0.6645299145299145,
+        "mahalanobis": 0.6645299145299145,
+        "n": 127
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.2733990147783251,
+        "leverage": 0.645320197044335,
+        "mahalanobis": 0.645320197044335,
+        "n": 36
+      }
+    },
+    "JAK1": {
+      "seen_same": {
+        "max_tanimoto": 0.7110801963993454,
+        "leverage": 0.5416530278232405,
+        "mahalanobis": 0.5416530278232405,
+        "n": 697
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.7886515290039983,
+        "leverage": 0.5011940013372815,
+        "mahalanobis": 0.5011667098781436,
+        "n": 817
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5064679073607863,
+        "leverage": 0.5305262561420835,
+        "mahalanobis": 0.5305222086406061,
+        "n": 1467
+      }
+    },
+    "JAK2": {
+      "seen_same": {
+        "max_tanimoto": 0.6076839503219504,
+        "leverage": 0.4666138388852341,
+        "mahalanobis": 0.4666287901441301,
+        "n": 865
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.7289912838309911,
+        "leverage": 0.5301801647023789,
+        "mahalanobis": 0.5301830280956144,
+        "n": 861
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5533128353653534,
+        "leverage": 0.5193937578969823,
+        "mahalanobis": 0.5193988858075844,
+        "n": 1414
+      }
+    },
+    "JAK3": {
+      "seen_same": {
+        "max_tanimoto": 0.7344560201703059,
+        "leverage": 0.4503472717758432,
+        "mahalanobis": 0.450359164644879,
+        "n": 553
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.4606876061120543,
+        "leverage": 0.4556876061120544,
+        "mahalanobis": 0.4556791171477079,
+        "n": 535
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.4161427475130722,
+        "leverage": 0.41959966062431775,
+        "mahalanobis": 0.4196163434176847,
+        "n": 1299
+      }
+    },
+    "KDR": {
+      "seen_same": {
+        "max_tanimoto": 0.6651830861284342,
+        "leverage": 0.5202837940333727,
+        "mahalanobis": 0.5202627254340131,
+        "n": 834
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.5261424571188881,
+        "leverage": 0.5230021879853529,
+        "mahalanobis": 0.5230021879853529,
+        "n": 891
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.4716839085939486,
+        "leverage": 0.5162308511314518,
+        "mahalanobis": 0.516224891939995,
+        "n": 1008
+      }
+    },
+    "LCK": {
+      "seen_same": {
+        "max_tanimoto": 0.6908526256352343,
+        "leverage": 0.5573122529644269,
+        "mahalanobis": 0.5573122529644269,
+        "n": 100
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.7219198416625434,
+        "leverage": 0.553438891637803,
+        "mahalanobis": 0.5533151904997526,
+        "n": 137
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5050281576830249,
+        "leverage": 0.2687047465808528,
+        "mahalanobis": 0.2679002413515688,
+        "n": 135
+      }
+    },
+    "MAOA": {
+      "seen_same": {
+        "max_tanimoto": 0.6426932367149758,
+        "leverage": 0.5125603864734299,
+        "mahalanobis": 0.5125603864734299,
+        "n": 247
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.45806234581744787,
+        "leverage": 0.5053823727293115,
+        "mahalanobis": 0.5052702399641176,
+        "n": 140
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.500474443319838,
+        "leverage": 0.4909539473684211,
+        "mahalanobis": 0.490985576923077,
+        "n": 360
+      }
+    },
+    "MAPK14": {
+      "seen_same": {
+        "max_tanimoto": 0.735603971318257,
+        "leverage": 0.47733039161610585,
+        "mahalanobis": 0.4773303916161059,
+        "n": 468
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.7418921154959874,
+        "leverage": 0.5769421692727724,
+        "mahalanobis": 0.5769214858939357,
+        "n": 339
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5831999999999999,
+        "leverage": 0.5878,
+        "mahalanobis": 0.5878222222222222,
+        "n": 325
+      }
+    },
+    "MET": {
+      "seen_same": {
+        "max_tanimoto": 0.7300623700623701,
+        "leverage": 0.4431392931392932,
+        "mahalanobis": 0.4431392931392932,
+        "n": 435
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.6403391500140727,
+        "leverage": 0.5557979172530256,
+        "mahalanobis": 0.5557627357162961,
+        "n": 526
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.4857726212081929,
+        "leverage": 0.4846059113300492,
+        "mahalanobis": 0.4846059113300492,
+        "n": 597
+      }
+    },
+    "MTOR": {
+      "seen_same": {
+        "max_tanimoto": 0.6178801780523255,
+        "leverage": 0.5346225472383721,
+        "mahalanobis": 0.5345884811046512,
+        "n": 752
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.5477771997919251,
+        "leverage": 0.40534592453283186,
+        "mahalanobis": 0.40534592453283186,
+        "n": 440
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.6224267305727981,
+        "leverage": 0.5195450616798931,
+        "mahalanobis": 0.5195352400408579,
+        "n": 464
+      }
+    },
+    "PDE5A": {
+      "seen_same": {
+        "max_tanimoto": 0.607376283846872,
+        "leverage": 0.4779411764705882,
+        "mahalanobis": 0.47770774976657326,
+        "n": 155
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.47752577319587636,
+        "leverage": 0.5169072164948454,
+        "mahalanobis": 0.5168041237113402,
+        "n": 147
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.44517184942716853,
+        "leverage": 0.6539484451718495,
+        "mahalanobis": 0.6538461538461539,
+        "n": 198
+      }
+    },
+    "PIK3CA": {
+      "seen_same": {
+        "max_tanimoto": 0.7397568970226713,
+        "leverage": 0.5246517344987709,
+        "mahalanobis": 0.5246062095966494,
+        "n": 565
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.5063858695652174,
+        "leverage": 0.44411684782608696,
+        "mahalanobis": 0.44411684782608696,
+        "n": 620
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5414612026561731,
+        "leverage": 0.49671821200196753,
+        "mahalanobis": 0.4967228234136743,
+        "n": 1236
+      }
+    },
+    "PIK3CB": {
+      "seen_same": {
+        "max_tanimoto": 0.7511615900877646,
+        "leverage": 0.5995095508518328,
+        "mahalanobis": 0.5995095508518327,
+        "n": 175
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.38439345142243697,
+        "leverage": 0.3905662909286097,
+        "mahalanobis": 0.3904991948470209,
+        "n": 173
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.4875224148236701,
+        "leverage": 0.46254233911137677,
+        "mahalanobis": 0.46254233911137677,
+        "n": 323
+      }
+    },
+    "PIK3CD": {
+      "seen_same": {
+        "max_tanimoto": 0.6932189542483659,
+        "leverage": 0.5786356209150326,
+        "mahalanobis": 0.5786356209150327,
+        "n": 786
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.8556065452185603,
+        "leverage": 0.7542761785565291,
+        "mahalanobis": 0.7542761785565291,
+        "n": 553
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.4428752787785212,
+        "leverage": 0.6126076513981815,
+        "mahalanobis": 0.6126025047177903,
+        "n": 1127
+      }
+    },
+    "PIM1": {
+      "seen_same": {
+        "max_tanimoto": 0.7543046357615895,
+        "leverage": 0.7902869757174393,
+        "mahalanobis": 0.790066225165563,
+        "n": 181
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.73957699330493,
+        "leverage": 0.647976262933658,
+        "mahalanobis": 0.6480523432744979,
+        "n": 177
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.4952185792349727,
+        "leverage": 0.40966530054644806,
+        "mahalanobis": 0.4097506830601093,
+        "n": 170
+      }
+    },
+    "ROCK1": {
+      "seen_same": {
+        "max_tanimoto": 0.5433673469387755,
+        "leverage": 0.6214285714285714,
+        "mahalanobis": 0.6214285714285714,
+        "n": 84
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.6041523678792039,
+        "leverage": 0.6120452985586822,
+        "mahalanobis": 0.6120452985586822,
+        "n": 125
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5359191176470588,
+        "leverage": 0.5453063725490197,
+        "mahalanobis": 0.545343137254902,
+        "n": 436
+      }
+    },
+    "SRC": {
+      "seen_same": {
+        "max_tanimoto": 0.6161616161616162,
+        "leverage": 0.6172702636117269,
+        "mahalanobis": 0.6172702636117271,
+        "n": 156
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.6747018204645323,
+        "leverage": 0.5848399246704331,
+        "mahalanobis": 0.5848085373509102,
+        "n": 253
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5548881524440762,
+        "leverage": 0.5352112676056339,
+        "mahalanobis": 0.5352112676056339,
+        "n": 105
+      }
+    },
+    "SYK": {
+      "seen_same": {
+        "max_tanimoto": 0.7281668526785714,
+        "leverage": 0.6326206752232142,
+        "mahalanobis": 0.6326206752232142,
+        "n": 568
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.3243629787933585,
+        "leverage": 0.45683873088936383,
+        "mahalanobis": 0.4568387308893638,
+        "n": 928
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5769980506822612,
+        "leverage": 0.4275341130604289,
+        "mahalanobis": 0.4274853801169591,
+        "n": 204
+      }
+    },
+    "THROMBIN": {
+      "seen_same": {
+        "max_tanimoto": 0.6982804232804234,
+        "leverage": 0.5502645502645502,
+        "mahalanobis": 0.5503968253968254,
+        "n": 167
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.4722222222222222,
+        "leverage": 0.4099025974025974,
+        "mahalanobis": 0.41008297258297255,
+        "n": 155
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.3499380986512022,
+        "leverage": 0.5083403922590735,
+        "mahalanobis": 0.5082752329445495,
+        "n": 252
+      }
+    },
+    "TYK2": {
+      "seen_same": {
+        "max_tanimoto": 0.7123710042788824,
+        "leverage": 0.6285552479234835,
+        "mahalanobis": 0.6285552479234835,
+        "n": 303
+      },
+      "unseen_same": {
+        "max_tanimoto": 0.7148192610377483,
+        "leverage": 0.40149393090569563,
+        "mahalanobis": 0.40149393090569563,
+        "n": 202
+      },
+      "unseen_future": {
+        "max_tanimoto": 0.5481923400673401,
+        "leverage": 0.422405303030303,
+        "mahalanobis": 0.42246212121212123,
+        "n": 1027
+      }
+    }
+  },
+  "elapsed_s": 60.7
+}

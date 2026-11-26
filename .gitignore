@@ -4,6 +4,11 @@ __pycache__/
 *.log
 .DS_Store
 
+# Raw ChEMBL extracts: a local-only working input (~286 MB), symlinked from
+# the fetch directory. Tier-2 reruns need it; the published record ships
+# data/processed and reports/ instead.
+data/raw/
+
 # Large regenerable curation cache (104 MB; over GitHub's 100 MiB limit).
 # Rebuilt automatically by btkml.curate.standardize_frame on a Tier-2 run.
 data/interim/
@@ -24,6 +29,9 @@ notes/
 
 # Local holding area for files pulled out of the published tree.
 _local/
+
+# Session audit outputs — review artifacts, not part of the released record.
+audits/2026-11-26/
 
 # Manuscript drafts in progress. Only the finalised manuscript ships.
 docs/manuscript_v6_draft.md

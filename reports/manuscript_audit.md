@@ -35,7 +35,7 @@ Both compound-pooled deltas exclude zero — the claim 'excludes zero in every w
 
 - **panel_table1: 39 targets**
 - **cut_sensitivity_2020: 37 targets** (skipped: {"AKT1": "unseen_same test too small", "ROCK1": "unseen_same test too small"})
-- **cluster_vs_doc: 37 targets** (skipped: {"ABL1": "cell not viable", "ERALPHA": "cell not viable"})
+- **cluster_vs_doc: 39 targets**
 - **decomposition_table5: 21 targets**
 - **ad_mechanism_table3: 39 targets**
 
@@ -71,6 +71,6 @@ The manuscript's A→B CI [−0.377, −0.162] matches NONE of the three recompu
 
 ## A7. 'Clusters explain none' vs '~10%'
 
-cluster_vs_doc.json: Δ S−A = +0.009 [-0.024, +0.040]; Δ B−A = -0.090 [-0.132, -0.046].
+cluster_vs_doc.json: Δ S−A = -0.054 [-0.088, -0.021]; Δ B−A = -0.097 [-0.142, -0.053].
 
-The point ratio |Δ S−A| / |Δ B−A| ≈ 10% has the WRONG SIGN for 'clusters explain 10% of the degradation' — S is slightly ABOVE A, so cluster holdout costs nothing (point estimate is a small gain; CI includes zero). §3.3's 'approximately 10%' must be replaced with 'none detectable' (point estimate +0.009, CI includes zero), matching the abstract and the plain-language summary.
+Delta S-A = -0.054 [-0.088, -0.021]; Delta B-A = -0.097 [-0.142, -0.053]. Cluster holdout COSTS AD skill and the interval excludes zero, so the share of the A->B degradation attributable to chemical-cluster removal is 56% [23%, 103%]. Both deltas come from cluster_vs_doc.json; check its n_targets, which changes when cluster viability changes.
