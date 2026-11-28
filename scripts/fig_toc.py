@@ -2,9 +2,10 @@
 """TOC graphic for JCIM (8.16 x 4.88 cm at 600 dpi).
 
 Concept: lead with the OTHER-paper column — the part that is not true by
-construction. Standard validation: 55% of test compounds have an own-publication
+construction. Standard validation: 55% of test molecules have an own-publication
 close neighbour, 9% an other-publication one. Unseen/future papers: 8% / 3%
-have any close neighbour. Minimal text, nothing overlapping the bars.
+have any close neighbour. All are means over targets. Writes one file,
+_local/manuscript_src/toc_graphic.png. Minimal text, nothing overlapping the bars.
 """
 from pathlib import Path
 import matplotlib
@@ -41,7 +42,7 @@ for xi, s_, o_ in zip(x, same, other):
 
 ax.set_title("close training neighbours\n(max Tanimoto ≥ 0.7)",
              fontsize=6.3, color="#333333", pad=4)
-ax.set_ylabel("% of test compounds", fontsize=5.5, color="#555555",
+ax.set_ylabel("% of test molecules,\nmean over targets", fontsize=5.5, color="#555555",
               rotation=90, labelpad=2)
 ax.set_xticks(x)
 ax.set_xticklabels(labels, fontsize=6.5)
@@ -68,4 +69,4 @@ ax.legend(handles, ["own paper", "other paper"], loc="upper right",
 # written beside the manuscript sources rather than into reports/.
 for _dest in (ROOT / "_local" / "manuscript_src" / "toc_graphic.png",):
     fig.savefig(_dest, dpi=600)
-print("wrote reports/ and docs/ toc_graphic.png (8.16 x 4.88 cm @ 600 dpi)")
+print("wrote _local/manuscript_src/toc_graphic.png (8.16 x 4.88 cm @ 600 dpi)")

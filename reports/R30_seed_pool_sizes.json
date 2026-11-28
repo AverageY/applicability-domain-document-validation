@@ -1,0 +1,966 @@
+{
+  "source": "R25_multiseed_B.json",
+  "n_boot": 2000,
+  "summary": {
+    "42": {
+      "n_scored": 39,
+      "n_short": 0,
+      "mean_share": 1.0,
+      "lowest_share": 1.0,
+      "lowest_target": "ABL1",
+      "unscored": {},
+      "full_size_only": {
+        "n_targets": 39,
+        "A_minus_B": 0.09564751114752378,
+        "A_minus_B_ci": [
+          0.05532196240586185,
+          0.13908138684863533
+        ]
+      }
+    },
+    "43": {
+      "n_scored": 39,
+      "n_short": 7,
+      "mean_share": 0.9731839479087304,
+      "lowest_share": 0.4864864864864865,
+      "lowest_target": "CDK4",
+      "unscored": {},
+      "full_size_only": {
+        "n_targets": 32,
+        "A_minus_B": 0.1085849281571742,
+        "A_minus_B_ci": [
+          0.07079641155177384,
+          0.14897930119766414
+        ]
+      }
+    },
+    "44": {
+      "n_scored": 37,
+      "n_short": 8,
+      "mean_share": 0.9929133093050392,
+      "lowest_share": 0.9129129129129129,
+      "lowest_target": "AURKA",
+      "unscored": {
+        "IGF1R": {
+          "pool": 430,
+          "n_test": 421,
+          "n_docs": 2,
+          "scored": false
+        },
+        "ROCK1": {
+          "pool": 365,
+          "n_test": 197,
+          "n_docs": 1,
+          "scored": false
+        }
+      },
+      "full_size_only": {
+        "n_targets": 29,
+        "A_minus_B": 0.13928917514097813,
+        "A_minus_B_ci": [
+          0.09217468572607614,
+          0.18286768447860655
+        ]
+      }
+    }
+  },
+  "per_target": {
+    "ABL1": {
+      "n_matched": 320,
+      "seeds": {
+        "42": {
+          "pool": 327,
+          "n_test": 69,
+          "n_docs": 20,
+          "scored": true
+        },
+        "43": {
+          "pool": 301,
+          "n_test": 106,
+          "n_docs": 18,
+          "scored": true
+        },
+        "44": {
+          "pool": 327,
+          "n_test": 71,
+          "n_docs": 23,
+          "scored": true
+        }
+      }
+    },
+    "ACHE": {
+      "n_matched": 2157,
+      "seeds": {
+        "42": {
+          "pool": 2157,
+          "n_test": 488,
+          "n_docs": 52,
+          "scored": true
+        },
+        "43": {
+          "pool": 2161,
+          "n_test": 431,
+          "n_docs": 50,
+          "scored": true
+        },
+        "44": {
+          "pool": 2155,
+          "n_test": 457,
+          "n_docs": 45,
+          "scored": true
+        }
+      }
+    },
+    "AKT1": {
+      "n_matched": 654,
+      "seeds": {
+        "42": {
+          "pool": 654,
+          "n_test": 347,
+          "n_docs": 15,
+          "scored": true
+        },
+        "43": {
+          "pool": 768,
+          "n_test": 242,
+          "n_docs": 8,
+          "scored": true
+        },
+        "44": {
+          "pool": 803,
+          "n_test": 201,
+          "n_docs": 18,
+          "scored": true
+        }
+      }
+    },
+    "ALOX5": {
+      "n_matched": 474,
+      "seeds": {
+        "42": {
+          "pool": 474,
+          "n_test": 143,
+          "n_docs": 11,
+          "scored": true
+        },
+        "43": {
+          "pool": 479,
+          "n_test": 136,
+          "n_docs": 12,
+          "scored": true
+        },
+        "44": {
+          "pool": 494,
+          "n_test": 129,
+          "n_docs": 17,
+          "scored": true
+        }
+      }
+    },
+    "AURKA": {
+      "n_matched": 666,
+      "seeds": {
+        "42": {
+          "pool": 666,
+          "n_test": 663,
+          "n_docs": 6,
+          "scored": true
+        },
+        "43": {
+          "pool": 1026,
+          "n_test": 280,
+          "n_docs": 31,
+          "scored": true
+        },
+        "44": {
+          "pool": 608,
+          "n_test": 713,
+          "n_docs": 18,
+          "scored": true
+        }
+      }
+    },
+    "BRAF": {
+      "n_matched": 348,
+      "seeds": {
+        "42": {
+          "pool": 348,
+          "n_test": 235,
+          "n_docs": 21,
+          "scored": true
+        },
+        "43": {
+          "pool": 353,
+          "n_test": 227,
+          "n_docs": 25,
+          "scored": true
+        },
+        "44": {
+          "pool": 398,
+          "n_test": 185,
+          "n_docs": 6,
+          "scored": true
+        }
+      }
+    },
+    "BTK": {
+      "n_matched": 2315,
+      "seeds": {
+        "42": {
+          "pool": 2315,
+          "n_test": 457,
+          "n_docs": 22,
+          "scored": true
+        },
+        "43": {
+          "pool": 2337,
+          "n_test": 498,
+          "n_docs": 32,
+          "scored": true
+        },
+        "44": {
+          "pool": 2315,
+          "n_test": 459,
+          "n_docs": 31,
+          "scored": true
+        }
+      }
+    },
+    "CDK4": {
+      "n_matched": 555,
+      "seeds": {
+        "42": {
+          "pool": 555,
+          "n_test": 201,
+          "n_docs": 15,
+          "scored": true
+        },
+        "43": {
+          "pool": 270,
+          "n_test": 487,
+          "n_docs": 5,
+          "scored": true
+        },
+        "44": {
+          "pool": 573,
+          "n_test": 187,
+          "n_docs": 16,
+          "scored": true
+        }
+      }
+    },
+    "CDK9": {
+      "n_matched": 382,
+      "seeds": {
+        "42": {
+          "pool": 382,
+          "n_test": 394,
+          "n_docs": 15,
+          "scored": true
+        },
+        "43": {
+          "pool": 411,
+          "n_test": 365,
+          "n_docs": 15,
+          "scored": true
+        },
+        "44": {
+          "pool": 374,
+          "n_test": 402,
+          "n_docs": 15,
+          "scored": true
+        }
+      }
+    },
+    "CHK1": {
+      "n_matched": 502,
+      "seeds": {
+        "42": {
+          "pool": 543,
+          "n_test": 133,
+          "n_docs": 14,
+          "scored": true
+        },
+        "43": {
+          "pool": 528,
+          "n_test": 161,
+          "n_docs": 11,
+          "scored": true
+        },
+        "44": {
+          "pool": 526,
+          "n_test": 166,
+          "n_docs": 9,
+          "scored": true
+        }
+      }
+    },
+    "COX2": {
+      "n_matched": 1252,
+      "seeds": {
+        "42": {
+          "pool": 1277,
+          "n_test": 212,
+          "n_docs": 26,
+          "scored": true
+        },
+        "43": {
+          "pool": 1283,
+          "n_test": 259,
+          "n_docs": 36,
+          "scored": true
+        },
+        "44": {
+          "pool": 1287,
+          "n_test": 307,
+          "n_docs": 30,
+          "scored": true
+        }
+      }
+    },
+    "DPP4": {
+      "n_matched": 1354,
+      "seeds": {
+        "42": {
+          "pool": 1362,
+          "n_test": 270,
+          "n_docs": 19,
+          "scored": true
+        },
+        "43": {
+          "pool": 1361,
+          "n_test": 289,
+          "n_docs": 24,
+          "scored": true
+        },
+        "44": {
+          "pool": 1372,
+          "n_test": 278,
+          "n_docs": 17,
+          "scored": true
+        }
+      }
+    },
+    "EGFR": {
+      "n_matched": 2263,
+      "seeds": {
+        "42": {
+          "pool": 2263,
+          "n_test": 505,
+          "n_docs": 63,
+          "scored": true
+        },
+        "43": {
+          "pool": 2283,
+          "n_test": 365,
+          "n_docs": 31,
+          "scored": true
+        },
+        "44": {
+          "pool": 2263,
+          "n_test": 480,
+          "n_docs": 36,
+          "scored": true
+        }
+      }
+    },
+    "ERALPHA": {
+      "n_matched": 748,
+      "seeds": {
+        "42": {
+          "pool": 748,
+          "n_test": 174,
+          "n_docs": 21,
+          "scored": true
+        },
+        "43": {
+          "pool": 749,
+          "n_test": 162,
+          "n_docs": 9,
+          "scored": true
+        },
+        "44": {
+          "pool": 739,
+          "n_test": 156,
+          "n_docs": 16,
+          "scored": true
+        }
+      }
+    },
+    "ERK2": {
+      "n_matched": 2113,
+      "seeds": {
+        "42": {
+          "pool": 2113,
+          "n_test": 573,
+          "n_docs": 11,
+          "scored": true
+        },
+        "43": {
+          "pool": 2152,
+          "n_test": 484,
+          "n_docs": 7,
+          "scored": true
+        },
+        "44": {
+          "pool": 2115,
+          "n_test": 514,
+          "n_docs": 17,
+          "scored": true
+        }
+      }
+    },
+    "FGFR1": {
+      "n_matched": 1490,
+      "seeds": {
+        "42": {
+          "pool": 1490,
+          "n_test": 477,
+          "n_docs": 31,
+          "scored": true
+        },
+        "43": {
+          "pool": 1383,
+          "n_test": 618,
+          "n_docs": 6,
+          "scored": true
+        },
+        "44": {
+          "pool": 1594,
+          "n_test": 307,
+          "n_docs": 36,
+          "scored": true
+        }
+      }
+    },
+    "FXA": {
+      "n_matched": 785,
+      "seeds": {
+        "42": {
+          "pool": 785,
+          "n_test": 204,
+          "n_docs": 15,
+          "scored": true
+        },
+        "43": {
+          "pool": 809,
+          "n_test": 207,
+          "n_docs": 11,
+          "scored": true
+        },
+        "44": {
+          "pool": 815,
+          "n_test": 209,
+          "n_docs": 14,
+          "scored": true
+        }
+      }
+    },
+    "GR": {
+      "n_matched": 516,
+      "seeds": {
+        "42": {
+          "pool": 516,
+          "n_test": 159,
+          "n_docs": 12,
+          "scored": true
+        },
+        "43": {
+          "pool": 558,
+          "n_test": 111,
+          "n_docs": 10,
+          "scored": true
+        },
+        "44": {
+          "pool": 555,
+          "n_test": 124,
+          "n_docs": 7,
+          "scored": true
+        }
+      }
+    },
+    "GSK3B": {
+      "n_matched": 1044,
+      "seeds": {
+        "42": {
+          "pool": 1044,
+          "n_test": 245,
+          "n_docs": 30,
+          "scored": true
+        },
+        "43": {
+          "pool": 1031,
+          "n_test": 189,
+          "n_docs": 18,
+          "scored": true
+        },
+        "44": {
+          "pool": 1046,
+          "n_test": 222,
+          "n_docs": 28,
+          "scored": true
+        }
+      }
+    },
+    "IGF1R": {
+      "n_matched": 675,
+      "seeds": {
+        "42": {
+          "pool": 677,
+          "n_test": 127,
+          "n_docs": 23,
+          "scored": true
+        },
+        "43": {
+          "pool": 429,
+          "n_test": 422,
+          "n_docs": 3,
+          "scored": true
+        },
+        "44": {
+          "pool": 430,
+          "n_test": 421,
+          "n_docs": 2,
+          "scored": false
+        }
+      }
+    },
+    "JAK1": {
+      "n_matched": 3000,
+      "seeds": {
+        "42": {
+          "pool": 3027,
+          "n_test": 817,
+          "n_docs": 11,
+          "scored": true
+        },
+        "43": {
+          "pool": 3046,
+          "n_test": 661,
+          "n_docs": 3,
+          "scored": true
+        },
+        "44": {
+          "pool": 2755,
+          "n_test": 1159,
+          "n_docs": 36,
+          "scored": true
+        }
+      }
+    },
+    "JAK2": {
+      "n_matched": 3000,
+      "seeds": {
+        "42": {
+          "pool": 4168,
+          "n_test": 861,
+          "n_docs": 19,
+          "scored": true
+        },
+        "43": {
+          "pool": 4018,
+          "n_test": 1089,
+          "n_docs": 27,
+          "scored": true
+        },
+        "44": {
+          "pool": 4157,
+          "n_test": 795,
+          "n_docs": 34,
+          "scored": true
+        }
+      }
+    },
+    "JAK3": {
+      "n_matched": 2394,
+      "seeds": {
+        "42": {
+          "pool": 2394,
+          "n_test": 535,
+          "n_docs": 23,
+          "scored": true
+        },
+        "43": {
+          "pool": 2377,
+          "n_test": 535,
+          "n_docs": 23,
+          "scored": true
+        },
+        "44": {
+          "pool": 2367,
+          "n_test": 606,
+          "n_docs": 31,
+          "scored": true
+        }
+      }
+    },
+    "KDR": {
+      "n_matched": 3000,
+      "seeds": {
+        "42": {
+          "pool": 3490,
+          "n_test": 891,
+          "n_docs": 73,
+          "scored": true
+        },
+        "43": {
+          "pool": 3574,
+          "n_test": 684,
+          "n_docs": 47,
+          "scored": true
+        },
+        "44": {
+          "pool": 3564,
+          "n_test": 641,
+          "n_docs": 66,
+          "scored": true
+        }
+      }
+    },
+    "LCK": {
+      "n_matched": 409,
+      "seeds": {
+        "42": {
+          "pool": 409,
+          "n_test": 137,
+          "n_docs": 24,
+          "scored": true
+        },
+        "43": {
+          "pool": 415,
+          "n_test": 131,
+          "n_docs": 14,
+          "scored": true
+        },
+        "44": {
+          "pool": 441,
+          "n_test": 110,
+          "n_docs": 21,
+          "scored": true
+        }
+      }
+    },
+    "MAOA": {
+      "n_matched": 859,
+      "seeds": {
+        "42": {
+          "pool": 882,
+          "n_test": 140,
+          "n_docs": 27,
+          "scored": true
+        },
+        "43": {
+          "pool": 881,
+          "n_test": 182,
+          "n_docs": 26,
+          "scored": true
+        },
+        "44": {
+          "pool": 873,
+          "n_test": 161,
+          "n_docs": 31,
+          "scored": true
+        }
+      }
+    },
+    "MAPK14": {
+      "n_matched": 1680,
+      "seeds": {
+        "42": {
+          "pool": 1716,
+          "n_test": 339,
+          "n_docs": 31,
+          "scored": true
+        },
+        "43": {
+          "pool": 1714,
+          "n_test": 327,
+          "n_docs": 28,
+          "scored": true
+        },
+        "44": {
+          "pool": 1706,
+          "n_test": 287,
+          "n_docs": 22,
+          "scored": true
+        }
+      }
+    },
+    "MET": {
+      "n_matched": 1759,
+      "seeds": {
+        "42": {
+          "pool": 1759,
+          "n_test": 526,
+          "n_docs": 18,
+          "scored": true
+        },
+        "43": {
+          "pool": 1937,
+          "n_test": 379,
+          "n_docs": 37,
+          "scored": true
+        },
+        "44": {
+          "pool": 1894,
+          "n_test": 507,
+          "n_docs": 35,
+          "scored": true
+        }
+      }
+    },
+    "MTOR": {
+      "n_matched": 1499,
+      "seeds": {
+        "42": {
+          "pool": 1775,
+          "n_test": 440,
+          "n_docs": 3,
+          "scored": true
+        },
+        "43": {
+          "pool": 1773,
+          "n_test": 460,
+          "n_docs": 25,
+          "scored": true
+        },
+        "44": {
+          "pool": 1610,
+          "n_test": 629,
+          "n_docs": 8,
+          "scored": true
+        }
+      }
+    },
+    "PDE5A": {
+      "n_matched": 417,
+      "seeds": {
+        "42": {
+          "pool": 421,
+          "n_test": 147,
+          "n_docs": 13,
+          "scored": true
+        },
+        "43": {
+          "pool": 446,
+          "n_test": 93,
+          "n_docs": 19,
+          "scored": true
+        },
+        "44": {
+          "pool": 442,
+          "n_test": 92,
+          "n_docs": 9,
+          "scored": true
+        }
+      }
+    },
+    "PIK3CA": {
+      "n_matched": 2390,
+      "seeds": {
+        "42": {
+          "pool": 2390,
+          "n_test": 620,
+          "n_docs": 24,
+          "scored": true
+        },
+        "43": {
+          "pool": 2463,
+          "n_test": 564,
+          "n_docs": 54,
+          "scored": true
+        },
+        "44": {
+          "pool": 2459,
+          "n_test": 548,
+          "n_docs": 60,
+          "scored": true
+        }
+      }
+    },
+    "PIK3CB": {
+      "n_matched": 759,
+      "seeds": {
+        "42": {
+          "pool": 759,
+          "n_test": 173,
+          "n_docs": 18,
+          "scored": true
+        },
+        "43": {
+          "pool": 746,
+          "n_test": 126,
+          "n_docs": 16,
+          "scored": true
+        },
+        "44": {
+          "pool": 756,
+          "n_test": 168,
+          "n_docs": 14,
+          "scored": true
+        }
+      }
+    },
+    "PIK3CD": {
+      "n_matched": 3000,
+      "seeds": {
+        "42": {
+          "pool": 3134,
+          "n_test": 553,
+          "n_docs": 12,
+          "scored": true
+        },
+        "43": {
+          "pool": 3167,
+          "n_test": 800,
+          "n_docs": 32,
+          "scored": true
+        },
+        "44": {
+          "pool": 3149,
+          "n_test": 759,
+          "n_docs": 36,
+          "scored": true
+        }
+      }
+    },
+    "PIM1": {
+      "n_matched": 722,
+      "seeds": {
+        "42": {
+          "pool": 722,
+          "n_test": 177,
+          "n_docs": 10,
+          "scored": true
+        },
+        "43": {
+          "pool": 739,
+          "n_test": 188,
+          "n_docs": 12,
+          "scored": true
+        },
+        "44": {
+          "pool": 690,
+          "n_test": 227,
+          "n_docs": 19,
+          "scored": true
+        }
+      }
+    },
+    "ROCK1": {
+      "n_matched": 426,
+      "seeds": {
+        "42": {
+          "pool": 426,
+          "n_test": 125,
+          "n_docs": 11,
+          "scored": true
+        },
+        "43": {
+          "pool": 448,
+          "n_test": 112,
+          "n_docs": 16,
+          "scored": true
+        },
+        "44": {
+          "pool": 365,
+          "n_test": 197,
+          "n_docs": 1,
+          "scored": false
+        }
+      }
+    },
+    "SRC": {
+      "n_matched": 623,
+      "seeds": {
+        "42": {
+          "pool": 623,
+          "n_test": 253,
+          "n_docs": 45,
+          "scored": true
+        },
+        "43": {
+          "pool": 767,
+          "n_test": 147,
+          "n_docs": 32,
+          "scored": true
+        },
+        "44": {
+          "pool": 766,
+          "n_test": 171,
+          "n_docs": 53,
+          "scored": true
+        }
+      }
+    },
+    "SYK": {
+      "n_matched": 2306,
+      "seeds": {
+        "42": {
+          "pool": 2306,
+          "n_test": 928,
+          "n_docs": 15,
+          "scored": true
+        },
+        "43": {
+          "pool": 2588,
+          "n_test": 552,
+          "n_docs": 7,
+          "scored": true
+        },
+        "44": {
+          "pool": 2579,
+          "n_test": 611,
+          "n_docs": 22,
+          "scored": true
+        }
+      }
+    },
+    "THROMBIN": {
+      "n_matched": 462,
+      "seeds": {
+        "42": {
+          "pool": 462,
+          "n_test": 155,
+          "n_docs": 17,
+          "scored": true
+        },
+        "43": {
+          "pool": 502,
+          "n_test": 82,
+          "n_docs": 13,
+          "scored": true
+        },
+        "44": {
+          "pool": 494,
+          "n_test": 135,
+          "n_docs": 24,
+          "scored": true
+        }
+      }
+    },
+    "TYK2": {
+      "n_matched": 1021,
+      "seeds": {
+        "42": {
+          "pool": 1021,
+          "n_test": 202,
+          "n_docs": 12,
+          "scored": true
+        },
+        "43": {
+          "pool": 1114,
+          "n_test": 282,
+          "n_docs": 8,
+          "scored": true
+        },
+        "44": {
+          "pool": 1118,
+          "n_test": 271,
+          "n_docs": 16,
+          "scored": true
+        }
+      }
+    }
+  }
+}

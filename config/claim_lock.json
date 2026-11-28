@@ -334,7 +334,7 @@
   },
   {
    "id": "clusters_retain_more_size_controlled",
-   "claim": "Among groups of >=5 members, cluster means retain more than document means",
+   "claim": "Among groups of >=5 members, distance 0.4 cluster means retain more than document means",
    "sections": [
     "3.4"
    ],
@@ -343,7 +343,20 @@
     "left": "E4_group_means.json:retention.butina_04_min5.seen_same",
     "right": "E4_group_means.json:retention.document_min5.seen_same"
    },
-   "note": "The all-groups comparison is inflated by singleton clusters, so 3.4 must rest on this size-controlled column, not on 0.99 vs 0.89."
+   "note": "The all-groups comparison is inflated by singleton clusters, so read it beside this column of groups of at least 5. Distance 0.6 goes the other way: see the next claim."
+  },
+  {
+   "id": "broad_clusters_retain_less_size_controlled",
+   "claim": "Among groups of >=5 members, distance 0.6 cluster means retain less than document means",
+   "sections": [
+    "3.4"
+   ],
+   "check": {
+    "kind": "greater_than",
+    "left": "R32_group_level_checks.json:retention_min5.document.retention_vs_all_molecules",
+    "right": "R32_group_level_checks.json:retention_min5.butina_06.retention_vs_all_molecules"
+   },
+   "note": "Added 2026-11-29. The chemical-grouping comparison depends on the cluster distance, so 3.4 and S5.3 must state both directions."
   },
   {
    "id": "s2_keeps_publications_in_training",

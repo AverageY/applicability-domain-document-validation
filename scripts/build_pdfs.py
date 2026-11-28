@@ -87,8 +87,11 @@ def _size_images(html: str, base: Path) -> str:
         if w_in > CONTENT_WIDTH_IN:
             h_in *= CONTENT_WIDTH_IN / w_in
             w_in = CONTENT_WIDTH_IN
-        return (f'<img src="{path}" width="{w_in * 72:.1f}" '
-                f'height="{h_in * 72:.1f}" />')
+        # The size must be a CSS style. xhtml2pdf reads the width and height
+        # attributes as pixels, with or without a unit, and so drew every
+        # figure at three quarters of the intended size.
+        return (f'<img src="{path}" style="width: {w_in * 72:.1f}pt; '
+                f'height: {h_in * 72:.1f}pt;" />')
     return re.sub(r'<img[^>]*src="([^"]+)"[^>]*/?>', fix, html)
 
 
@@ -105,6 +108,59 @@ def _size_images(html: str, base: Path) -> str:
 PREPRINT_SUBSTITUTIONS: list[tuple[str, str]] = []
 
 
+WIDE_COLUMNS = 10
+
+
+def _fit_wide_tables(html: str) -> str:
+    """Shrink the text of tables with many columns and widen the first one.
+
+    With equal columns, a long row label in the first column of a 13-column
+    table runs into the number beside it.
+    """
+    def fix(m):
+        table = m.group(0)
+        head = re.search(r"<tr>(.*?)</tr>", table, re.S)
+        n = len(re.findall(r"<th\b", head.group(1))) if head else 0
+        if n < WIDE_COLUMNS:
+            return table
+        first, rest = 14.0, 86.0 / (n - 1)
+
+        def size_row(row):
+            count = [0]
+
+            def cell(c):
+                width = first if count[0] == 0 else rest
+                count[0] += 1
+                return (f'<{c.group(1)} width="{width:.2f}%" '
+                        f'style="font-size: 6.8pt; padding: 2pt 1.5pt;"{c.group(2)}>')
+            return re.sub(r"<(th|td)\b([^>]*)>", cell, row.group(0))
+        return re.sub(r"<tr>.*?</tr>", size_row, table, flags=re.S)
+    return re.sub(r"<table>.*?</table>", fix, html, flags=re.S)
+
+
+LONG_TABLE_ROWS = 30
+
+
+def _keep_tables_together(html: str) -> str:
+    """Keep each table with its caption, on one page where it fits.
+
+    The keep-with-next mark on a caption makes xhtml2pdf move the caption and
+    its table to a new page instead of splitting them. A table with more than
+    LONG_TABLE_ROWS rows also gets tighter rows so that it fits on one page.
+    """
+    def compact(m):
+        table = m.group(0)
+        if len(re.findall(r"<tr>", table)) <= LONG_TABLE_ROWS:
+            return table
+        return re.sub(r"<(th|td)\b([^>]*)>",
+                      lambda c: (f'<{c.group(1)}{c.group(2)} '
+                                 'style="padding: 1.5pt 4pt; line-height: 1.3;">'),
+                      table)
+    html = re.sub(r"<p>(<strong>Table S?\d+\.</strong>.*?)</p>(\s*<table>)",
+                  r'<p style="-pdf-keep-with-next: true;">\1</p>\2', html, flags=re.S)
+    return re.sub(r"<table>.*?</table>", compact, html, flags=re.S)
+
+
 def md_to_html(md_path: Path, preprint: bool = False) -> str:
     t = md_path.read_text()
     if preprint:
@@ -116,7 +172,7 @@ def md_to_html(md_path: Path, preprint: bool = False) -> str:
     t = re.sub(r"\^\[(\d+)\]\(#ref\d+\)", r"<sup>\1</sup>", t)
     t = re.sub(r"\^(\d+)", r"<sup>\1</sup>", t)
     html = markdown.markdown(t, extensions=["tables", "sane_lists"])
-    return _size_images(html, md_path.parent)
+    return _size_images(_keep_tables_together(_fit_wide_tables(html)), md_path.parent)
 
 
 def build(name: str, sections: list[Path], preprint: bool = False) -> None:
@@ -157,6 +213,15 @@ def _targets():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
+    # A PDF must never ship with an unfinished-work note in it. Checked before
+    # anything is written, so a refused run leaves docs/ as it was.
+    _unfinished = {x: _md(x).read_text().count("[TODO]")
+                   for _, srcs in _targets() for x in srcs}
+    if any(_unfinished.values()):
+        raise SystemExit(
+            "not building: [TODO] notes remain in " +
+            ", ".join(f"{k} ({v})" for k, v in _unfinished.items() if v) +
+            ". Run scripts/todo_check.py to list them.")
     for _out, _srcs in _targets():
         build(_out, [_md(x) for x in _srcs],
               preprint=_out.startswith("preprint_"))

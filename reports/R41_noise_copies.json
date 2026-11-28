@@ -1,0 +1,1369 @@
+{
+  "definition": "see the script docstring",
+  "n_targets": 39,
+  "noise_total": {
+    "n_multi": 11129,
+    "n_identical": 8313,
+    "n_within_0_01": 8607,
+    "n_flagged": 10119,
+    "n_identical_flagged": 8228,
+    "n_not_identical_flagged": 1891,
+    "n_rows": 123903,
+    "n_rows_flagged": 20986
+  },
+  "n_targets_median_sd_zero": 26,
+  "n_targets_over_half_identical": 26,
+  "replaced_label_total_eligible": {
+    "n": 583,
+    "n_label_identical": 469,
+    "n_label_within_0_01": 488,
+    "n_error_mark_changed": 14
+  },
+  "replaced_label_total_all_targets": {
+    "n": 988,
+    "n_label_identical": 705,
+    "n_label_within_0_01": 764,
+    "n_error_mark_changed": 25
+  },
+  "n_eligible_targets": 9,
+  "noise_by_rule": {
+    "as_published": {
+      "sigma_summary": {
+        "n_targets": 39,
+        "min": 0.14238084836427187,
+        "median": 0.29240520516159646,
+        "max": 0.6223060081274038
+      },
+      "limits": {
+        "2_sigma": {
+          "seen_same": {
+            "mean_auc": 0.6250557655953073,
+            "n_targets": 39,
+            "skipped": []
+          },
+          "unseen_same": {
+            "mean_auc": 0.5682302730131511,
+            "n_targets": 39,
+            "skipped": []
+          },
+          "unseen_future": {
+            "mean_auc": 0.5124336424375842,
+            "n_targets": 38,
+            "skipped": [
+              "AKT1"
+            ]
+          }
+        },
+        "1_sigma": {
+          "seen_same": {
+            "mean_auc": 0.6006129052511056,
+            "n_targets": 39,
+            "skipped": []
+          },
+          "unseen_same": {
+            "mean_auc": 0.5599444997003649,
+            "n_targets": 38,
+            "skipped": [
+              "ABL1"
+            ]
+          },
+          "unseen_future": {
+            "mean_auc": 0.526016652497069,
+            "n_targets": 38,
+            "skipped": [
+              "AKT1"
+            ]
+          }
+        }
+      }
+    },
+    "identical_value_rule": {
+      "sigma_summary": {
+        "n_targets": 39,
+        "min": 0.22167549765048522,
+        "median": 0.6000407043709431,
+        "max": 1.2220744422078658
+      },
+      "targets_without_estimate": [],
+      "n_molecules_total": 2816,
+      "limits": {
+        "2_sigma": {
+          "seen_same": {
+            "mean_auc": 0.6667686332098279,
+            "n_targets": 38,
+            "skipped": [
+              "ERK2"
+            ]
+          },
+          "unseen_same": {
+            "mean_auc": 0.5702832242189778,
+            "n_targets": 39,
+            "skipped": []
+          },
+          "unseen_future": {
+            "mean_auc": 0.49381860710665104,
+            "n_targets": 38,
+            "skipped": [
+              "ERK2"
+            ]
+          }
+        },
+        "1_sigma": {
+          "seen_same": {
+            "mean_auc": 0.6240748844314702,
+            "n_targets": 39,
+            "skipped": []
+          },
+          "unseen_same": {
+            "mean_auc": 0.5645074420280392,
+            "n_targets": 39,
+            "skipped": []
+          },
+          "unseen_future": {
+            "mean_auc": 0.504557198227419,
+            "n_targets": 38,
+            "skipped": [
+              "AKT1"
+            ]
+          }
+        }
+      }
+    },
+    "flag_rule": {
+      "sigma_summary": {
+        "n_targets": 39,
+        "min": 0.25247689503556264,
+        "median": 0.6448956888108499,
+        "max": 1.3512808786573784
+      },
+      "targets_without_estimate": [],
+      "n_molecules_total": 2197,
+      "limits": {
+        "2_sigma": {
+          "seen_same": {
+            "mean_auc": 0.6770658567033192,
+            "n_targets": 36,
+            "skipped": [
+              "BRAF",
+              "ERK2",
+              "JAK2"
+            ]
+          },
+          "unseen_same": {
+            "mean_auc": 0.5680773906474894,
+            "n_targets": 39,
+            "skipped": []
+          },
+          "unseen_future": {
+            "mean_auc": 0.4865278615180819,
+            "n_targets": 38,
+            "skipped": [
+              "ERK2"
+            ]
+          }
+        },
+        "1_sigma": {
+          "seen_same": {
+            "mean_auc": 0.6305127988373729,
+            "n_targets": 39,
+            "skipped": []
+          },
+          "unseen_same": {
+            "mean_auc": 0.5624331638730219,
+            "n_targets": 39,
+            "skipped": []
+          },
+          "unseen_future": {
+            "mean_auc": 0.5044520131003937,
+            "n_targets": 38,
+            "skipped": [
+              "AKT1"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "noise_by_rule_per_target": {
+    "ABL1": {
+      "identical_value_rule": {
+        "sigma": 0.30092381454370065,
+        "n_molecules": 50
+      },
+      "flag_rule": {
+        "sigma": 0.32352994614790087,
+        "n_molecules": 46,
+        "n_still_identical": 6
+      }
+    },
+    "ACHE": {
+      "identical_value_rule": {
+        "sigma": 0.6000407043709431,
+        "n_molecules": 133
+      },
+      "flag_rule": {
+        "sigma": 0.8219866283344861,
+        "n_molecules": 88,
+        "n_still_identical": 10
+      }
+    },
+    "AKT1": {
+      "identical_value_rule": {
+        "sigma": 0.40586473807305495,
+        "n_molecules": 12
+      },
+      "flag_rule": {
+        "sigma": 0.396061955168762,
+        "n_molecules": 12,
+        "n_still_identical": 3
+      }
+    },
+    "ALOX5": {
+      "identical_value_rule": {
+        "sigma": 0.747318386777122,
+        "n_molecules": 19
+      },
+      "flag_rule": {
+        "sigma": 0.6402750871278691,
+        "n_molecules": 11,
+        "n_still_identical": 0
+      }
+    },
+    "AURKA": {
+      "identical_value_rule": {
+        "sigma": 0.6755631305072662,
+        "n_molecules": 15
+      },
+      "flag_rule": {
+        "sigma": 0.6862266180939908,
+        "n_molecules": 16,
+        "n_still_identical": 4
+      }
+    },
+    "BRAF": {
+      "identical_value_rule": {
+        "sigma": 0.5686635126731463,
+        "n_molecules": 14
+      },
+      "flag_rule": {
+        "sigma": 0.7452639436690011,
+        "n_molecules": 11,
+        "n_still_identical": 1
+      }
+    },
+    "BTK": {
+      "identical_value_rule": {
+        "sigma": 0.7050405880215915,
+        "n_molecules": 192
+      },
+      "flag_rule": {
+        "sigma": 0.8335086105745859,
+        "n_molecules": 136,
+        "n_still_identical": 2
+      }
+    },
+    "CDK4": {
+      "identical_value_rule": {
+        "sigma": 0.623820153244299,
+        "n_molecules": 18
+      },
+      "flag_rule": {
+        "sigma": 0.5384156038635022,
+        "n_molecules": 15,
+        "n_still_identical": 2
+      }
+    },
+    "CDK9": {
+      "identical_value_rule": {
+        "sigma": 0.579753431393623,
+        "n_molecules": 36
+      },
+      "flag_rule": {
+        "sigma": 0.5850808215938343,
+        "n_molecules": 35,
+        "n_still_identical": 1
+      }
+    },
+    "CHK1": {
+      "identical_value_rule": {
+        "sigma": 0.3209736741542122,
+        "n_molecules": 15
+      },
+      "flag_rule": {
+        "sigma": 0.3702902163202638,
+        "n_molecules": 9,
+        "n_still_identical": 0
+      }
+    },
+    "COX2": {
+      "identical_value_rule": {
+        "sigma": 0.701093873705996,
+        "n_molecules": 66
+      },
+      "flag_rule": {
+        "sigma": 0.7497095968988474,
+        "n_molecules": 42,
+        "n_still_identical": 0
+      }
+    },
+    "DPP4": {
+      "identical_value_rule": {
+        "sigma": 0.6141118144370886,
+        "n_molecules": 54
+      },
+      "flag_rule": {
+        "sigma": 0.7802153730488481,
+        "n_molecules": 34,
+        "n_still_identical": 0
+      }
+    },
+    "EGFR": {
+      "identical_value_rule": {
+        "sigma": 0.6573456952045871,
+        "n_molecules": 257
+      },
+      "flag_rule": {
+        "sigma": 0.6864897366105996,
+        "n_molecules": 210,
+        "n_still_identical": 2
+      }
+    },
+    "ERALPHA": {
+      "identical_value_rule": {
+        "sigma": 0.6075242486356861,
+        "n_molecules": 31
+      },
+      "flag_rule": {
+        "sigma": 0.615621139470798,
+        "n_molecules": 30,
+        "n_still_identical": 1
+      }
+    },
+    "ERK2": {
+      "identical_value_rule": {
+        "sigma": 1.1647416631010923,
+        "n_molecules": 84
+      },
+      "flag_rule": {
+        "sigma": 1.2893224300638182,
+        "n_molecules": 70,
+        "n_still_identical": 2
+      }
+    },
+    "FGFR1": {
+      "identical_value_rule": {
+        "sigma": 0.4010678364270826,
+        "n_molecules": 145
+      },
+      "flag_rule": {
+        "sigma": 0.4102545183249699,
+        "n_molecules": 143,
+        "n_still_identical": 4
+      }
+    },
+    "FXA": {
+      "identical_value_rule": {
+        "sigma": 0.5175894709409423,
+        "n_molecules": 50
+      },
+      "flag_rule": {
+        "sigma": 0.545617854808419,
+        "n_molecules": 45,
+        "n_still_identical": 1
+      }
+    },
+    "GR": {
+      "identical_value_rule": {
+        "sigma": 0.3745586702138604,
+        "n_molecules": 13
+      },
+      "flag_rule": {
+        "sigma": 0.4294694179826066,
+        "n_molecules": 12,
+        "n_still_identical": 0
+      }
+    },
+    "GSK3B": {
+      "identical_value_rule": {
+        "sigma": 0.5911738972424845,
+        "n_molecules": 70
+      },
+      "flag_rule": {
+        "sigma": 0.655312006468643,
+        "n_molecules": 52,
+        "n_still_identical": 3
+      }
+    },
+    "IGF1R": {
+      "identical_value_rule": {
+        "sigma": 0.22167549765048522,
+        "n_molecules": 14
+      },
+      "flag_rule": {
+        "sigma": 0.25247689503556264,
+        "n_molecules": 11,
+        "n_still_identical": 0
+      }
+    },
+    "JAK1": {
+      "identical_value_rule": {
+        "sigma": 0.6820589277978392,
+        "n_molecules": 166
+      },
+      "flag_rule": {
+        "sigma": 0.7514973022249878,
+        "n_molecules": 135,
+        "n_still_identical": 3
+      }
+    },
+    "JAK2": {
+      "identical_value_rule": {
+        "sigma": 1.2220744422078658,
+        "n_molecules": 213
+      },
+      "flag_rule": {
+        "sigma": 1.3512808786573784,
+        "n_molecules": 178,
+        "n_still_identical": 3
+      }
+    },
+    "JAK3": {
+      "identical_value_rule": {
+        "sigma": 0.8316303965495784,
+        "n_molecules": 93
+      },
+      "flag_rule": {
+        "sigma": 0.9905685379589814,
+        "n_molecules": 66,
+        "n_still_identical": 3
+      }
+    },
+    "KDR": {
+      "identical_value_rule": {
+        "sigma": 0.6054620273155955,
+        "n_molecules": 141
+      },
+      "flag_rule": {
+        "sigma": 0.5859952705883801,
+        "n_molecules": 127,
+        "n_still_identical": 21
+      }
+    },
+    "LCK": {
+      "identical_value_rule": {
+        "sigma": 0.6185442733525526,
+        "n_molecules": 11
+      },
+      "flag_rule": {
+        "sigma": 0.46927081309135554,
+        "n_molecules": 13,
+        "n_still_identical": 5
+      }
+    },
+    "MAOA": {
+      "identical_value_rule": {
+        "sigma": 0.6428271456130541,
+        "n_molecules": 42
+      },
+      "flag_rule": {
+        "sigma": 0.8158946418200126,
+        "n_molecules": 35,
+        "n_still_identical": 0
+      }
+    },
+    "MAPK14": {
+      "identical_value_rule": {
+        "sigma": 0.5213937580521547,
+        "n_molecules": 61
+      },
+      "flag_rule": {
+        "sigma": 0.6448956888108499,
+        "n_molecules": 43,
+        "n_still_identical": 2
+      }
+    },
+    "MET": {
+      "identical_value_rule": {
+        "sigma": 0.5050866109037917,
+        "n_molecules": 42
+      },
+      "flag_rule": {
+        "sigma": 0.4773826950158883,
+        "n_molecules": 30,
+        "n_still_identical": 1
+      }
+    },
+    "MTOR": {
+      "identical_value_rule": {
+        "sigma": 0.5816704745312129,
+        "n_molecules": 42
+      },
+      "flag_rule": {
+        "sigma": 0.5856912387679318,
+        "n_molecules": 35,
+        "n_still_identical": 1
+      }
+    },
+    "PDE5A": {
+      "identical_value_rule": {
+        "sigma": 0.8260178914469308,
+        "n_molecules": 23
+      },
+      "flag_rule": {
+        "sigma": 0.879901543133204,
+        "n_molecules": 22,
+        "n_still_identical": 0
+      }
+    },
+    "PIK3CA": {
+      "identical_value_rule": {
+        "sigma": 0.4177893136106706,
+        "n_molecules": 73
+      },
+      "flag_rule": {
+        "sigma": 0.3875096983513474,
+        "n_molecules": 72,
+        "n_still_identical": 0
+      }
+    },
+    "PIK3CB": {
+      "identical_value_rule": {
+        "sigma": 0.6361699032723179,
+        "n_molecules": 68
+      },
+      "flag_rule": {
+        "sigma": 0.6502273427306587,
+        "n_molecules": 60,
+        "n_still_identical": 1
+      }
+    },
+    "PIK3CD": {
+      "identical_value_rule": {
+        "sigma": 0.3153529675755749,
+        "n_molecules": 241
+      },
+      "flag_rule": {
+        "sigma": 0.4350116793057223,
+        "n_molecules": 124,
+        "n_still_identical": 2
+      }
+    },
+    "PIM1": {
+      "identical_value_rule": {
+        "sigma": 0.6508949397107163,
+        "n_molecules": 18
+      },
+      "flag_rule": {
+        "sigma": 0.714416630164833,
+        "n_molecules": 14,
+        "n_still_identical": 1
+      }
+    },
+    "ROCK1": {
+      "identical_value_rule": {
+        "sigma": 0.4509576676802979,
+        "n_molecules": 28
+      },
+      "flag_rule": {
+        "sigma": 0.4789894238417023,
+        "n_molecules": 26,
+        "n_still_identical": 1
+      }
+    },
+    "SRC": {
+      "identical_value_rule": {
+        "sigma": 0.34370227984117047,
+        "n_molecules": 81
+      },
+      "flag_rule": {
+        "sigma": 0.4038729337280982,
+        "n_molecules": 59,
+        "n_still_identical": 12
+      }
+    },
+    "SYK": {
+      "identical_value_rule": {
+        "sigma": 0.5813875956897394,
+        "n_molecules": 34
+      },
+      "flag_rule": {
+        "sigma": 0.7097855270544257,
+        "n_molecules": 28,
+        "n_still_identical": 2
+      }
+    },
+    "THROMBIN": {
+      "identical_value_rule": {
+        "sigma": 0.368378129485086,
+        "n_molecules": 32
+      },
+      "flag_rule": {
+        "sigma": 0.673815800876236,
+        "n_molecules": 10,
+        "n_still_identical": 1
+      }
+    },
+    "TYK2": {
+      "identical_value_rule": {
+        "sigma": 0.6274221004996366,
+        "n_molecules": 119
+      },
+      "flag_rule": {
+        "sigma": 0.7199149550722386,
+        "n_molecules": 92,
+        "n_still_identical": 1
+      }
+    }
+  },
+  "noise_per_target": {
+    "ABL1": {
+      "sigma": 0.165864130954997,
+      "sigma_median": 0.0,
+      "n_multi": 156,
+      "n_identical": 106,
+      "n_within_0_01": 116,
+      "n_flagged": 140,
+      "n_identical_flagged": 102,
+      "n_not_identical_flagged": 38,
+      "n_rows": 1142,
+      "n_rows_flagged": 200
+    },
+    "ACHE": {
+      "sigma": 0.4613390544022629,
+      "sigma_median": 0.002286092440488059,
+      "n_multi": 212,
+      "n_identical": 79,
+      "n_within_0_01": 120,
+      "n_flagged": 152,
+      "n_identical_flagged": 70,
+      "n_not_identical_flagged": 82,
+      "n_rows": 4750,
+      "n_rows_flagged": 590
+    },
+    "AKT1": {
+      "sigma": 0.21462395160766098,
+      "sigma_median": 0.0,
+      "n_multi": 39,
+      "n_identical": 27,
+      "n_within_0_01": 28,
+      "n_flagged": 33,
+      "n_identical_flagged": 25,
+      "n_not_identical_flagged": 8,
+      "n_rows": 1150,
+      "n_rows_flagged": 63
+    },
+    "ALOX5": {
+      "sigma": 0.6223060081274038,
+      "sigma_median": 0.3303950959413264,
+      "n_multi": 27,
+      "n_identical": 8,
+      "n_within_0_01": 8,
+      "n_flagged": 20,
+      "n_identical_flagged": 8,
+      "n_not_identical_flagged": 12,
+      "n_rows": 1019,
+      "n_rows_flagged": 67
+    },
+    "AURKA": {
+      "sigma": 0.34122794308098864,
+      "sigma_median": 0.0,
+      "n_multi": 52,
+      "n_identical": 37,
+      "n_within_0_01": 38,
+      "n_flagged": 43,
+      "n_identical_flagged": 34,
+      "n_not_identical_flagged": 9,
+      "n_rows": 1607,
+      "n_rows_flagged": 99
+    },
+    "BRAF": {
+      "sigma": 0.29240520516159646,
+      "sigma_median": 0.0,
+      "n_multi": 47,
+      "n_identical": 33,
+      "n_within_0_01": 33,
+      "n_flagged": 44,
+      "n_identical_flagged": 32,
+      "n_not_identical_flagged": 12,
+      "n_rows": 869,
+      "n_rows_flagged": 104
+    },
+    "BTK": {
+      "sigma": 0.22810796100331124,
+      "sigma_median": 0.0,
+      "n_multi": 1691,
+      "n_identical": 1499,
+      "n_within_0_01": 1515,
+      "n_flagged": 1650,
+      "n_identical_flagged": 1498,
+      "n_not_identical_flagged": 152,
+      "n_rows": 9775,
+      "n_rows_flagged": 3750
+    },
+    "CDK4": {
+      "sigma": 0.22440354413023278,
+      "sigma_median": 0.0,
+      "n_multi": 127,
+      "n_identical": 109,
+      "n_within_0_01": 109,
+      "n_flagged": 121,
+      "n_identical_flagged": 109,
+      "n_not_identical_flagged": 12,
+      "n_rows": 1345,
+      "n_rows_flagged": 157
+    },
+    "CDK9": {
+      "sigma": 0.32713169248887275,
+      "sigma_median": 0.0,
+      "n_multi": 91,
+      "n_identical": 55,
+      "n_within_0_01": 56,
+      "n_flagged": 69,
+      "n_identical_flagged": 55,
+      "n_not_identical_flagged": 14,
+      "n_rows": 1452,
+      "n_rows_flagged": 101
+    },
+    "CHK1": {
+      "sigma": 0.23344237146593974,
+      "sigma_median": 0.0023317188704004128,
+      "n_multi": 28,
+      "n_identical": 13,
+      "n_within_0_01": 16,
+      "n_flagged": 23,
+      "n_identical_flagged": 13,
+      "n_not_identical_flagged": 10,
+      "n_rows": 964,
+      "n_rows_flagged": 43
+    },
+    "COX2": {
+      "sigma": 0.5461375289504764,
+      "sigma_median": 0.12659731490768264,
+      "n_multi": 103,
+      "n_identical": 37,
+      "n_within_0_01": 41,
+      "n_flagged": 83,
+      "n_identical_flagged": 37,
+      "n_not_identical_flagged": 46,
+      "n_rows": 2890,
+      "n_rows_flagged": 399
+    },
+    "DPP4": {
+      "sigma": 0.356065812648638,
+      "sigma_median": 0.0,
+      "n_multi": 135,
+      "n_identical": 81,
+      "n_within_0_01": 95,
+      "n_flagged": 112,
+      "n_identical_flagged": 81,
+      "n_not_identical_flagged": 31,
+      "n_rows": 2441,
+      "n_rows_flagged": 269
+    },
+    "EGFR": {
+      "sigma": 0.40788827889297935,
+      "sigma_median": 0.0,
+      "n_multi": 550,
+      "n_identical": 293,
+      "n_within_0_01": 304,
+      "n_flagged": 456,
+      "n_identical_flagged": 291,
+      "n_not_identical_flagged": 165,
+      "n_rows": 6538,
+      "n_rows_flagged": 928
+    },
+    "ERALPHA": {
+      "sigma": 0.47329050787926535,
+      "sigma_median": 0.19786832684441036,
+      "n_multi": 46,
+      "n_identical": 15,
+      "n_within_0_01": 15,
+      "n_flagged": 26,
+      "n_identical_flagged": 14,
+      "n_not_identical_flagged": 12,
+      "n_rows": 1685,
+      "n_rows_flagged": 124
+    },
+    "ERK2": {
+      "sigma": 0.28205258311544723,
+      "sigma_median": 0.0,
+      "n_multi": 1144,
+      "n_identical": 1060,
+      "n_within_0_01": 1066,
+      "n_flagged": 1115,
+      "n_identical_flagged": 1059,
+      "n_not_identical_flagged": 56,
+      "n_rows": 4540,
+      "n_rows_flagged": 1184
+    },
+    "FGFR1": {
+      "sigma": 0.16192477878433098,
+      "sigma_median": 0.0,
+      "n_multi": 576,
+      "n_identical": 431,
+      "n_within_0_01": 431,
+      "n_flagged": 551,
+      "n_identical_flagged": 427,
+      "n_not_identical_flagged": 124,
+      "n_rows": 3943,
+      "n_rows_flagged": 1161
+    },
+    "FXA": {
+      "sigma": 0.4474163851248944,
+      "sigma_median": 0.07717679445947358,
+      "n_multi": 63,
+      "n_identical": 13,
+      "n_within_0_01": 17,
+      "n_flagged": 27,
+      "n_identical_flagged": 12,
+      "n_not_identical_flagged": 15,
+      "n_rows": 1946,
+      "n_rows_flagged": 56
+    },
+    "GR": {
+      "sigma": 0.23532656167356722,
+      "sigma_median": 0.0,
+      "n_multi": 30,
+      "n_identical": 17,
+      "n_within_0_01": 17,
+      "n_flagged": 22,
+      "n_identical_flagged": 17,
+      "n_not_identical_flagged": 5,
+      "n_rows": 886,
+      "n_rows_flagged": 48
+    },
+    "GSK3B": {
+      "sigma": 0.402539519397368,
+      "sigma_median": 0.0006273599182613369,
+      "n_multi": 137,
+      "n_identical": 67,
+      "n_within_0_01": 74,
+      "n_flagged": 96,
+      "n_identical_flagged": 65,
+      "n_not_identical_flagged": 31,
+      "n_rows": 2161,
+      "n_rows_flagged": 219
+    },
+    "IGF1R": {
+      "sigma": 0.1674439790902569,
+      "sigma_median": 0.02070059827679519,
+      "n_multi": 22,
+      "n_identical": 8,
+      "n_within_0_01": 9,
+      "n_flagged": 18,
+      "n_identical_flagged": 8,
+      "n_not_identical_flagged": 10,
+      "n_rows": 949,
+      "n_rows_flagged": 25
+    },
+    "JAK1": {
+      "sigma": 0.28860115377846424,
+      "sigma_median": 0.0,
+      "n_multi": 715,
+      "n_identical": 549,
+      "n_within_0_01": 567,
+      "n_flagged": 689,
+      "n_identical_flagged": 547,
+      "n_not_identical_flagged": 142,
+      "n_rows": 7653,
+      "n_rows_flagged": 1560
+    },
+    "JAK2": {
+      "sigma": 0.5830928306820449,
+      "sigma_median": 0.0,
+      "n_multi": 761,
+      "n_identical": 548,
+      "n_within_0_01": 568,
+      "n_flagged": 696,
+      "n_identical_flagged": 546,
+      "n_not_identical_flagged": 150,
+      "n_rows": 9364,
+      "n_rows_flagged": 1707
+    },
+    "JAK3": {
+      "sigma": 0.26805742789302617,
+      "sigma_median": 0.0,
+      "n_multi": 838,
+      "n_identical": 745,
+      "n_within_0_01": 766,
+      "n_flagged": 807,
+      "n_identical_flagged": 742,
+      "n_not_identical_flagged": 65,
+      "n_rows": 6638,
+      "n_rows_flagged": 1668
+    },
+    "KDR": {
+      "sigma": 0.3261042376458496,
+      "sigma_median": 0.0,
+      "n_multi": 447,
+      "n_identical": 306,
+      "n_within_0_01": 313,
+      "n_flagged": 388,
+      "n_identical_flagged": 286,
+      "n_not_identical_flagged": 102,
+      "n_rows": 6624,
+      "n_rows_flagged": 751
+    },
+    "LCK": {
+      "sigma": 0.3330929559866672,
+      "sigma_median": 0.0,
+      "n_multi": 34,
+      "n_identical": 23,
+      "n_within_0_01": 24,
+      "n_flagged": 26,
+      "n_identical_flagged": 19,
+      "n_not_identical_flagged": 7,
+      "n_rows": 758,
+      "n_rows_flagged": 47
+    },
+    "MAOA": {
+      "sigma": 0.5035932994190488,
+      "sigma_median": 0.10953222632500617,
+      "n_multi": 65,
+      "n_identical": 23,
+      "n_within_0_01": 28,
+      "n_flagged": 47,
+      "n_identical_flagged": 23,
+      "n_not_identical_flagged": 24,
+      "n_rows": 1908,
+      "n_rows_flagged": 176
+    },
+    "MAPK14": {
+      "sigma": 0.26189449919752766,
+      "sigma_median": 0.0,
+      "n_multi": 230,
+      "n_identical": 169,
+      "n_within_0_01": 173,
+      "n_flagged": 202,
+      "n_identical_flagged": 167,
+      "n_not_identical_flagged": 35,
+      "n_rows": 3356,
+      "n_rows_flagged": 426
+    },
+    "MET": {
+      "sigma": 0.24897655578267897,
+      "sigma_median": 0.0,
+      "n_multi": 152,
+      "n_identical": 110,
+      "n_within_0_01": 111,
+      "n_flagged": 136,
+      "n_identical_flagged": 109,
+      "n_not_identical_flagged": 27,
+      "n_rows": 4732,
+      "n_rows_flagged": 412
+    },
+    "MTOR": {
+      "sigma": 0.38877356825467946,
+      "sigma_median": 0.00016694350679468404,
+      "n_multi": 81,
+      "n_identical": 39,
+      "n_within_0_01": 45,
+      "n_flagged": 64,
+      "n_identical_flagged": 38,
+      "n_not_identical_flagged": 26,
+      "n_rows": 2966,
+      "n_rows_flagged": 131
+    },
+    "PDE5A": {
+      "sigma": 0.5328990248042097,
+      "sigma_median": 0.0,
+      "n_multi": 52,
+      "n_identical": 29,
+      "n_within_0_01": 30,
+      "n_flagged": 38,
+      "n_identical_flagged": 29,
+      "n_not_identical_flagged": 9,
+      "n_rows": 916,
+      "n_rows_flagged": 83
+    },
+    "PIK3CA": {
+      "sigma": 0.14238084836427187,
+      "sigma_median": 0.0,
+      "n_multi": 494,
+      "n_identical": 421,
+      "n_within_0_01": 428,
+      "n_flagged": 464,
+      "n_identical_flagged": 421,
+      "n_not_identical_flagged": 43,
+      "n_rows": 5291,
+      "n_rows_flagged": 818
+    },
+    "PIK3CB": {
+      "sigma": 0.29485507853522097,
+      "sigma_median": 0.0,
+      "n_multi": 282,
+      "n_identical": 214,
+      "n_within_0_01": 216,
+      "n_flagged": 262,
+      "n_identical_flagged": 214,
+      "n_not_identical_flagged": 48,
+      "n_rows": 1861,
+      "n_rows_flagged": 530
+    },
+    "PIK3CD": {
+      "sigma": 0.2209162849915739,
+      "sigma_median": 0.03836616217913142,
+      "n_multi": 417,
+      "n_identical": 176,
+      "n_within_0_01": 182,
+      "n_flagged": 334,
+      "n_identical_flagged": 175,
+      "n_not_identical_flagged": 159,
+      "n_rows": 6455,
+      "n_rows_flagged": 657
+    },
+    "PIM1": {
+      "sigma": 0.4098734737437665,
+      "sigma_median": 0.0,
+      "n_multi": 45,
+      "n_identical": 27,
+      "n_within_0_01": 28,
+      "n_flagged": 35,
+      "n_identical_flagged": 26,
+      "n_not_identical_flagged": 9,
+      "n_rows": 1210,
+      "n_rows_flagged": 85
+    },
+    "ROCK1": {
+      "sigma": 0.23842559873362487,
+      "sigma_median": 0.0,
+      "n_multi": 75,
+      "n_identical": 47,
+      "n_within_0_01": 48,
+      "n_flagged": 59,
+      "n_identical_flagged": 46,
+      "n_not_identical_flagged": 13,
+      "n_rows": 1239,
+      "n_rows_flagged": 101
+    },
+    "SRC": {
+      "sigma": 0.274475721685823,
+      "sigma_median": 0.0033933226278186623,
+      "n_multi": 121,
+      "n_identical": 40,
+      "n_within_0_01": 76,
+      "n_flagged": 69,
+      "n_identical_flagged": 28,
+      "n_not_identical_flagged": 41,
+      "n_rows": 1289,
+      "n_rows_flagged": 158
+    },
+    "SYK": {
+      "sigma": 0.164414218631456,
+      "sigma_median": 0.0,
+      "n_multi": 374,
+      "n_identical": 340,
+      "n_within_0_01": 341,
+      "n_flagged": 358,
+      "n_identical_flagged": 338,
+      "n_not_identical_flagged": 20,
+      "n_rows": 4478,
+      "n_rows_flagged": 615
+    },
+    "THROMBIN": {
+      "sigma": 0.3040971089845128,
+      "sigma_median": 0.0018189375102148884,
+      "n_multi": 46,
+      "n_identical": 14,
+      "n_within_0_01": 36,
+      "n_flagged": 38,
+      "n_identical_flagged": 13,
+      "n_not_identical_flagged": 25,
+      "n_rows": 1015,
+      "n_rows_flagged": 80
+    },
+    "TYK2": {
+      "sigma": 0.23586265692325098,
+      "sigma_median": 0.0,
+      "n_multi": 624,
+      "n_identical": 505,
+      "n_within_0_01": 519,
+      "n_flagged": 606,
+      "n_identical_flagged": 504,
+      "n_not_identical_flagged": 102,
+      "n_rows": 4098,
+      "n_rows_flagged": 1394
+    }
+  },
+  "replaced_label_per_target": {
+    "ABL1": {
+      "n": 7,
+      "n_label_identical": 3,
+      "n_label_within_0_01": 3,
+      "n_error_mark_changed": 1,
+      "eligible": false
+    },
+    "ACHE": {
+      "n": 23,
+      "n_label_identical": 7,
+      "n_label_within_0_01": 16,
+      "n_error_mark_changed": 1,
+      "eligible": false
+    },
+    "AKT1": {
+      "n": 5,
+      "n_label_identical": 3,
+      "n_label_within_0_01": 3,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "ALOX5": {
+      "n": 7,
+      "n_label_identical": 3,
+      "n_label_within_0_01": 3,
+      "n_error_mark_changed": 1,
+      "eligible": false
+    },
+    "AURKA": {
+      "n": 8,
+      "n_label_identical": 7,
+      "n_label_within_0_01": 7,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "BRAF": {
+      "n": 4,
+      "n_label_identical": 3,
+      "n_label_within_0_01": 3,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "BTK": {
+      "n": 118,
+      "n_label_identical": 106,
+      "n_label_within_0_01": 106,
+      "n_error_mark_changed": 0,
+      "eligible": true,
+      "auc_replaced_label": 0.6422115895800106,
+      "prev_replaced_label": 0.16101694915254236,
+      "auc_original_label_same_molecules": 0.6422115895800106
+    },
+    "CHK1": {
+      "n": 2,
+      "n_label_identical": 0,
+      "n_label_within_0_01": 1,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "COX2": {
+      "n": 10,
+      "n_label_identical": 3,
+      "n_label_within_0_01": 3,
+      "n_error_mark_changed": 1,
+      "eligible": false
+    },
+    "DPP4": {
+      "n": 13,
+      "n_label_identical": 7,
+      "n_label_within_0_01": 10,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "EGFR": {
+      "n": 48,
+      "n_label_identical": 21,
+      "n_label_within_0_01": 23,
+      "n_error_mark_changed": 3,
+      "eligible": true,
+      "auc_replaced_label": 0.801994301994302,
+      "prev_replaced_label": 0.1875,
+      "auc_original_label_same_molecules": 0.7855263157894737
+    },
+    "ERALPHA": {
+      "n": 13,
+      "n_label_identical": 1,
+      "n_label_within_0_01": 2,
+      "n_error_mark_changed": 2,
+      "eligible": false
+    },
+    "ERK2": {
+      "n": 44,
+      "n_label_identical": 35,
+      "n_label_within_0_01": 35,
+      "n_error_mark_changed": 3,
+      "eligible": true,
+      "auc_replaced_label": 0.5904761904761905,
+      "prev_replaced_label": 0.3181818181818182,
+      "auc_original_label_same_molecules": 0.5908045977011495
+    },
+    "FGFR1": {
+      "n": 68,
+      "n_label_identical": 52,
+      "n_label_within_0_01": 53,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "FXA": {
+      "n": 13,
+      "n_label_identical": 9,
+      "n_label_within_0_01": 9,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "GR": {
+      "n": 5,
+      "n_label_identical": 3,
+      "n_label_within_0_01": 3,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "GSK3B": {
+      "n": 5,
+      "n_label_identical": 1,
+      "n_label_within_0_01": 2,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "IGF1R": {
+      "n": 3,
+      "n_label_identical": 0,
+      "n_label_within_0_01": 0,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "JAK1": {
+      "n": 81,
+      "n_label_identical": 74,
+      "n_label_within_0_01": 76,
+      "n_error_mark_changed": 0,
+      "eligible": true,
+      "auc_replaced_label": 0.7791095890410958,
+      "prev_replaced_label": 0.09876543209876543,
+      "auc_original_label_same_molecules": 0.7791095890410958
+    },
+    "JAK2": {
+      "n": 49,
+      "n_label_identical": 36,
+      "n_label_within_0_01": 39,
+      "n_error_mark_changed": 4,
+      "eligible": true,
+      "auc_replaced_label": 0.4903508771929824,
+      "prev_replaced_label": 0.3877551020408163,
+      "auc_original_label_same_molecules": 0.44803921568627453
+    },
+    "JAK3": {
+      "n": 52,
+      "n_label_identical": 36,
+      "n_label_within_0_01": 46,
+      "n_error_mark_changed": 1,
+      "eligible": true,
+      "auc_replaced_label": 0.8785714285714286,
+      "prev_replaced_label": 0.19230769230769232,
+      "auc_original_label_same_molecules": 0.8004434589800444
+    },
+    "KDR": {
+      "n": 39,
+      "n_label_identical": 20,
+      "n_label_within_0_01": 20,
+      "n_error_mark_changed": 2,
+      "eligible": true,
+      "auc_replaced_label": 0.7058823529411764,
+      "prev_replaced_label": 0.1282051282051282,
+      "auc_original_label_same_molecules": 0.7235294117647059
+    },
+    "LCK": {
+      "n": 3,
+      "n_label_identical": 1,
+      "n_label_within_0_01": 2,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "MAOA": {
+      "n": 8,
+      "n_label_identical": 5,
+      "n_label_within_0_01": 5,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "MAPK14": {
+      "n": 50,
+      "n_label_identical": 47,
+      "n_label_within_0_01": 47,
+      "n_error_mark_changed": 0,
+      "eligible": true,
+      "auc_replaced_label": 0.6733333333333333,
+      "prev_replaced_label": 0.1,
+      "auc_original_label_same_molecules": 0.6733333333333333
+    },
+    "MET": {
+      "n": 17,
+      "n_label_identical": 7,
+      "n_label_within_0_01": 7,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "MTOR": {
+      "n": 9,
+      "n_label_identical": 3,
+      "n_label_within_0_01": 4,
+      "n_error_mark_changed": 1,
+      "eligible": false
+    },
+    "PIK3CA": {
+      "n": 102,
+      "n_label_identical": 94,
+      "n_label_within_0_01": 96,
+      "n_error_mark_changed": 1,
+      "eligible": true,
+      "auc_replaced_label": 0.5618556701030928,
+      "prev_replaced_label": 0.049019607843137254,
+      "auc_original_label_same_molecules": 0.6109693877551021
+    },
+    "PIK3CB": {
+      "n": 11,
+      "n_label_identical": 9,
+      "n_label_within_0_01": 10,
+      "n_error_mark_changed": 1,
+      "eligible": false
+    },
+    "PIK3CD": {
+      "n": 70,
+      "n_label_identical": 45,
+      "n_label_within_0_01": 46,
+      "n_error_mark_changed": 2,
+      "eligible": false
+    },
+    "PIM1": {
+      "n": 1,
+      "n_label_identical": 1,
+      "n_label_within_0_01": 1,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "ROCK1": {
+      "n": 6,
+      "n_label_identical": 4,
+      "n_label_within_0_01": 4,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "SRC": {
+      "n": 12,
+      "n_label_identical": 5,
+      "n_label_within_0_01": 7,
+      "n_error_mark_changed": 1,
+      "eligible": false
+    },
+    "SYK": {
+      "n": 14,
+      "n_label_identical": 8,
+      "n_label_within_0_01": 8,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "THROMBIN": {
+      "n": 22,
+      "n_label_identical": 4,
+      "n_label_within_0_01": 21,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    },
+    "TYK2": {
+      "n": 46,
+      "n_label_identical": 42,
+      "n_label_within_0_01": 43,
+      "n_error_mark_changed": 0,
+      "eligible": false
+    }
+  }
+}

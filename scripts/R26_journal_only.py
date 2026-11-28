@@ -6,9 +6,15 @@ in condition B come from documents with no journal record (patents or deposited
 profiling sets). The paper now says this, but it does not run the obvious
 follow-up: refit the three conditions on journal-article documents only.
 
-This is the clean version, not a frozen-prediction subset. It filters the
-curated panel to documents with a journal before building A/B/C, then refits
-the primary LightGBM model at the same matched-size logic and scores the AD.
+This is the clean version, not a frozen-prediction subset. It drops every
+measurement from a document without a journal BEFORE compounds are aggregated,
+so labels, modal documents and the compound set come from journal documents
+only. It then builds A/B/C, refits the primary LightGBM model at the same
+matched-size logic and scores the AD. Filtering the finished compound table by
+modal document is not enough: its labels are medians over all documents.
+
+A compound's first year still comes from ALL raw measurements, as in the main
+panel: it defines whether the chemistry is new, so an earlier patent counts.
 
 Writes reports/R26_journal_only.json. Touches nothing else.
 """
@@ -25,16 +31,42 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import assay_control as ac  # noqa: E402
 from btkml.ad import fingerprint_matrix, similarity_to_reference  # noqa: E402
 from btkml.config import REPORTS  # noqa: E402
-from document_split_matched import (CUT, SEED, build, fit_predict,  # noqa: E402
+from btkml.curate import aggregate_compounds  # noqa: E402
+from document_split_matched import (CUT, SEED, fit_predict,  # noqa: E402
                                     future_cell, seen_cell, unseen_cell)
 from R23_document_types import journal_map  # noqa: E402
 
+RUNG = "eq_valid_conf9_biochem_wt"
 TARGETS = sorted(json.loads((REPORTS / "panel_ad_pool_lgbm.json").read_text())["targets"])
 MAX_TRAIN = 3000
 ERR = 1.0
 N_BOOT = 2000
+
+
+def build_from_docs(name: str, keep: dict, cut: int = CUT):
+    """document_split_matched.build() restricted to measurements whose document
+    maps to True in `keep`. With every document kept it returns exactly what
+    build() returns."""
+    chem = ac.standardize_measurements(ac.load_chembl(name))
+    a = chem[ac.rung_mask(chem, RUNG)].copy()
+    a = a[a["doc_id"].map(keep).fillna(False).astype(bool)]
+    raw_first = chem.groupby("inchikey")["year"].min()
+
+    arms = []
+    for window, is_future in ((a[a["year"] <= cut], False),
+                              (a[a["year"] >= cut + 1], True)):
+        comp = aggregate_compounds(window)
+        mode = (window.groupby("inchikey")["doc_id"]
+                .agg(lambda s: s.value_counts().index[0]).rename("doc_id"))
+        comp = comp.merge(mode, on="inchikey", how="left")
+        comp = comp.merge(raw_first.rename("first_year"), on="inchikey", how="left")
+        in_era = (comp["first_year"] >= cut + 1 if is_future
+                  else comp["first_year"] <= cut)
+        arms.append(comp[comp["doc_id"].notna() & in_era].reset_index(drop=True))
+    return arms[0], arms[1]
 
 
 def score(train: pd.DataFrame, test: pd.DataFrame):
@@ -65,15 +97,11 @@ def main() -> int:
     per = {}
     for t in TARGETS:
         try:
-            pre, fut = build(t, CUT)
             jm = journal_map(t)
             if not jm:
                 print(f"  skip {t}: no journal map", flush=True)
                 continue
-            pre_doc = pre["doc_id"].astype(str)
-            fut_doc = fut["doc_id"].astype(str)
-            prej = pre[pre_doc.map(jm).fillna(False)].copy()
-            futj = fut[fut_doc.map(jm).fillna(False)].copy()
+            prej, futj = build_from_docs(t, jm)
             if len(prej) < 300 or len(futj) < 30:
                 print(f"  skip {t}: journal-only too small "
                       f"({len(prej)} pre, {len(futj)} fut)", flush=True)
@@ -99,9 +127,11 @@ def main() -> int:
             print(f"  skip {t}: {type(e).__name__}: {e}", flush=True)
 
     out = {"n_targets": len(per),
-           "definition": ("conditions rebuilt after filtering the curated panel to "
-                          "documents with a non-empty journal; LightGBM refit, "
-                          "matched-size logic unchanged"),
+           "definition": ("measurements from documents without a journal removed "
+                          "before compound aggregation, so labels and modal "
+                          "documents are journal-only; first_year from all raw "
+                          "measurements; LightGBM refit, matched-size logic "
+                          "unchanged"),
            "equal_target": {}, "common_targets": {}, "per_target": per}
     for cell in ("A", "B", "C"):
         vals = [v[cell]["auc"] for v in per.values() if v.get(cell)]

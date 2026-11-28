@@ -178,8 +178,10 @@ def main():
         reps = []
         for rep in range(N_REPS):
             # crc32, not hash(): Python salts string hashing per process, so a
-            # hash()-derived seed makes this simulation irreproducible. Same fix
-            # as det_seed() in E4_group_means.py.
+            # hash()-derived seed would change between runs. This fixes the seed
+            # only. The offsets below are still handed out in the order of a set
+            # of publication IDs, which can change between runs, so the same seed
+            # may give a publication a different offset.
             rng = np.random.default_rng(
                 1000 * (rep + 1) + zlib.crc32(name.encode()) % 997)
             all_docs = list(te_docs | tr_docs)

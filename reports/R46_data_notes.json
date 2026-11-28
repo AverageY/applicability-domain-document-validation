@@ -1,0 +1,195 @@
+{
+  "candidates": 49,
+  "qualified": 39,
+  "not_downloaded": {
+    "AR": "no response"
+  },
+  "too_few_records": {
+    "ACE": 967
+  },
+  "failed_split_rules": {
+    "ADRB2": {
+      "n_train": 8,
+      "train_too_small": true,
+      "test_sets_too_small": [
+        "seen_same",
+        "unseen_same",
+        "unseen_future"
+      ],
+      "test_sets": {
+        "seen_same": {
+          "n": 2,
+          "n_docs": 2
+        },
+        "unseen_same": {
+          "n": 3,
+          "n_docs": 2
+        },
+        "unseen_future": {
+          "n": 2,
+          "n_docs": 2
+        }
+      }
+    },
+    "CA2": {
+      "n_train": 218,
+      "train_too_small": true,
+      "test_sets_too_small": [],
+      "test_sets": {
+        "seen_same": {
+          "n": 77,
+          "n_docs": 19
+        },
+        "unseen_same": {
+          "n": 41,
+          "n_docs": 8
+        },
+        "unseen_future": {
+          "n": 164,
+          "n_docs": 22
+        }
+      }
+    },
+    "CDK2": {
+      "n_train": 273,
+      "train_too_small": true,
+      "test_sets_too_small": [],
+      "test_sets": {
+        "seen_same": {
+          "n": 117,
+          "n_docs": 29
+        },
+        "unseen_same": {
+          "n": 62,
+          "n_docs": 13
+        },
+        "unseen_future": {
+          "n": 488,
+          "n_docs": 64
+        }
+      }
+    },
+    "CK2A1": {
+      "n_train": 255,
+      "train_too_small": true,
+      "test_sets_too_small": [],
+      "test_sets": {
+        "seen_same": {
+          "n": 96,
+          "n_docs": 6
+        },
+        "unseen_same": {
+          "n": 128,
+          "n_docs": 10
+        },
+        "unseen_future": {
+          "n": 38,
+          "n_docs": 16
+        }
+      }
+    },
+    "ERK1": {
+      "n_train": 73,
+      "train_too_small": true,
+      "test_sets_too_small": [
+        "unseen_future"
+      ],
+      "test_sets": {
+        "seen_same": {
+          "n": 71,
+          "n_docs": 5
+        },
+        "unseen_same": {
+          "n": 164,
+          "n_docs": 7
+        },
+        "unseen_future": {
+          "n": 21,
+          "n_docs": 16
+        }
+      }
+    },
+    "HMGCR": {
+      "n_train": 40,
+      "train_too_small": true,
+      "test_sets_too_small": [
+        "seen_same",
+        "unseen_same",
+        "unseen_future"
+      ],
+      "test_sets": {
+        "seen_same": {
+          "n": 22,
+          "n_docs": 5
+        },
+        "unseen_same": {
+          "n": 7,
+          "n_docs": 2
+        },
+        "unseen_future": {
+          "n": 9,
+          "n_docs": 5
+        }
+      }
+    },
+    "PLK1": {
+      "n_train": 147,
+      "train_too_small": true,
+      "test_sets_too_small": [],
+      "test_sets": {
+        "seen_same": {
+          "n": 54,
+          "n_docs": 14
+        },
+        "unseen_same": {
+          "n": 52,
+          "n_docs": 5
+        },
+        "unseen_future": {
+          "n": 324,
+          "n_docs": 29
+        }
+      }
+    },
+    "PPARG": {
+      "n_train": 848,
+      "train_too_small": false,
+      "test_sets_too_small": [
+        "unseen_future"
+      ],
+      "test_sets": {
+        "seen_same": {
+          "n": 180,
+          "n_docs": 38
+        },
+        "unseen_same": {
+          "n": 210,
+          "n_docs": 22
+        },
+        "unseen_future": {
+          "n": 26,
+          "n_docs": 12
+        }
+      }
+    }
+  },
+  "rules": {
+    "min_records": 1000,
+    "min_train": 300,
+    "min_test": 30,
+    "min_publications": 3
+  },
+  "ties": {
+    "learning_period": {
+      "molecules": 69340,
+      "tied": 4462,
+      "tied_taking_first_in_file": 4462
+    },
+    "later_period": {
+      "molecules": 25195,
+      "tied": 1247,
+      "tied_taking_first_in_file": 1247
+    }
+  },
+  "pandas": "3.1.1"
+}

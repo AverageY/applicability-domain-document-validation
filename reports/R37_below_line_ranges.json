@@ -1,0 +1,42 @@
+{
+  "source": "R24_resampling_diagnostics.json",
+  "assumption": "pairs independent",
+  "range": [
+    0.025,
+    0.975
+  ],
+  "cells": {
+    "seen_same": {
+      "n_pairs": 39,
+      "observed": 0,
+      "expected": 10.666,
+      "low": 6,
+      "high": 16,
+      "p_count_at_most_observed": 3.376630159193715e-06
+    },
+    "unseen_same": {
+      "n_pairs": 39,
+      "observed": 8,
+      "expected": 14.936000000000002,
+      "low": 9,
+      "high": 21,
+      "p_count_at_most_observed": 0.013319313409679718
+    },
+    "unseen_future": {
+      "n_pairs": 39,
+      "observed": 12,
+      "expected": 12.648,
+      "low": 7,
+      "high": 18,
+      "p_count_at_most_observed": 0.4872535943511109
+    }
+  },
+  "total": {
+    "n_pairs": 117,
+    "observed": 20,
+    "expected": 38.25,
+    "low": 29,
+    "high": 48,
+    "p_count_at_most_observed": 9.339654515559182e-05
+  }
+}

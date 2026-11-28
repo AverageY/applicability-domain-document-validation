@@ -1,0 +1,34 @@
+{
+  "definition": "AUC of random-forest tree variance minus AUC of max-Tanimoto ECFP4, per target, same errors",
+  "n_boot": 10000,
+  "seed": 42,
+  "cells": {
+    "A": {
+      "n_targets": 39,
+      "mean": 0.05705351419152997,
+      "ci": [
+        0.03479674269335768,
+        0.07954636608295437
+      ],
+      "n_forest_higher": 31
+    },
+    "B": {
+      "n_targets": 39,
+      "mean": 0.017173099765483018,
+      "ci": [
+        -0.018384100894175973,
+        0.05391302572395321
+      ],
+      "n_forest_higher": 25
+    },
+    "C": {
+      "n_targets": 39,
+      "mean": 0.08188935796276936,
+      "ci": [
+        0.034957884738886245,
+        0.13505752262239573
+      ],
+      "n_forest_higher": 28
+    }
+  }
+}

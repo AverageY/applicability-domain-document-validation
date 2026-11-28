@@ -128,8 +128,9 @@ def main() -> None:
 
     (REPORTS / "cut_sensitivity.json").write_text(json.dumps(out, indent=2))
     lines = ["# Temporal-cut sensitivity (AD headline, LGBM, equal-target pooling)",
+             "", "Each difference is the later condition minus the earlier one. In `cut_sensitivity.json`, a key named x_minus_y therefore holds y minus x.",
              "", "| cut | n targets | A: seen | B: unseen-same | C: future | "
-             "Δ A−B [CI] | Δ B−C [CI] | Δ A−C [CI] |", "|---|---|---|---|---|---|---|---|"]
+             "Δ B−A [CI] | Δ C−B [CI] | Δ C−A [CI] |", "|---|---|---|---|---|---|---|---|"]
     for cut, blk in out["cuts"].items():
         m = blk["pooled"]
         def f(k): 

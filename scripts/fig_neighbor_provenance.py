@@ -159,16 +159,16 @@ def plot(res):
     fig, axes = plt.subplots(1, 2, figsize=(6.9, 3.4), sharey=True)
     cells = ["A", "B", "C"]
     # wrapped so each label stays inside its own column at 9 pt
-    cell_labels = ["A: seen\npapers\n(standard\nvalidation)",
-                   "B: unseen\npapers\n(same period)",
-                   "C: future\npapers"]
+    cell_labels = ["A\npublications\nseen\n(standard\nvalidation)",
+                   "B\npublications\nwithheld\n(same period)",
+                   "C\nfuture\npublications"]
     x = np.arange(3)
     w = 0.38
     for ax, thr in zip(axes, THRESHOLDS):
         r = res["thresholds"][str(thr)]["target_mean"]
         own = [100 * r[c]["own_paper"] for c in cells]
         other = [100 * r[c]["other_paper"] for c in cells]
-        ax.bar(x - w / 2, own, w, color=C_BLUE, label="own-publication close neighbour")
+        ax.bar(x - w / 2, own, w, color=C_BLUE, label="same-publication close neighbour")
         ax.bar(x + w / 2, other, w, color=C_ORANGE, label="other-publication close neighbour")
         for xi, (s_, o_) in zip(x, zip(own, other)):
             ax.text(xi - w / 2, s_ + 1.2, f"{s_:.0f}%", ha="center", fontsize=9, color=C_BLUE)
@@ -178,7 +178,7 @@ def plot(res):
         ax.set_title(f"close neighbour = max Tanimoto ≥ {thr}", fontsize=10)
         ax.set_ylim(0, 100)
         ax.spines[["top", "right"]].set_visible(False)
-    axes[0].set_ylabel("test compounds with a\nclose training neighbour (%)")
+    axes[0].set_ylabel("test molecules with a\nclose training neighbour (%)")
     fig.suptitle(f"Close training neighbours by evaluation condition ({res['n_targets']} targets)",
                  fontsize=10, y=0.995)
     handles, labels = axes[0].get_legend_handles_labels()

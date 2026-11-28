@@ -1,6 +1,8 @@
 # Temporal-cut sensitivity (AD headline, LGBM, equal-target pooling)
 
-| cut | n targets | A: seen | B: unseen-same | C: future | Δ A−B [CI] | Δ B−C [CI] | Δ A−C [CI] |
+Each difference is the later condition minus the earlier one. In `cut_sensitivity.json`, a key named x_minus_y therefore holds y minus x.
+
+| cut | n targets | A: seen | B: unseen-same | C: future | Δ B−A [CI] | Δ C−B [CI] | Δ C−A [CI] |
 |---|---|---|---|---|---|---|---|
 | 2020 | 37 | 0.666 | 0.568 | 0.496 | [-0.139, -0.055] | [-0.120, -0.026] | [-0.212, -0.129] |
 | 2021 | 37 | 0.646 | 0.576 | 0.519 | [-0.105, -0.033] | [-0.105, -0.008] | [-0.163, -0.092] |

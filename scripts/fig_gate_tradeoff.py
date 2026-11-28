@@ -127,8 +127,8 @@ def draw(d: dict, dest: Path) -> None:
                 axa.annotate(f"{r['cutoff']:.2f}", xy=(100 * r["coverage"], r["err_in"]),
                              xytext=(0, -8), textcoords="offset points", fontsize=5.5,
                              color=MUTED, ha="center")
-    axa.set_xlabel("coverage: molecules the gate admits (%)", fontsize=7.5, color=INK)
-    axa.set_ylabel("error rate inside the domain", fontsize=7.5, color=INK)
+    axa.set_xlabel("coverage: molecules inside the cutoff (%)", fontsize=7.5, color=INK)
+    axa.set_ylabel("share of large errors inside", fontsize=7.5, color=INK)
     axa.set_xlim(-3, 103); axa.set_ylim(0, 0.45)
     axa.grid(True, color=GRID, linewidth=0.6); axa.set_axisbelow(True)
     for s in ("top", "right"): axa.spines[s].set_visible(False)
@@ -137,7 +137,7 @@ def draw(d: dict, dest: Path) -> None:
     leg = axa.legend(frameon=False, fontsize=6.3, loc="upper left",
                      handlelength=2.3, borderpad=0.1, labelspacing=0.22)
     for t in leg.get_texts(): t.set_color(INK2)
-    axa.set_title("(a) what coverage buys you", fontsize=7.5, color=INK,
+    axa.set_title("(a) errors inside the cutoff", fontsize=7.5, color=INK,
                   loc="left", pad=5)
     axa.annotate("labels: cutoff", xy=(50, 0.02), fontsize=5.5, color=MUTED)
 
@@ -160,17 +160,17 @@ def draw(d: dict, dest: Path) -> None:
         axb.annotate(SHORT[c], xy=(cov[i] + 1.5, sep[i]), color=col, fontsize=7,
                      fontweight="bold", va="center", annotation_clip=False)
     axb.axhline(0, color=BASELINE, linewidth=0.9, zorder=1)
-    axb.annotate("gate adds nothing", xy=(3, 0.012), fontsize=5.5, color=MUTED,
+    axb.annotate("zero gap", xy=(3, 0.012), fontsize=5.5, color=MUTED,
                  va="bottom")
-    axb.set_xlabel("coverage: molecules the gate admits (%)", fontsize=7.5, color=INK)
-    axb.set_ylabel("outside-domain error − inside-domain error",
+    axb.set_xlabel("coverage: molecules inside the cutoff (%)", fontsize=7.5, color=INK)
+    axb.set_ylabel("share of large errors, outside minus inside",
                    fontsize=7.5, color=INK)
     axb.set_xlim(-3, 108)
     axb.grid(True, color=GRID, linewidth=0.6); axb.set_axisbelow(True)
     for s in ("top", "right"): axb.spines[s].set_visible(False)
     for s in ("left", "bottom"): axb.spines[s].set_color(BASELINE)
     axb.tick_params(colors=MUTED, length=2.5)
-    axb.set_title("(b) how much it separates, at that coverage", fontsize=7.5, color=INK,
+    axb.set_title("(b) gap, outside minus inside", fontsize=7.5, color=INK,
                   loc="left", pad=5)
 
     fig.tight_layout(pad=0.6, w_pad=2.0)
@@ -213,7 +213,15 @@ def main() -> None:
           f"({time.time()-t0:.0f}s)")
 
 
+def plot_only() -> None:
+    """Redraw from the saved results. Rewrites no report."""
+    draw(json.loads((REPORTS / "fig_gate_tradeoff.json").read_text()),
+         ROOT / "_local" / "manuscript_src" / "fig_gate_tradeoff.png")
+
+
 if __name__ == "__main__":
     if "--check" in sys.argv:
         sys.exit(check_frozen())
+    if "--plot-only" in sys.argv:
+        sys.exit(plot_only())
     main()

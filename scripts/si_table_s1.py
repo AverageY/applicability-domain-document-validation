@@ -9,7 +9,7 @@ LightGBM, the primary model), in the exact SI format:
 
 Run with --check <si_md_path> to verify the table against the SI markdown
 row by row (the SI's Table S1 was generated from this same artifact; this
-script restores the provenance).
+script restores the provenance). Exits 1 if the check fails.
 """
 from __future__ import annotations
 import json, sys
@@ -22,8 +22,9 @@ from btkml.config import REPORTS  # noqa: E402
 COND = (("A", "seen_same"), ("B", "unseen_same"), ("C", "unseen_future"))
 
 
-def build_table() -> list[str]:
-    pool = json.loads((REPORTS / "panel_ad_pool_lgbm.json").read_text())["targets"]
+def build_table(pool: dict | None = None) -> list[str]:
+    if pool is None:
+        pool = json.loads((REPORTS / "panel_ad_pool_lgbm.json").read_text())["targets"]
     rows = ["| target | A AUC | B AUC | C AUC | A n | B n | C n |",
             "|---|---|---|---|---|---|---|"]
     for t in sorted(pool):
@@ -39,7 +40,7 @@ def build_table() -> list[str]:
     return rows
 
 
-def main() -> None:
+def main() -> int:
     rows = build_table()
     table = "\n".join(rows)
     out = REPORTS / "si_table_s1.txt"
@@ -56,7 +57,9 @@ def main() -> None:
             print(f"CHECK FAILED ({len(missing)} rows not found in {si_path.name}):")
             for r in missing[:5]:
                 print(f"  {r}")
+            return 1
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

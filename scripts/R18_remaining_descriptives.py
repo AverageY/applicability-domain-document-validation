@@ -25,7 +25,7 @@ RNG = np.random.default_rng(42)
 
 def ad_frames():
     out = {}
-    for f in glob.glob(str(PROCESSED / "panel_ad_lgbm_*_seen_same.csv")):
+    for f in sorted(glob.glob(str(PROCESSED / "panel_ad_lgbm_*_seen_same.csv"))):
         t = re.search(r"lgbm_(.+)_seen_same", f).group(1)
         c = {}
         for cell in CELLS:
@@ -37,7 +37,7 @@ def ad_frames():
 
 def pred_frames():
     out = {}
-    for f in glob.glob(str(PROCESSED / "panel_lgbm_*_seen_same.csv")):
+    for f in sorted(glob.glob(str(PROCESSED / "panel_lgbm_*_seen_same.csv"))):
         t = re.search(r"lgbm_(.+)_seen_same", f).group(1)
         c = {}
         for cell in CELLS:

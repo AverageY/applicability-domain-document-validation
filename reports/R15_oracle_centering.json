@@ -14,7 +14,215 @@
       "auc_raw": 0.5652675144925083,
       "auc_centered": 0.5360229617873472,
       "r2_raw": -0.28428925223529494,
-      "r2_centered": -0.13625474756542483
+      "r2_centered": -0.13625474756542483,
+      "r2_centered_target_baseline": 0.3988774390097144,
+      "r2_centered_target_baseline_median": 0.5109648512240863,
+      "n_targets_r2_centered_target_baseline_ge0": 36,
+      "r2_publication_mean_only": 0.48305864598561526,
+      "r2_centered_median": 0.019446346223615185,
+      "n_targets_r2_centered_above0": 23,
+      "r2_centered_two_lowest": [
+        "PIK3CD",
+        "CDK9"
+      ],
+      "r2_centered_mean_without_two_lowest": -0.003516769459928995,
+      "r2_centered_by_target": {
+        "ABL1": {
+          "r2": 0.04254218297263168,
+          "n_molecules": 44,
+          "n_publications": 4
+        },
+        "ACHE": {
+          "r2": -0.21324808584255117,
+          "n_molecules": 442,
+          "n_publications": 30
+        },
+        "AKT1": {
+          "r2": 0.04809332616823225,
+          "n_molecules": 337,
+          "n_publications": 9
+        },
+        "ALOX5": {
+          "r2": 0.18322980187025384,
+          "n_molecules": 140,
+          "n_publications": 9
+        },
+        "AURKA": {
+          "r2": 0.0433694348007998,
+          "n_molecules": 659,
+          "n_publications": 3
+        },
+        "BRAF": {
+          "r2": -0.5118692335486361,
+          "n_molecules": 218,
+          "n_publications": 6
+        },
+        "BTK": {
+          "r2": 0.15401172130765262,
+          "n_molecules": 445,
+          "n_publications": 11
+        },
+        "CDK4": {
+          "r2": -0.0757088110983084,
+          "n_molecules": 191,
+          "n_publications": 6
+        },
+        "CDK9": {
+          "r2": -1.880622301806103,
+          "n_molecules": 367,
+          "n_publications": 1
+        },
+        "CHK1": {
+          "r2": 0.14042526624476626,
+          "n_molecules": 125,
+          "n_publications": 7
+        },
+        "COX2": {
+          "r2": -0.15435597197986595,
+          "n_molecules": 193,
+          "n_publications": 16
+        },
+        "DPP4": {
+          "r2": -0.2259918772101388,
+          "n_molecules": 263,
+          "n_publications": 16
+        },
+        "EGFR": {
+          "r2": -0.023903949171493633,
+          "n_molecules": 443,
+          "n_publications": 23
+        },
+        "ERALPHA": {
+          "r2": 0.0514986064253784,
+          "n_molecules": 154,
+          "n_publications": 13
+        },
+        "ERK2": {
+          "r2": 0.045586470104949206,
+          "n_molecules": 565,
+          "n_publications": 6
+        },
+        "FGFR1": {
+          "r2": 0.0028688959666849367,
+          "n_molecules": 456,
+          "n_publications": 13
+        },
+        "FXA": {
+          "r2": 0.052568213683956255,
+          "n_molecules": 191,
+          "n_publications": 9
+        },
+        "GR": {
+          "r2": 0.17383832142782574,
+          "n_molecules": 145,
+          "n_publications": 6
+        },
+        "GSK3B": {
+          "r2": 0.07482096840506602,
+          "n_molecules": 216,
+          "n_publications": 13
+        },
+        "IGF1R": {
+          "r2": 0.03598152700227919,
+          "n_molecules": 105,
+          "n_publications": 7
+        },
+        "JAK1": {
+          "r2": 0.019446346223615185,
+          "n_molecules": 814,
+          "n_publications": 8
+        },
+        "JAK2": {
+          "r2": 0.058069983663947,
+          "n_molecules": 846,
+          "n_publications": 11
+        },
+        "JAK3": {
+          "r2": 0.06404247414190223,
+          "n_molecules": 513,
+          "n_publications": 11
+        },
+        "KDR": {
+          "r2": 0.004586955380558311,
+          "n_molecules": 836,
+          "n_publications": 33
+        },
+        "LCK": {
+          "r2": -0.31842033054344476,
+          "n_molecules": 116,
+          "n_publications": 7
+        },
+        "MAOA": {
+          "r2": 0.07084507951738517,
+          "n_molecules": 110,
+          "n_publications": 11
+        },
+        "MAPK14": {
+          "r2": -0.009131335466641133,
+          "n_molecules": 320,
+          "n_publications": 17
+        },
+        "MET": {
+          "r2": 0.0055790189553655,
+          "n_molecules": 519,
+          "n_publications": 12
+        },
+        "MTOR": {
+          "r2": 0.04246552903730061,
+          "n_molecules": 438,
+          "n_publications": 2
+        },
+        "PDE5A": {
+          "r2": 0.05077107915921175,
+          "n_molecules": 139,
+          "n_publications": 7
+        },
+        "PIK3CA": {
+          "r2": -0.02245841612685351,
+          "n_molecules": 608,
+          "n_publications": 16
+        },
+        "PIK3CB": {
+          "r2": -0.0129405151377322,
+          "n_molecules": 159,
+          "n_publications": 9
+        },
+        "PIK3CD": {
+          "r2": -3.303192383228093,
+          "n_molecules": 538,
+          "n_publications": 5
+        },
+        "PIM1": {
+          "r2": 0.22740398895263658,
+          "n_molecules": 172,
+          "n_publications": 7
+        },
+        "ROCK1": {
+          "r2": -0.06028989995756873,
+          "n_molecules": 109,
+          "n_publications": 3
+        },
+        "SRC": {
+          "r2": -0.04808424079014184,
+          "n_molecules": 196,
+          "n_publications": 8
+        },
+        "SYK": {
+          "r2": -0.07334387731158198,
+          "n_molecules": 919,
+          "n_publications": 9
+        },
+        "THROMBIN": {
+          "r2": -0.06490909597385208,
+          "n_molecules": 129,
+          "n_publications": 7
+        },
+        "TYK2": {
+          "r2": 0.09248997872903897,
+          "n_molecules": 192,
+          "n_publications": 8
+        }
+      }
     },
     "unseen_future": {
       "n_targets": 39,
@@ -26,9 +234,477 @@
       "auc_raw": 0.4826184138119332,
       "auc_centered": 0.5074884234387543,
       "r2_raw": -0.4554218743759142,
-      "r2_centered": -0.12246083766161985
+      "r2_centered": -0.12246083766161985,
+      "r2_centered_target_baseline": 0.529986195990622,
+      "r2_centered_target_baseline_median": 0.5963496562588612,
+      "n_targets_r2_centered_target_baseline_ge0": 38,
+      "r2_publication_mean_only": 0.5728023799239275,
+      "r2_centered_median": -0.06490197570086265,
+      "n_targets_r2_centered_above0": 13,
+      "r2_centered_two_lowest": [
+        "LCK",
+        "CHK1"
+      ],
+      "r2_centered_mean_without_two_lowest": -0.0855383982513487,
+      "r2_centered_by_target": {
+        "ABL1": {
+          "r2": 0.04478052214712258,
+          "n_molecules": 349,
+          "n_publications": 14
+        },
+        "ACHE": {
+          "r2": -0.050477518023531065,
+          "n_molecules": 883,
+          "n_publications": 64
+        },
+        "AKT1": {
+          "r2": 0.07900772737836159,
+          "n_molecules": 22,
+          "n_publications": 1
+        },
+        "ALOX5": {
+          "r2": 0.017865601202857073,
+          "n_molecules": 109,
+          "n_publications": 7
+        },
+        "AURKA": {
+          "r2": -0.3490772850133095,
+          "n_molecules": 73,
+          "n_publications": 6
+        },
+        "BRAF": {
+          "r2": -0.2767172164718277,
+          "n_molecules": 101,
+          "n_publications": 7
+        },
+        "BTK": {
+          "r2": 0.01052508390915008,
+          "n_molecules": 2809,
+          "n_publications": 50
+        },
+        "CDK4": {
+          "r2": -0.2752255462904414,
+          "n_molecules": 325,
+          "n_publications": 7
+        },
+        "CDK9": {
+          "r2": -0.03853996611521726,
+          "n_molecules": 391,
+          "n_publications": 16
+        },
+        "CHK1": {
+          "r2": -0.688027590325937,
+          "n_molecules": 198,
+          "n_publications": 7
+        },
+        "COX2": {
+          "r2": -0.1622085422081656,
+          "n_molecules": 639,
+          "n_publications": 37
+        },
+        "DPP4": {
+          "r2": 0.040469820949043944,
+          "n_molecules": 252,
+          "n_publications": 15
+        },
+        "EGFR": {
+          "r2": -0.10188285185501278,
+          "n_molecules": 1645,
+          "n_publications": 58
+        },
+        "ERALPHA": {
+          "r2": -0.20070123094234016,
+          "n_molecules": 145,
+          "n_publications": 11
+        },
+        "ERK2": {
+          "r2": 0.08704692302672234,
+          "n_molecules": 206,
+          "n_publications": 7
+        },
+        "FGFR1": {
+          "r2": -0.03820142446468111,
+          "n_molecules": 404,
+          "n_publications": 21
+        },
+        "FXA": {
+          "r2": -0.5023568859374214,
+          "n_molecules": 129,
+          "n_publications": 7
+        },
+        "GR": {
+          "r2": -0.3245905700418339,
+          "n_molecules": 37,
+          "n_publications": 3
+        },
+        "GSK3B": {
+          "r2": -0.13616818979788858,
+          "n_molecules": 433,
+          "n_publications": 22
+        },
+        "IGF1R": {
+          "r2": -0.39159839738201363,
+          "n_molecules": 25,
+          "n_publications": 2
+        },
+        "JAK1": {
+          "r2": -0.08965060991407325,
+          "n_molecules": 1409,
+          "n_publications": 40
+        },
+        "JAK2": {
+          "r2": -0.011629224599725818,
+          "n_molecules": 1324,
+          "n_publications": 39
+        },
+        "JAK3": {
+          "r2": -0.10417234052369118,
+          "n_molecules": 1210,
+          "n_publications": 41
+        },
+        "KDR": {
+          "r2": -0.1524540547935711,
+          "n_molecules": 875,
+          "n_publications": 43
+        },
+        "LCK": {
+          "r2": -0.9230243431773348,
+          "n_molecules": 101,
+          "n_publications": 6
+        },
+        "MAOA": {
+          "r2": -0.11136091846948326,
+          "n_molecules": 283,
+          "n_publications": 24
+        },
+        "MAPK14": {
+          "r2": 0.02391395197543622,
+          "n_molecules": 299,
+          "n_publications": 16
+        },
+        "MET": {
+          "r2": -0.018745068466535342,
+          "n_molecules": 525,
+          "n_publications": 23
+        },
+        "MTOR": {
+          "r2": 0.03421136225977295,
+          "n_molecules": 403,
+          "n_publications": 21
+        },
+        "PDE5A": {
+          "r2": -0.19627136090120323,
+          "n_molecules": 152,
+          "n_publications": 9
+        },
+        "PIK3CA": {
+          "r2": 0.18836494274269344,
+          "n_molecules": 1141,
+          "n_publications": 49
+        },
+        "PIK3CB": {
+          "r2": 0.03375156138260771,
+          "n_molecules": 203,
+          "n_publications": 12
+        },
+        "PIK3CD": {
+          "r2": 0.08521953241035551,
+          "n_molecules": 1027,
+          "n_publications": 38
+        },
+        "PIM1": {
+          "r2": -0.07028588951038106,
+          "n_molecules": 142,
+          "n_publications": 9
+        },
+        "ROCK1": {
+          "r2": -0.06490197570086265,
+          "n_molecules": 407,
+          "n_publications": 12
+        },
+        "SRC": {
+          "r2": -0.016075807122604813,
+          "n_molecules": 54,
+          "n_publications": 4
+        },
+        "SYK": {
+          "r2": 0.004937208313624208,
+          "n_molecules": 189,
+          "n_publications": 11
+        },
+        "THROMBIN": {
+          "r2": -0.1639547044801144,
+          "n_molecules": 241,
+          "n_publications": 9
+        },
+        "TYK2": {
+          "r2": 0.03223260602828082,
+          "n_molecules": 985,
+          "n_publications": 30
+        }
+      }
     }
   },
+  "condition_A": {
+    "n_targets": 39,
+    "compound_pooled": {
+      "auc_raw": 0.6692570118983696,
+      "auc_centered": 0.6200121362278463,
+      "n_compounds": 10708
+    },
+    "auc_raw": 0.6464971562796576,
+    "auc_centered": 0.6104753725106921,
+    "r2_raw": 0.494080387629309,
+    "r2_centered": 0.15643080566022477,
+    "r2_centered_target_baseline": 0.6450654783139923,
+    "r2_centered_target_baseline_median": 0.7030176324312386,
+    "n_targets_r2_centered_target_baseline_ge0": 39,
+    "r2_publication_mean_only": 0.5787087854270009,
+    "r2_centered_median": 0.17718355603496783,
+    "n_targets_r2_centered_above0": 34,
+    "r2_centered_two_lowest": [
+      "BRAF",
+      "CDK9"
+    ],
+    "r2_centered_mean_without_two_lowest": 0.18633399075142915,
+    "r2_centered_by_target": {
+      "ABL1": {
+        "r2": -0.026950707553727637,
+        "n_molecules": 48,
+        "n_publications": 7
+      },
+      "ACHE": {
+        "r2": 0.18013456653558435,
+        "n_molecules": 314,
+        "n_publications": 34
+      },
+      "AKT1": {
+        "r2": 0.14165485696118874,
+        "n_molecules": 190,
+        "n_publications": 12
+      },
+      "ALOX5": {
+        "r2": 0.12560406119680212,
+        "n_molecules": 76,
+        "n_publications": 9
+      },
+      "AURKA": {
+        "r2": 0.22461749752253934,
+        "n_molecules": 273,
+        "n_publications": 8
+      },
+      "BRAF": {
+        "r2": -0.5353248301798903,
+        "n_molecules": 128,
+        "n_publications": 5
+      },
+      "BTK": {
+        "r2": 0.2839552597533944,
+        "n_molecules": 390,
+        "n_publications": 27
+      },
+      "CDK4": {
+        "r2": 0.1737730361765788,
+        "n_molecules": 91,
+        "n_publications": 3
+      },
+      "CDK9": {
+        "r2": -0.25823140687422175,
+        "n_molecules": 182,
+        "n_publications": 2
+      },
+      "CHK1": {
+        "r2": 0.11145183420451554,
+        "n_molecules": 157,
+        "n_publications": 10
+      },
+      "COX2": {
+        "r2": 0.024560642848631242,
+        "n_molecules": 260,
+        "n_publications": 23
+      },
+      "DPP4": {
+        "r2": 0.11334748633433345,
+        "n_molecules": 270,
+        "n_publications": 22
+      },
+      "EGFR": {
+        "r2": 0.1948049935000815,
+        "n_molecules": 372,
+        "n_publications": 32
+      },
+      "ERALPHA": {
+        "r2": 0.25261753846637924,
+        "n_molecules": 127,
+        "n_publications": 10
+      },
+      "ERK2": {
+        "r2": 0.24199608959743724,
+        "n_molecules": 409,
+        "n_publications": 14
+      },
+      "FGFR1": {
+        "r2": 0.36217877085222305,
+        "n_molecules": 213,
+        "n_publications": 10
+      },
+      "FXA": {
+        "r2": 0.3401571997352284,
+        "n_molecules": 153,
+        "n_publications": 14
+      },
+      "GR": {
+        "r2": -0.0772669865688953,
+        "n_molecules": 51,
+        "n_publications": 6
+      },
+      "GSK3B": {
+        "r2": 0.17718355603496783,
+        "n_molecules": 203,
+        "n_publications": 21
+      },
+      "IGF1R": {
+        "r2": 0.6107412055327301,
+        "n_molecules": 142,
+        "n_publications": 6
+      },
+      "JAK1": {
+        "r2": 0.1852916975036778,
+        "n_molecules": 620,
+        "n_publications": 27
+      },
+      "JAK2": {
+        "r2": 0.31012642098489385,
+        "n_molecules": 783,
+        "n_publications": 38
+      },
+      "JAK3": {
+        "r2": 0.1889661379487294,
+        "n_molecules": 461,
+        "n_publications": 22
+      },
+      "KDR": {
+        "r2": 0.21308948100287095,
+        "n_molecules": 626,
+        "n_publications": 44
+      },
+      "LCK": {
+        "r2": 0.0885668879822572,
+        "n_molecules": 57,
+        "n_publications": 6
+      },
+      "MAOA": {
+        "r2": 0.0794085528463041,
+        "n_molecules": 163,
+        "n_publications": 17
+      },
+      "MAPK14": {
+        "r2": 0.16546723841734767,
+        "n_molecules": 365,
+        "n_publications": 29
+      },
+      "MET": {
+        "r2": 0.2423100795504174,
+        "n_molecules": 338,
+        "n_publications": 29
+      },
+      "MTOR": {
+        "r2": 0.23041044642183683,
+        "n_molecules": 707,
+        "n_publications": 20
+      },
+      "PDE5A": {
+        "r2": 0.10292272974587147,
+        "n_molecules": 135,
+        "n_publications": 14
+      },
+      "PIK3CA": {
+        "r2": 0.15161568199716224,
+        "n_molecules": 452,
+        "n_publications": 29
+      },
+      "PIK3CB": {
+        "r2": -0.10784846221838862,
+        "n_molecules": 104,
+        "n_publications": 9
+      },
+      "PIK3CD": {
+        "r2": 0.14960787751856885,
+        "n_molecules": 680,
+        "n_publications": 28
+      },
+      "PIM1": {
+        "r2": 0.528267772511308,
+        "n_molecules": 126,
+        "n_publications": 11
+      },
+      "ROCK1": {
+        "r2": 0.24933396518802875,
+        "n_molecules": 64,
+        "n_publications": 5
+      },
+      "SRC": {
+        "r2": 0.10162535152060903,
+        "n_molecules": 89,
+        "n_publications": 10
+      },
+      "SYK": {
+        "r2": 0.27379183246548877,
+        "n_molecules": 517,
+        "n_publications": 21
+      },
+      "THROMBIN": {
+        "r2": 0.05641248747019434,
+        "n_molecules": 115,
+        "n_publications": 12
+      },
+      "TYK2": {
+        "r2": 0.23043057781570875,
+        "n_molecules": 257,
+        "n_publications": 12
+      }
+    }
+  },
+  "paired_drops": {
+    "A_to_B": {
+      "offsets_kept": {
+        "n_targets": 39,
+        "mean": 0.08122964178714938,
+        "ci": [
+          0.0312656628604843,
+          0.1352339087125753
+        ]
+      },
+      "offsets_removed": {
+        "n_targets": 39,
+        "mean": 0.0744524107233451,
+        "ci": [
+          0.0328996772431874,
+          0.1135108537499474
+        ]
+      }
+    },
+    "A_to_C": {
+      "offsets_kept": {
+        "n_targets": 39,
+        "mean": 0.16387874246772446,
+        "ci": [
+          0.11762626787625337,
+          0.212610341482051
+        ]
+      },
+      "offsets_removed": {
+        "n_targets": 39,
+        "mean": 0.10298694907193792,
+        "ci": [
+          0.06009840158958165,
+          0.14326125055449457
+        ]
+      }
+    }
+  },
+  "n_boot": 2000,
+  "seed": 42,
   "n_skipped_misaligned": 0,
   "reading": "R2 is the positive control. R2 improving with AUC flat means publication offsets are real but are not what breaks the AD."
 }

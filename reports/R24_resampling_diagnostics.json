@@ -2,6 +2,11 @@
   "n_targets": 39,
   "dropout_audit": {
     "n_boot": 2000,
+    "stratified_single_class_redraws": {
+      "seen_same": 0,
+      "unseen_same": 66,
+      "unseen_future": 39
+    },
     "per_cell": {
       "seen_same": {
         "plug_in_equal_target": 0.6639226775967261,
@@ -10,10 +15,10 @@
           0.6409131404771993,
           0.6811716713846703
         ],
-        "bootstrap_mean_stratified": 0.6609473435032251,
+        "bootstrap_mean_stratified": 0.660431234558152,
         "bootstrap_ci_stratified": [
-          0.6408923973161689,
-          0.6808918410949747
+          0.64082420765038,
+          0.6813714384141195
         ],
         "mean_dropout_rate": 0.010230769230769229,
         "max_dropout_rate": 0.167,
@@ -40,10 +45,10 @@
           0.5307948277095934,
           0.5900930576959719
         ],
-        "bootstrap_mean_stratified": 0.5587904717744008,
+        "bootstrap_mean_stratified": 0.5594466094610774,
         "bootstrap_ci_stratified": [
-          0.5303917172213298,
-          0.5867914058454538
+          0.5316184900053019,
+          0.5868861430245735
         ],
         "mean_dropout_rate": 0.022064102564102565,
         "max_dropout_rate": 0.25,
@@ -85,10 +90,10 @@
           0.47524593676166965,
           0.5357995426286596
         ],
-        "bootstrap_mean_stratified": 0.5009616110309134,
+        "bootstrap_mean_stratified": 0.4981667011394454,
         "bootstrap_ci_stratified": [
-          0.4718187989416781,
-          0.5308363611844943
+          0.47014149836507796,
+          0.5266674433012628
         ],
         "mean_dropout_rate": 0.033666666666666664,
         "max_dropout_rate": 0.5555,
@@ -118,17 +123,17 @@
       "seen_same->unseen_same": {
         "plug_in_drop": 0.09564751114752379,
         "bootstrap_drop_plain": 0.10071420647010187,
-        "bootstrap_drop_stratified": 0.10215687172882437
+        "bootstrap_drop_stratified": 0.10098462509707462
       },
       "unseen_same->unseen_future": {
         "plug_in_drop": 0.07379463863963981,
         "bootstrap_drop_plain": 0.05556328215206152,
-        "bootstrap_drop_stratified": 0.057828860743487365
+        "bootstrap_drop_stratified": 0.06127990832163199
       },
       "seen_same->unseen_future": {
         "plug_in_drop": 0.1694421497871636,
         "bootstrap_drop_plain": 0.1562774886221634,
-        "bootstrap_drop_stratified": 0.15998573247231174
+        "bootstrap_drop_stratified": 0.1622645334187066
       }
     }
   },
@@ -867,5 +872,5 @@
       "expected_below_block_null": 38.25
     }
   },
-  "elapsed_s": 150.4
+  "elapsed_s": 354.9
 }

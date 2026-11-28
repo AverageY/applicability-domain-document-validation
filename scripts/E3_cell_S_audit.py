@@ -149,7 +149,7 @@ def build_S2(pre_v, test_clusters, test, n_match, b_median):
         mid = 0.5 * (lo + hi)
         r = sample_at(mid)
         if r is None:
-            hi = mid
+            lo = mid        # too few candidates survive: the threshold must go UP
             continue
         chosen, med, sim_te = r
         best = (mid, chosen, med, sim_te)

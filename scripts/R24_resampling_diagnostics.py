@@ -22,8 +22,11 @@ bootstrap mean of +0.055.
 
 This measures the dropout rate per cell, the AUC of the cells that drop out
 against those that survive, and recomputes the interval under a stratified
-scheme that guarantees each target at least one document, so the bias can be
-reported rather than inferred.
+scheme so the bias can be reported rather than inferred. The stratified scheme
+resamples each target-cell's OWN documents (k of k, with replacement) on every
+draw, applies no minimum-size filter, and redraws the rare sample in which the
+AUC is undefined (one class only), so no cell can leave a replicate. It has its
+own random stream and shares no draws with the Poisson ("plain") arm.
 
 === (b) Block-level permutation null for below-chance cells (§3.7) ===
 
@@ -133,7 +136,7 @@ def dropout_audit(data) -> dict:
         mult = rng.poisson(1.0, len(docs_all))
         padded = np.concatenate([mult, [1]])        # index -1 -> weight 1
         for c in CELLS:
-            kept_plain, kept_strat = [], []
+            kept_plain = []
             for t in names:
                 y, s, _ = packed[t][c]
                 w = padded[gidx[(t, c)]].astype(float)
@@ -143,25 +146,38 @@ def dropout_audit(data) -> dict:
                     a = weighted_auc(y, s, w)
                     if a is not None:
                         kept_plain.append(a)
-                        kept_strat.append(a)
                 else:
                     drops[c][t] += 1
-                    # stratified fallback: resample this cell's own documents, so
-                    # the cell cannot vanish and the target keeps its vote
-                    inv, k = linv[(t, c)], lsize[(t, c)]
-                    cnt = np.bincount(rng.integers(0, k, size=k), minlength=k)
-                    w2 = cnt[inv].astype(float)
-                    m2 = w2 > 0
-                    if m2.sum() >= 20 and y[m2].sum() >= 3 and (1 - y[m2]).sum() >= 3:
-                        a2 = weighted_auc(y, s, w2)
-                        if a2 is not None:
-                            kept_strat.append(a2)
-            vp = [v for v in kept_plain if v is not None]
-            vs = [v for v in kept_strat if v is not None]
-            if vp: means_plain[c].append(float(np.mean(vp)))
-            if vs: means_strat[c].append(float(np.mean(vs)))
+                    # Discarded on purpose. The published plain-arm numbers were
+                    # drawn from this stream with one such call per dropped cell;
+                    # keeping it leaves them bit-identical.
+                    rng.integers(0, lsize[(t, c)], size=lsize[(t, c)])
+            if kept_plain: means_plain[c].append(float(np.mean(kept_plain)))
 
-    out = {"n_boot": N_BOOT, "per_cell": {}, "drop_bias": {}}
+    # Stratified arm: every cell resamples its own documents on every draw, so
+    # every target contributes to every replicate.
+    rng_strat = np.random.default_rng(SEED + 1)
+    n_redraws = {c: 0 for c in CELLS}
+    for _ in range(N_BOOT):
+        for c in CELLS:
+            kept_strat = []
+            for t in names:
+                y, s, _ = packed[t][c]
+                if observed[c][t] is None:      # one class in the full cell
+                    raise ValueError(f"{t}/{c}: AUC undefined on the observed cell")
+                inv, k = linv[(t, c)], lsize[(t, c)]
+                while True:
+                    cnt = np.bincount(rng_strat.integers(0, k, size=k), minlength=k)
+                    w2 = cnt[inv].astype(float)
+                    if (w2 * y).sum() > 0 and (w2 * (1 - y)).sum() > 0:
+                        break
+                    n_redraws[c] += 1
+                kept_strat.append(weighted_auc(y, s, w2))
+            assert len(kept_strat) == len(names)
+            means_strat[c].append(float(np.mean(kept_strat)))
+
+    out = {"n_boot": N_BOOT, "stratified_single_class_redraws": n_redraws,
+           "per_cell": {}, "drop_bias": {}}
     for c in CELLS:
         rate = {t: drops[c][t] / N_BOOT for t in names}
         dropper = [t for t in names if rate[t] > 0.05]

@@ -257,6 +257,7 @@ def main():
               "cluster mean, k-NN smoothing, and the random-group null; if cluster or "
               "k-NN retains about as much, the signal is series-level, not paper-level).", "",
               "## Reconciliation with Table 3 (mechanism section)", "",
+              "Note added 2026-11-30. The section below was written for an earlier draft. Its within-publication AUC of 0.650, and the comparisons built on it, use an earlier definition that the paper no longer uses. The paper now reports 0.577 for condition A (SI S5.3, `R32_group_level_checks.json`). That file also holds the retention for the distance 0.6 clusters in groups of at least 5, which this report computes but does not list.", "",
               "Table 3 reports a within-document AUC of 0.650 in cell A while the "
               "document-mean control retains 89% of the compound-level margin "
               "(compound 0.664 → document-mean 0.646). These are not contradictory: "

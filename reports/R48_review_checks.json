@@ -1,0 +1,94 @@
+{
+  "within_largest_publication_B": {
+    "AURKA": {
+      "auc": 0.33043247075505144,
+      "n": 629,
+      "n_large_errors": 434,
+      "share_of_test_set": 0.9487179487179487,
+      "n_publications": 6
+    },
+    "CDK9": {
+      "auc": 0.35568951332194165,
+      "n": 367,
+      "n_large_errors": 138,
+      "share_of_test_set": 0.9314720812182741,
+      "n_publications": 15
+    }
+  },
+  "shuffle_within_publications": {
+    "line": 0.45,
+    "alpha": 0.05,
+    "n_pairs": 117,
+    "n_below_line": 20,
+    "marked": {
+      "AURKA_unseen_same": {
+        "auc": 0.35421090609215544,
+        "range": [
+          0.46243041954437686,
+          0.5492070405112874
+        ],
+        "shuffle_mean": 0.5056401504999485,
+        "side": "below",
+        "share_of_shuffles_at_or_below": 0.0
+      },
+      "CDK4_unseen_future": {
+        "auc": 0.34112850313993814,
+        "range": [
+          0.278029024900803,
+          0.32943535789046147
+        ],
+        "shuffle_mean": 0.3045616583872278,
+        "side": "above",
+        "share_of_shuffles_at_or_below": 1.0
+      },
+      "CDK9_unseen_same": {
+        "auc": 0.36250815571987816,
+        "range": [
+          0.446038019247499,
+          0.5492873939756415
+        ],
+        "shuffle_mean": 0.49501813288386254,
+        "side": "below",
+        "share_of_shuffles_at_or_below": 0.0
+      },
+      "THROMBIN_unseen_future": {
+        "auc": 0.3499380986512022,
+        "range": [
+          0.36212126148432916,
+          0.4147227471167004
+        ],
+        "shuffle_mean": 0.38760161595100023,
+        "side": "below",
+        "share_of_shuffles_at_or_below": 0.0
+      }
+    }
+  },
+  "B_to_C_size_weighted": {
+    "own_sizes_each_condition": 0.04430409753712217,
+    "same_weight_in_both": {
+      "mean_of_B_and_C_sizes": {
+        "drop": 0.06869255632724612,
+        "ci": [
+          0.01019016048152667,
+          0.12643425832146343
+        ]
+      },
+      "B_sizes": {
+        "drop": 0.06691944444327466,
+        "ci": [
+          -0.0056896095493116595,
+          0.1339046186758777
+        ]
+      },
+      "C_sizes": {
+        "drop": 0.06980881931373849,
+        "ci": [
+          0.0153556077483713,
+          0.12961143611256476
+        ]
+      }
+    },
+    "n_boot": 2000,
+    "seed": 42
+  }
+}

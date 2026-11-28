@@ -43,7 +43,10 @@ def load_all():
             df = pd.read_csv(p)
             df["score"] = 1.0 - df["sim"]
             data.setdefault(t, {})[c] = df
-    return {t: d for t, d in data.items() if len(d) == 3}
+    # Sorted by target name. The matching functions draw from one generator while
+    # they walk the targets, so the order of this dict decides which molecules
+    # are drawn. The order of glob() depends on the file system.
+    return {t: data[t] for t in sorted(data) if len(data[t]) == 3}
 
 def pooled_auc(data, cell, scheme="equal"):
     aucs, ws = [], []
@@ -249,40 +252,16 @@ def render_md(report: dict) -> str:
         lines.append(f"| (d) IPW to common (sim-bin × error) | {ipw_aucs.get(CELLS[0], float('nan')):.3f} | {ipw_aucs.get(CELLS[1], float('nan')):.3f} | {ipw_aucs.get(CELLS[2], float('nan')):.3f} | {ipw_dab:+.3f} | — |")
     lines += ["",
               f"**Verdict: {verdict}**", "",
-              "PASS requires A→B CI excluding 0 under (b) AND (c) with ≥50% retention. "
-              "FAIL requires CI including 0 and |Δ| < 0.03 under both. Observed: "
-              "retention is a RANGE — a third to three quarters (IPW "
-              f"{100*shrink_ipw:.0f}%, sim-equalized {100*shrink_b:.0f}%; "
-              f"sim+err-equalized {100*shrink_c:.0f}% deletes the signal). The (b) CI "
-              f"excludes 0 ({b_dab_eq:+.3f} [{b_dab_ci[0]:+.3f}, {b_dab_ci[1]:+.3f}]); "
-              f"(c) retains {100*shrink_c:.0f}% ({c_dab_eq:+.3f} "
-              f"[{c_dab_ci[0]:+.3f}, {c_dab_ci[1]:+.3f}]) — the two "
-              f"criteria disagree, hence {verdict}.", "",
-              "## Interpretation: why (c) kills the delta", "",
-              "Equalizing similarity alone (b) — the legitimate confound control — "
-              f"leaves the A→B drop largely intact ({100*shrink_b:.0f}% retained, CI "
-              "excludes zero): "
-              "range restriction and test-set difficulty do NOT explain the drop.",
-              "",
-              "Equalizing error prevalence within similarity bins (c) also removes the "
-              "outcome's dependence on similarity — but that dependence is not a "
-              "confound; it is the signal itself. The AD detects errors precisely "
-              "because same-document training compounds make similar test compounds "
-              "well-predicted. Forcing cell A's (similarity, error) relationship onto "
-              "cell B's deletes the mechanism, not a nuisance. The per-compound "
-              "decomposition in R4 and R4b corroborates this, separating own-publication "
-              "from other-publication training without the publication-set approximation "
-              "used here.", "",
-              "## Relation to §3.6 ('not consistently detectable under common support')", "",
-              "The manuscript's statement reflects the (c)-style conditioning: once the "
-              "common-support comparison also matches error prevalence within "
-              f"similarity bins, the A→B step is no longer detectable ({uminus(c_dab_eq)}, CI "
-              "includes 0). Under similarity-matched support alone (b) the step IS "
-              f"detectable ({uminus(b_dab_eq)}, CI excludes 0). The precise wording should be: "
-              "'the A→B step survives equalizing the similarity distribution "
-              f"({100*shrink_b:.0f}% of the raw delta, CI excluding zero) and vanishes only when error "
-              "prevalence is also matched within similarity bins — an adjustment that "
-              "removes the quantity the AD is supposed to detect, not a confound.'"]
+              "PASS requires the A to B interval to exclude 0 under (b) AND (c) with at least "
+              "50% retention. FAIL requires an interval that includes 0 and |difference| < 0.03 "
+              "under both. The shares in the table divide by the raw drop on all targets, "
+              "although (b) and (c) can score fewer targets.", "",
+              "## How to read rows (b) and (c)", "",
+              "Each of these rows comes from ONE random draw of molecules, with the targets taken "
+              "in alphabetical order. Another seed or another order gives other values, and the "
+              "interval of (b) can then fall on the other side of zero. These two rows are not "
+              "results to quote. R45_matching_draws.py repeats both matches many times, and the "
+              "paper uses its results."]
     return "\n".join(lines) + "\n"
 
 def check_frozen() -> int:

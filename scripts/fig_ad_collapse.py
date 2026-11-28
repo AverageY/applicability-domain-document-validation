@@ -110,7 +110,7 @@ def draw(d: dict, dest: Path) -> None:
     med = d["paired_AB_primary"]["median_drop"]
     axb.axvline(med, color=INK2, linestyle=(0, (3, 2)), linewidth=0.9, zorder=1)
     axb.set_yticks([]); axb.set_ylim(-2.4, len(ts) + 0.3)
-    axb.set_xlabel("change in AD AUC, A → B (one row per target)",
+    axb.set_xlabel("drop in AD AUC, A → B (one row per target)",
                    fontsize=7.5, color=INK)
     axb.xaxis.grid(True, color=GRID, linewidth=0.6); axb.set_axisbelow(True)
     for s in ("top", "right", "left"): axb.spines[s].set_visible(False)

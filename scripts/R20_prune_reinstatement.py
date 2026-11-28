@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""R20: bound the scaffold-pruning bias by reinstating the pruned test molecules.
+"""R20: estimate the scaffold-pruning bias by reinstating the pruned test molecules.
 
 Conditions B and C drop any held-out molecule whose Bemis-Murcko scaffold also
 appears in training. §4.4 states the direction of the resulting bias (it inflates
@@ -25,7 +25,8 @@ set: those are real label leakage, not the scaffold question under test.
 
 This is a SENSITIVITY analysis, not a replacement condition. The reinstated set
 is no longer scaffold-disjoint, which the rest of the paper maintains
-throughout, so it bounds the pruning bias and cannot stand in for condition B.
+throughout, so it gives an estimate of the pruning bias, not a bound on it, and
+cannot stand in for condition B.
 
 Writes reports/R20_prune_reinstatement.json. Touches nothing else.
 """
@@ -160,8 +161,9 @@ def main() -> int:
                           "matched size, seed and model identical, one fit per "
                           "cell scoring both populations"),
            "caveat": ("SENSITIVITY ANALYSIS. The reinstated set is not "
-                      "scaffold-disjoint from training, so it bounds the pruning "
-                      "bias and does not replace condition B or C."),
+                      "scaffold-disjoint from training. It gives an estimate of the "
+                      "pruning bias, not a bound on it, and does not replace "
+                      "condition B or C."),
            "equal_target": {}, "per_target": per}
     for k in ["A", "B_pruned", "B_full", "B_reinstated_only",
               "C_pruned", "C_full", "C_reinstated_only"]:

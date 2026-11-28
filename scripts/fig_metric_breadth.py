@@ -116,11 +116,9 @@ def draw(d: dict, dest: Path) -> None:
     for s in ("top", "right"): ax.spines[s].set_visible(False)
     for s in ("left", "bottom"): ax.spines[s].set_color(BASELINE)
     ax.tick_params(colors=MUTED, length=2.5)
-    # The honest headline is not that all nine fall equally: the similarity
-    # definitions fall to chance, the model-based scores fall and then plateau.
-    n_sim = sum(1 for s in d["series"] if s["group"] != "model_based")
-    ax.set_title(f"all {len(d['series'])} scores degrade; only the {n_sim} "
-                 "similarity\ndefinitions reach chance",
+    # A descriptive title. Five similarity scores have no intervals, so the
+    # title makes no claim about which scores reach chance.
+    ax.set_title(f"{len(d['series'])} reliability scores in the three conditions",
                  fontsize=8, color=INK, loc="left", pad=6)
     fig.tight_layout(pad=0.6)
     for dd in (dest, REPORTS / dest.name):
@@ -145,5 +143,12 @@ def main() -> None:
     print(f"wrote _local/manuscript_src/fig_metric_breadth.png ({time.time()-t0:.0f}s)")
 
 
+def plot_only() -> None:
+    """Redraw from the saved results. Rewrites no report."""
+    draw(load(), ROOT / "_local" / "manuscript_src" / "fig_metric_breadth.png")
+
+
 if __name__ == "__main__":
+    if "--plot-only" in sys.argv:
+        sys.exit(plot_only())
     main()

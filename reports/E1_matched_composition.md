@@ -11,20 +11,14 @@ P(err>1) vs 0.05-wide max-sim bins, pooled across targets. Rate ranges: seen_sam
 | condition | A | B | C | ΔA→B [CI] | shrinkage |
 |---|---|---|---|---|---|
 | raw | 0.664 | 0.568 | 0.494 | -0.096 [-0.139, -0.055] | — |
-| (b) sim-equalized | 0.617 | 0.556 | 0.532 | -0.070 [-0.133, -0.011] | 73% |
-| (c) sim+err-equalized | 0.537 | 0.532 | 0.535 | -0.005 [-0.012, +0.002] | 5% |
+| (b) sim-equalized | 0.620 | 0.553 | 0.552 | -0.050 [-0.115, +0.012] | 52% |
+| (c) sim+err-equalized | 0.535 | 0.535 | 0.535 | +0.000 [-0.005, +0.006] | 0% |
 | (d) IPW to common (sim-bin × error) | 0.646 | 0.616 | 0.620 | -0.030 | — |
 
 **Verdict: INCONCLUSIVE**
 
-PASS requires A→B CI excluding 0 under (b) AND (c) with ≥50% retention. FAIL requires CI including 0 and |Δ| < 0.03 under both. Observed: retention is a RANGE — a third to three quarters (IPW 22%, sim-equalized 73%; sim+err-equalized 5% deletes the signal). The (b) CI excludes 0 (-0.070 [-0.133, -0.011]); (c) retains 5% (-0.005 [-0.012, +0.002]) — the two criteria disagree, hence INCONCLUSIVE.
+PASS requires the A to B interval to exclude 0 under (b) AND (c) with at least 50% retention. FAIL requires an interval that includes 0 and |difference| < 0.03 under both. The shares in the table divide by the raw drop on all targets, although (b) and (c) can score fewer targets.
 
-## Interpretation: why (c) kills the delta
+## How to read rows (b) and (c)
 
-Equalizing similarity alone (b) — the legitimate confound control — leaves the A→B drop largely intact (73% retained, CI excludes zero): range restriction and test-set difficulty do NOT explain the drop.
-
-Equalizing error prevalence within similarity bins (c) also removes the outcome's dependence on similarity — but that dependence is not a confound; it is the signal itself. The AD detects errors precisely because same-document training compounds make similar test compounds well-predicted. Forcing cell A's (similarity, error) relationship onto cell B's deletes the mechanism, not a nuisance. The per-compound decomposition in R4 and R4b corroborates this, separating own-publication from other-publication training without the publication-set approximation used here.
-
-## Relation to §3.6 ('not consistently detectable under common support')
-
-The manuscript's statement reflects the (c)-style conditioning: once the common-support comparison also matches error prevalence within similarity bins, the A→B step is no longer detectable (−0.005, CI includes 0). Under similarity-matched support alone (b) the step IS detectable (−0.070, CI excludes 0). The precise wording should be: 'the A→B step survives equalizing the similarity distribution (73% of the raw delta, CI excluding zero) and vanishes only when error prevalence is also matched within similarity bins — an adjustment that removes the quantity the AD is supposed to detect, not a confound.'
+Each of these rows comes from ONE random draw of molecules, with the targets taken in alphabetical order. Another seed or another order gives other values, and the interval of (b) can then fall on the other side of zero. These two rows are not results to quote. R45_matching_draws.py repeats both matches many times, and the paper uses its results.

@@ -137,7 +137,7 @@ def draw(d: dict, dest: Path) -> None:
     leg = axa.legend(frameon=False, fontsize=6.3, loc="lower left",
                      handlelength=2.3, borderpad=0.1, labelspacing=0.22)
     for t in leg.get_texts(): t.set_color(INK2)
-    axa.set_title("(a) at matched similarity, held-out papers err more",
+    axa.set_title("(a) large errors by similarity group",
                   fontsize=7.5, color=INK, loc="left", pad=5)
 
     w = 0.27
@@ -148,15 +148,15 @@ def draw(d: dict, dest: Path) -> None:
                 linewidth=0.6, edgecolor="white", label=LABEL[c])
     axb.set_xticks(x); axb.set_xticklabels(BINS, fontsize=6, color=INK2, rotation=30,
                                            ha="right")
-    axb.set_ylabel("share of test compounds (%)", fontsize=7.5, color=INK)
+    axb.set_ylabel("share of test molecules (%)", fontsize=7.5, color=INK)
     axb.yaxis.grid(True, color=GRID, linewidth=0.6); axb.set_axisbelow(True)
     for s in ("top", "right"): axb.spines[s].set_visible(False)
     for s in ("left", "bottom"): axb.spines[s].set_color(BASELINE)
     axb.tick_params(colors=MUTED, length=2.5)
-    axb.set_title("(b) and the mass moves out of the bins that work",
+    axb.set_title("(b) where the test molecules fall",
                   fontsize=7.5, color=INK, loc="left", pad=5)
     nb = d["cells"]["unseen_same"]["bins"]
-    axb.annotate(f"B: only {nb[4]['n'] + nb[5]['n']} compounds\nabove 0.8",
+    axb.annotate(f"B: only {nb[4]['n'] + nb[5]['n']} molecules\nat 0.8 or higher",
                  xy=(4.5, 30), fontsize=6, color=INK2, ha="center", va="center")
 
     fig.tight_layout(pad=0.6, w_pad=2.0)
@@ -192,7 +192,15 @@ def main() -> None:
           f"({time.time()-t0:.0f}s)")
 
 
+def plot_only() -> None:
+    """Redraw from the saved results. Rewrites no report."""
+    draw(json.loads((REPORTS / "fig_similarity_bins.json").read_text()),
+         ROOT / "_local" / "manuscript_src" / "fig_similarity_bins.png")
+
+
 if __name__ == "__main__":
     if "--check" in sys.argv:
         sys.exit(check_frozen())
+    if "--plot-only" in sys.argv:
+        sys.exit(plot_only())
     main()

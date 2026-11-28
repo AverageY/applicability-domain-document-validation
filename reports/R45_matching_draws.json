@@ -1,0 +1,673 @@
+{
+  "source": "E1_matched_composition.py: its two subsampling functions, one seed per repeat",
+  "n_repeats": 1000,
+  "seeds": [
+    0,
+    999
+  ],
+  "min_per_kind": 5,
+  "n_boot": 2000,
+  "boot_seed": 42,
+  "check_draws": 100000,
+  "all_targets": {
+    "n_targets": 39,
+    "raw_drop": 0.09564751114752378
+  },
+  "controls": {
+    "saved_E1_values_reproduced": 9
+  },
+  "e1_single_draw": {
+    "b_sim_equalized": {
+      "A": 0.6197852320786783,
+      "B": 0.5531970990343686,
+      "C": 0.5522121019520403,
+      "dAB": -0.049773186637551314,
+      "dAB_ci": [
+        -0.1150503633389202,
+        0.011598315445398737
+      ],
+      "dAC": -0.08649290526666253,
+      "dAC_ci": [
+        -0.1423970806528596,
+        -0.027558618083503607
+      ],
+      "shrinkage": 0.5203814092013611
+    },
+    "c_sim_err_equalized": {
+      "A": 0.5352724715842307,
+      "B": 0.5354939371641323,
+      "C": 0.5352117827222582,
+      "dAB": 0.00022146557990159645,
+      "dAB_ci": [
+        -0.005288408612345476,
+        0.006284045505989263
+      ],
+      "dAC": -6.068886197229901e-05,
+      "dAC_ci": [
+        -0.00633964121786174,
+        0.00644489972487054
+      ],
+      "shrinkage": 0.002315434842418584
+    }
+  },
+  "similarity": {
+    "sets": {
+      "every": {
+        "n_targets": 21,
+        "targets": [
+          "ACHE",
+          "BTK",
+          "CHK1",
+          "COX2",
+          "DPP4",
+          "EGFR",
+          "GSK3B",
+          "JAK1",
+          "JAK2",
+          "JAK3",
+          "KDR",
+          "LCK",
+          "MAOA",
+          "MAPK14",
+          "MET",
+          "PIK3CB",
+          "PIM1",
+          "SRC",
+          "SYK",
+          "THROMBIN",
+          "TYK2"
+        ],
+        "targets_left_out": [
+          "ABL1",
+          "AKT1",
+          "ALOX5",
+          "AURKA",
+          "BRAF",
+          "CDK4",
+          "CDK9",
+          "ERALPHA",
+          "ERK2",
+          "FGFR1",
+          "FXA",
+          "GR",
+          "IGF1R",
+          "MTOR",
+          "PDE5A",
+          "PIK3CA",
+          "PIK3CD",
+          "ROCK1"
+        ],
+        "drop": 0.0731741243492469,
+        "ci": [
+          0.008124478677674692,
+          0.14048025038801792
+        ],
+        "ci_many_draws": [
+          0.009043143372881195,
+          0.14119678385916462
+        ],
+        "raw_drop_same_targets": 0.10406830782303104,
+        "share_like_for_like": 0.7031355258863252
+      },
+      "half": {
+        "n_targets": 32,
+        "targets": [
+          "ABL1",
+          "ACHE",
+          "ALOX5",
+          "AURKA",
+          "BTK",
+          "CDK9",
+          "CHK1",
+          "COX2",
+          "DPP4",
+          "EGFR",
+          "ERALPHA",
+          "ERK2",
+          "FGFR1",
+          "GSK3B",
+          "JAK1",
+          "JAK2",
+          "JAK3",
+          "KDR",
+          "LCK",
+          "MAOA",
+          "MAPK14",
+          "MET",
+          "MTOR",
+          "PDE5A",
+          "PIK3CA",
+          "PIK3CB",
+          "PIK3CD",
+          "PIM1",
+          "SRC",
+          "SYK",
+          "THROMBIN",
+          "TYK2"
+        ],
+        "targets_left_out": [
+          "AKT1",
+          "BRAF",
+          "CDK4",
+          "FXA",
+          "GR",
+          "IGF1R",
+          "ROCK1"
+        ],
+        "drop": 0.05615119216796923,
+        "ci": [
+          0.005270975698342173,
+          0.11466877857422018
+        ],
+        "ci_many_draws": [
+          0.003132394930079165,
+          0.11157964720073803
+        ],
+        "raw_drop_same_targets": 0.10871744470353292,
+        "share_like_for_like": 0.5164874167259058
+      },
+      "ever": {
+        "n_targets": 37,
+        "targets": [
+          "ABL1",
+          "ACHE",
+          "AKT1",
+          "ALOX5",
+          "AURKA",
+          "BTK",
+          "CDK4",
+          "CDK9",
+          "CHK1",
+          "COX2",
+          "DPP4",
+          "EGFR",
+          "ERALPHA",
+          "ERK2",
+          "FGFR1",
+          "FXA",
+          "GSK3B",
+          "IGF1R",
+          "JAK1",
+          "JAK2",
+          "JAK3",
+          "KDR",
+          "LCK",
+          "MAOA",
+          "MAPK14",
+          "MET",
+          "MTOR",
+          "PDE5A",
+          "PIK3CA",
+          "PIK3CB",
+          "PIK3CD",
+          "PIM1",
+          "ROCK1",
+          "SRC",
+          "SYK",
+          "THROMBIN",
+          "TYK2"
+        ],
+        "targets_left_out": [
+          "BRAF",
+          "GR"
+        ],
+        "drop": 0.039154090818743395,
+        "ci": [
+          -0.00712751113920512,
+          0.08881881726165909
+        ],
+        "ci_many_draws": [
+          -0.00912097962019654,
+          0.09039449336212568
+        ],
+        "raw_drop_same_targets": 0.09796922430972219,
+        "share_like_for_like": 0.39965704632876076
+      }
+    },
+    "single_repeats": {
+      "median_drop": 0.05388046727532855,
+      "drop_p2_5": 0.018648425883569887,
+      "drop_p97_5": 0.08686863839068312,
+      "min_drop": -0.006389326901530344,
+      "share_of_repeats_drop_above_zero": 0.997,
+      "median_share_like_for_like": 0.514363526062373,
+      "n_scored_min": 27,
+      "n_scored_max": 36,
+      "share_of_repeats_interval_above_zero": 0.326
+    },
+    "other_seed_blocks": [
+      {
+        "seeds": [
+          1000,
+          1999
+        ],
+        "sets": {
+          "every": {
+            "n_targets": 22,
+            "drop": 0.08120846310705947,
+            "ci": [
+              0.016942877579990964,
+              0.14663702520320954
+            ],
+            "ci_many_draws": [
+              0.017263687610523295,
+              0.14768868794016593
+            ],
+            "raw_drop_same_targets": 0.10958522867395981,
+            "share_like_for_like": 0.7410530058633407
+          },
+          "half": {
+            "n_targets": 32,
+            "drop": 0.05566776596022337,
+            "ci": [
+              0.005058702764093536,
+              0.11381133898283198
+            ],
+            "ci_many_draws": [
+              0.0027658346186696034,
+              0.11095911015462033
+            ],
+            "raw_drop_same_targets": 0.10871744470353292,
+            "share_like_for_like": 0.5120407871250708
+          },
+          "ever": {
+            "n_targets": 37,
+            "drop": 0.03952989436515549,
+            "ci": [
+              -0.00647140931938975,
+              0.08858012650376189
+            ],
+            "ci_many_draws": [
+              -0.008460831786356949,
+              0.09056237131187365
+            ],
+            "raw_drop_same_targets": 0.09796922430972219,
+            "share_like_for_like": 0.4034929810221296
+          }
+        },
+        "single_repeats": {
+          "median_drop": 0.05297037472304178,
+          "drop_p2_5": 0.021485589445753094,
+          "drop_p97_5": 0.08853091806825342,
+          "min_drop": 0.0027083608311100744,
+          "share_of_repeats_drop_above_zero": 1.0,
+          "median_share_like_for_like": 0.5104787968296385,
+          "n_scored_min": 28,
+          "n_scored_max": 36,
+          "share_of_repeats_interval_above_zero": 0.311
+        }
+      },
+      {
+        "seeds": [
+          2000,
+          2999
+        ],
+        "sets": {
+          "every": {
+            "n_targets": 21,
+            "drop": 0.07215610259098605,
+            "ci": [
+              0.0070206674857277405,
+              0.13926944395668964
+            ],
+            "ci_many_draws": [
+              0.00827057171865748,
+              0.14017938018612272
+            ],
+            "raw_drop_same_targets": 0.10406830782303104,
+            "share_like_for_like": 0.6933532801714049
+          },
+          "half": {
+            "n_targets": 31,
+            "drop": 0.06157140874856914,
+            "ci": [
+              0.008852920154046835,
+              0.11638062809338481
+            ],
+            "ci_many_draws": [
+              0.008593231186721033,
+              0.11725030498835466
+            ],
+            "raw_drop_same_targets": 0.10819467057439278,
+            "share_like_for_like": 0.5690798670738011
+          },
+          "ever": {
+            "n_targets": 37,
+            "drop": 0.037326041338714054,
+            "ci": [
+              -0.009152945191167584,
+              0.08682308015589159
+            ],
+            "ci_many_draws": [
+              -0.010940553160926372,
+              0.08870818973881073
+            ],
+            "raw_drop_same_targets": 0.09796922430972219,
+            "share_like_for_like": 0.38099762044364704
+          }
+        },
+        "single_repeats": {
+          "median_drop": 0.05307354135705612,
+          "drop_p2_5": 0.021530206012036337,
+          "drop_p97_5": 0.08859001767563301,
+          "min_drop": 0.008630507178427938,
+          "share_of_repeats_drop_above_zero": 1.0,
+          "median_share_like_for_like": 0.5102854614691186,
+          "n_scored_min": 28,
+          "n_scored_max": 35,
+          "share_of_repeats_interval_above_zero": 0.317
+        }
+      }
+    ]
+  },
+  "similarity_and_error": {
+    "sets": {
+      "every": {
+        "n_targets": 34,
+        "targets": [
+          "ACHE",
+          "AKT1",
+          "ALOX5",
+          "AURKA",
+          "BTK",
+          "CDK4",
+          "CDK9",
+          "CHK1",
+          "COX2",
+          "DPP4",
+          "EGFR",
+          "ERALPHA",
+          "ERK2",
+          "FGFR1",
+          "GSK3B",
+          "JAK1",
+          "JAK2",
+          "JAK3",
+          "KDR",
+          "LCK",
+          "MAOA",
+          "MAPK14",
+          "MET",
+          "MTOR",
+          "PDE5A",
+          "PIK3CA",
+          "PIK3CB",
+          "PIK3CD",
+          "PIM1",
+          "ROCK1",
+          "SRC",
+          "SYK",
+          "THROMBIN",
+          "TYK2"
+        ],
+        "targets_left_out": [
+          "ABL1",
+          "BRAF",
+          "FXA",
+          "GR",
+          "IGF1R"
+        ],
+        "drop": 0.0012296718951895899,
+        "ci": [
+          -0.002676017155591382,
+          0.005192851016442826
+        ],
+        "ci_many_draws": [
+          -0.0026003706916536092,
+          0.005205591227889671
+        ],
+        "raw_drop_same_targets": 0.09675731354425948,
+        "share_like_for_like": 0.012708826342383966
+      },
+      "half": {
+        "n_targets": 34,
+        "targets": [
+          "ACHE",
+          "AKT1",
+          "ALOX5",
+          "AURKA",
+          "BTK",
+          "CDK4",
+          "CDK9",
+          "CHK1",
+          "COX2",
+          "DPP4",
+          "EGFR",
+          "ERALPHA",
+          "ERK2",
+          "FGFR1",
+          "GSK3B",
+          "JAK1",
+          "JAK2",
+          "JAK3",
+          "KDR",
+          "LCK",
+          "MAOA",
+          "MAPK14",
+          "MET",
+          "MTOR",
+          "PDE5A",
+          "PIK3CA",
+          "PIK3CB",
+          "PIK3CD",
+          "PIM1",
+          "ROCK1",
+          "SRC",
+          "SYK",
+          "THROMBIN",
+          "TYK2"
+        ],
+        "targets_left_out": [
+          "ABL1",
+          "BRAF",
+          "FXA",
+          "GR",
+          "IGF1R"
+        ],
+        "drop": 0.0012296718951895899,
+        "ci": [
+          -0.002676017155591382,
+          0.005192851016442826
+        ],
+        "ci_many_draws": [
+          -0.0026003706916536092,
+          0.005205591227889671
+        ],
+        "raw_drop_same_targets": 0.09675731354425948,
+        "share_like_for_like": 0.012708826342383966
+      },
+      "ever": {
+        "n_targets": 34,
+        "targets": [
+          "ACHE",
+          "AKT1",
+          "ALOX5",
+          "AURKA",
+          "BTK",
+          "CDK4",
+          "CDK9",
+          "CHK1",
+          "COX2",
+          "DPP4",
+          "EGFR",
+          "ERALPHA",
+          "ERK2",
+          "FGFR1",
+          "GSK3B",
+          "JAK1",
+          "JAK2",
+          "JAK3",
+          "KDR",
+          "LCK",
+          "MAOA",
+          "MAPK14",
+          "MET",
+          "MTOR",
+          "PDE5A",
+          "PIK3CA",
+          "PIK3CB",
+          "PIK3CD",
+          "PIM1",
+          "ROCK1",
+          "SRC",
+          "SYK",
+          "THROMBIN",
+          "TYK2"
+        ],
+        "targets_left_out": [
+          "ABL1",
+          "BRAF",
+          "FXA",
+          "GR",
+          "IGF1R"
+        ],
+        "drop": 0.0012296718951895899,
+        "ci": [
+          -0.002676017155591382,
+          0.005192851016442826
+        ],
+        "ci_many_draws": [
+          -0.0026003706916536092,
+          0.005205591227889671
+        ],
+        "raw_drop_same_targets": 0.09675731354425948,
+        "share_like_for_like": 0.012708826342383966
+      }
+    },
+    "single_repeats": {
+      "median_drop": 0.0012200956065393787,
+      "drop_p2_5": -0.004372381812402346,
+      "drop_p97_5": 0.006600180117991418,
+      "min_drop": -0.007266077792296635,
+      "share_of_repeats_drop_above_zero": 0.661,
+      "median_share_like_for_like": 0.012609854096261912,
+      "n_scored_min": 34,
+      "n_scored_max": 34,
+      "share_of_repeats_interval_above_zero": 0.038
+    },
+    "other_seed_blocks": [
+      {
+        "seeds": [
+          1000,
+          1999
+        ],
+        "sets": {
+          "every": {
+            "n_targets": 34,
+            "drop": 0.0013096673106980736,
+            "ci": [
+              -0.002619212743346173,
+              0.0052939286123731
+            ],
+            "ci_many_draws": [
+              -0.0024888043958144115,
+              0.005272586380970204
+            ],
+            "raw_drop_same_targets": 0.09675731354425948,
+            "share_like_for_like": 0.013535589845608884
+          },
+          "half": {
+            "n_targets": 34,
+            "drop": 0.0013096673106980736,
+            "ci": [
+              -0.002619212743346173,
+              0.0052939286123731
+            ],
+            "ci_many_draws": [
+              -0.0024888043958144115,
+              0.005272586380970204
+            ],
+            "raw_drop_same_targets": 0.09675731354425948,
+            "share_like_for_like": 0.013535589845608884
+          },
+          "ever": {
+            "n_targets": 34,
+            "drop": 0.0013096673106980736,
+            "ci": [
+              -0.002619212743346173,
+              0.0052939286123731
+            ],
+            "ci_many_draws": [
+              -0.0024888043958144115,
+              0.005272586380970204
+            ],
+            "raw_drop_same_targets": 0.09675731354425948,
+            "share_like_for_like": 0.013535589845608884
+          }
+        },
+        "single_repeats": {
+          "median_drop": 0.001329855241916944,
+          "drop_p2_5": -0.004645642978470135,
+          "drop_p97_5": 0.006886905243090632,
+          "min_drop": -0.007565899840409629,
+          "share_of_repeats_drop_above_zero": 0.682,
+          "median_share_like_for_like": 0.013744234861467409,
+          "n_scored_min": 34,
+          "n_scored_max": 34,
+          "share_of_repeats_interval_above_zero": 0.039
+        }
+      },
+      {
+        "seeds": [
+          2000,
+          2999
+        ],
+        "sets": {
+          "every": {
+            "n_targets": 34,
+            "drop": 0.001003837488326072,
+            "ci": [
+              -0.0029618398747704323,
+              0.005016159316624672
+            ],
+            "ci_many_draws": [
+              -0.0028562598609181825,
+              0.0050081001999015985
+            ],
+            "raw_drop_same_targets": 0.09675731354425948,
+            "share_like_for_like": 0.010374797021073644
+          },
+          "half": {
+            "n_targets": 34,
+            "drop": 0.001003837488326072,
+            "ci": [
+              -0.0029618398747704323,
+              0.005016159316624672
+            ],
+            "ci_many_draws": [
+              -0.0028562598609181825,
+              0.0050081001999015985
+            ],
+            "raw_drop_same_targets": 0.09675731354425948,
+            "share_like_for_like": 0.010374797021073644
+          },
+          "ever": {
+            "n_targets": 34,
+            "drop": 0.001003837488326072,
+            "ci": [
+              -0.0029618398747704323,
+              0.005016159316624672
+            ],
+            "ci_many_draws": [
+              -0.0028562598609181825,
+              0.0050081001999015985
+            ],
+            "raw_drop_same_targets": 0.09675731354425948,
+            "share_like_for_like": 0.010374797021073644
+          }
+        },
+        "single_repeats": {
+          "median_drop": 0.0009921580873363705,
+          "drop_p2_5": -0.004530697282214131,
+          "drop_p97_5": 0.006177226217381912,
+          "min_drop": -0.009335878507731413,
+          "share_of_repeats_drop_above_zero": 0.651,
+          "median_share_like_for_like": 0.01025408882277958,
+          "n_scored_min": 34,
+          "n_scored_max": 34,
+          "share_of_repeats_interval_above_zero": 0.027
+        }
+      }
+    ]
+  }
+}

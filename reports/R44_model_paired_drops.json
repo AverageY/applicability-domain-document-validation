@@ -1,0 +1,57 @@
+{
+  "source": "R12_model_rows.json",
+  "interval": "target-level percentile bootstrap of the paired per-target drop",
+  "n_boot": 2000,
+  "seed": 42,
+  "check_draws": 100000,
+  "controls": {
+    "saved_means_and_intervals_reproduced": 9
+  },
+  "models": {
+    "lgbm": {
+      "label": "LightGBM",
+      "n_targets": 39,
+      "mean_drop": 0.09564751114752378,
+      "ci": [
+        0.05532196240586185,
+        0.13908138684863533
+      ],
+      "ci_many_draws": [
+        0.05306807914281899,
+        0.13897512111782018
+      ],
+      "median_drop": 0.08972322004829736,
+      "n_targets_declining": 27
+    },
+    "rf": {
+      "label": "Random forest",
+      "n_targets": 39,
+      "mean_drop": 0.11192912620239212,
+      "ci": [
+        0.06713736036373585,
+        0.16180447530961695
+      ],
+      "ci_many_draws": [
+        0.06663555514731219,
+        0.16082962767916414
+      ],
+      "median_drop": 0.09965099783989417,
+      "n_targets_declining": 30
+    },
+    "gnn": {
+      "label": "Graph neural network",
+      "n_targets": 39,
+      "mean_drop": 0.048162047745610566,
+      "ci": [
+        0.009745130939037146,
+        0.08890286204647367
+      ],
+      "ci_many_draws": [
+        0.00846133586455595,
+        0.08751359866678064
+      ],
+      "median_drop": 0.047229273292515694,
+      "n_targets_declining": 25
+    }
+  }
+}

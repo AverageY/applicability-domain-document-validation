@@ -2,7 +2,7 @@
   "n_targets": 39,
   "err_threshold_log": 1.0,
   "definition": "test-side scaffold prune reinstated; training set, matched size, seed and model identical, one fit per cell scoring both populations",
-  "caveat": "SENSITIVITY ANALYSIS. The reinstated set is not scaffold-disjoint from training, so it bounds the pruning bias and does not replace condition B or C.",
+  "caveat": "SENSITIVITY ANALYSIS. The reinstated set is not scaffold-disjoint from training. It gives an estimate of the pruning bias, not a bound on it, and does not replace condition B or C.",
   "equal_target": {
     "A": {
       "auc": 0.6639226775967261,

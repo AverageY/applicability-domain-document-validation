@@ -1,0 +1,77 @@
+{
+  "two_targets": {
+    "AURKA": {
+      "largest_publication_share": 0.9487179487179487,
+      "pairs_inside_largest": 0.8723842902793526
+    },
+    "CDK9": {
+      "largest_publication_share": 0.9314720812182741,
+      "pairs_inside_largest": 0.8591235319704219
+    }
+  },
+  "b_targets_below_chance": {
+    "ABL1": {
+      "largest_publication_share": 0.2608695652173913,
+      "pairs_inside_largest": 0.01606805293005671
+    },
+    "AKT1": {
+      "largest_publication_share": 0.6397694524495677,
+      "pairs_inside_largest": 0.2846441947565543
+    },
+    "AURKA": {
+      "largest_publication_share": 0.9487179487179487,
+      "pairs_inside_largest": 0.8723842902793526
+    },
+    "BRAF": {
+      "largest_publication_share": 0.5319148936170213,
+      "pairs_inside_largest": 0.22852133255406196
+    },
+    "CDK9": {
+      "largest_publication_share": 0.9314720812182741,
+      "pairs_inside_largest": 0.8591235319704219
+    },
+    "CHK1": {
+      "largest_publication_share": 0.2706766917293233,
+      "pairs_inside_largest": 0.060719640179910044
+    },
+    "GSK3B": {
+      "largest_publication_share": 0.17142857142857143,
+      "pairs_inside_largest": 0.025466893039049237
+    },
+    "JAK3": {
+      "largest_publication_share": 0.37570093457943926,
+      "pairs_inside_largest": 0.13786078098471988
+    },
+    "MAOA": {
+      "largest_publication_share": 0.1357142857142857,
+      "pairs_inside_largest": 0.015698587127158554
+    },
+    "PDE5A": {
+      "largest_publication_share": 0.30612244897959184,
+      "pairs_inside_largest": 0.1002061855670103
+    },
+    "PIK3CB": {
+      "largest_publication_share": 0.4046242774566474,
+      "pairs_inside_largest": 0.13808373590982287
+    },
+    "SYK": {
+      "largest_publication_share": 0.7758620689655172,
+      "pairs_inside_largest": 0.2392816044714779
+    },
+    "THROMBIN": {
+      "largest_publication_share": 0.23870967741935484,
+      "pairs_inside_largest": 0.05952380952380952
+    }
+  },
+  "matching": {
+    "n_groups": 20,
+    "cap": 5,
+    "kept_with_cap": 1779,
+    "kept_without_cap": 3477,
+    "kept_share": 0.5116479723899914
+  },
+  "b_below_0.5": {
+    "n": 8121,
+    "ad_auc_inside_group": 0.439150990548518
+  }
+}

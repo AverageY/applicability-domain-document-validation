@@ -48,6 +48,9 @@ import json, re, sys, random
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from todo_check import strip_todo  # noqa: E402
+
 REPORTS = ROOT / "reports"
 _SRC = ROOT / "_local" / "manuscript_src"
 DOCS = [_SRC / "manuscript_v6.md", _SRC / "manuscript_supplement_v6.md"]
@@ -84,12 +87,19 @@ def render(v: float, nd: int, pct: bool) -> str:
     return f"{abs(x):.{nd}f}"
 
 
+# The reference list and the literature-search protocol carry no study results.
+# Each is dropped from its heading to the next level-2 heading ONLY. Cutting to
+# the end of the file once hid every later SI section, Table S4 included, from
+# this lock. The title is matched without its "S4." number so that renumbering
+# the SI does not matter.
+SKIPPED_SECTIONS = re.compile(
+    r"^## (?:S\d+\.[ \t]+)?(?:References|Literature search)\b[^\n]*\n.*?(?=^## |\Z)",
+    re.M | re.S)
+
+
 def strip_biblio(text: str) -> str:
-    for marker in ("\n## References", "\n## S4. Literature search"):
-        i = text.find(marker)
-        if i != -1:
-            text = text[:i]
-    return text
+    """Drop [TODO] notes, then the sections that carry no study results."""
+    return SKIPPED_SECTIONS.sub("", strip_todo(text))
 
 
 def claims(text: str):

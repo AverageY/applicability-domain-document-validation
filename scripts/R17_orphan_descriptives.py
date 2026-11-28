@@ -27,7 +27,7 @@ RNG = np.random.default_rng(42)
 
 def load_ad():
     out = {}
-    for f in glob.glob(str(PROCESSED / "panel_ad_lgbm_*_seen_same.csv")):
+    for f in sorted(glob.glob(str(PROCESSED / "panel_ad_lgbm_*_seen_same.csv"))):
         t = re.search(r"lgbm_(.+)_seen_same", f).group(1)
         c = {}
         for cell in CELLS:
@@ -41,7 +41,7 @@ def load_ad():
 
 def load_pred():
     out = {}
-    for f in glob.glob(str(PROCESSED / "panel_lgbm_*_seen_same.csv")):
+    for f in sorted(glob.glob(str(PROCESSED / "panel_lgbm_*_seen_same.csv"))):
         t = re.search(r"lgbm_(.+)_seen_same", f).group(1)
         c = {}
         for cell in CELLS:
@@ -91,6 +91,21 @@ def main():
     for c in CELLS:
         vals = [r2(v[c]["pchembl"], v[c]["pred"]) for v in pred.values()]
         out["model_r2"][c] = {"mean": float(np.mean(vals)), "median": float(np.median(vals))}
+
+        # --- how far a few very poor targets pull the mean down ---
+        names = dict(zip(pred, vals))
+        low = sorted(names, key=names.get)[:3]
+        out["model_r2"][c]["tail"] = {
+            "n_below_minus1": int(sum(x < -1 for x in vals)),
+            "lowest_3": {t: float(names[t]) for t in low},
+            "mean_without_lowest_3": float(np.mean([x for t, x in names.items() if t not in low])),
+        }
+
+    # control: the means must match the table computed separately from the same predictions
+    table = json.loads((REPORTS / "si_table_s2.json").read_text())["LightGBM"]
+    for c in CELLS:
+        if abs(table[c]["r2"] - out["model_r2"][c]["mean"]) > 5e-4:
+            raise ValueError(f"mean R2 in {c} differs from reports/si_table_s2.json")
 
     # --- AD drop split by whether the model keeps non-negative R2 in condition B ---
     auc = {t: {c: roc_auc_score(v[c]["err"] > ERR, 1 - v[c]["sim"]) for c in CELLS}

@@ -50,6 +50,9 @@ import json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from todo_check import strip_todo  # noqa: E402
+
 REPORTS = ROOT / "reports"
 SRC = ROOT / "_local" / "manuscript_src"
 REGISTRY = ROOT / "config" / "claim_lock.json"
@@ -94,7 +97,8 @@ def ref(spec: str):
 
 
 def manuscript_text() -> str:
-    return " ".join(" ".join(d.read_text().split()) for d in DOCS if d.exists()).lower()
+    return " ".join(" ".join(strip_todo(d.read_text()).split())
+                    for d in DOCS if d.exists()).lower()
 
 
 # --- predicates -------------------------------------------------------------

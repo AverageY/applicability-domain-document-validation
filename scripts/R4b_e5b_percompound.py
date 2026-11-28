@@ -6,7 +6,9 @@ publications, and recomputes:
   1. shares at >=0.7 and >=0.6: own-pub, other-pub, any, and the overlap
      (both) decomposition;
   2. the range-matched comparison: AUC of same-score and other-score on
-     common-support 0.05-wide bins (>=20 pooled compounds in both);
+     common-support 0.05-wide bins (>=20 pooled compounds in both). Each score
+     is scored on its own set of targets, so the per-target values, both
+     counts and the paired difference on the targets with both are saved too;
   3. within-band: mean AUC of the other-score within narrow bands of
      same-score (does other add ranking info on top of same?);
   4. the subgroup with a cross-publication >=0.6 neighbour: n, share, error
@@ -32,6 +34,35 @@ from document_split_matched import CUT, SEED, build, seen_cell  # noqa: E402
 POOLJ = json.loads((REPORTS / "panel_ad_pool_lgbm.json").read_text())["targets"]
 TARGETS = sorted(POOLJ)
 MIN_BIN_N = 20
+N_BOOT = 2000       # target-level draws for the paired difference
+BOOT_SEED = 42
+
+
+def target_interval(by_target: dict) -> dict:
+    """Equal-weight mean over targets with a target-level percentile bootstrap."""
+    names = sorted(by_target)
+    v = np.array([by_target[t] for t in names])
+    rng = np.random.default_rng(BOOT_SEED)
+    draws = v[rng.integers(0, len(v), size=(N_BOOT, len(v)))].mean(axis=1)
+    return {"by_target": {t: float(by_target[t]) for t in names}, "n_targets": len(names),
+            "mean": float(v.mean()), "ci": [float(np.percentile(draws, 2.5)), float(np.percentile(draws, 97.5))],
+            "n_targets_below_half": int((v < 0.5).sum()), "n_boot": N_BOOT, "seed": BOOT_SEED}
+
+
+def common_targets(same: dict, other: dict) -> dict:
+    """The two range-matched means cover different targets. Compare them on both."""
+    names = sorted(set(same) & set(other))
+    d = np.array([same[t] - other[t] for t in names])
+    rng = np.random.default_rng(BOOT_SEED)
+    draws = d[rng.integers(0, len(d), size=(N_BOOT, len(d)))].mean(axis=1)
+    return {"same": {t: float(same[t]) for t in sorted(same)},
+            "other": {t: float(other[t]) for t in sorted(other)},
+            "n_same": len(same), "n_other": len(other), "n_both": len(names),
+            "same_on_both": float(np.mean([same[t] for t in names])),
+            "other_on_both": float(np.mean([other[t] for t in names])),
+            "difference_on_both": float(d.mean()),
+            "difference_ci": [float(np.percentile(draws, 2.5)), float(np.percentile(draws, 97.5))],
+            "n_boot": N_BOOT, "seed": BOOT_SEED}
 
 
 def sim_block(q, qs, ref, rs):
@@ -55,6 +86,8 @@ def main():
     n_sample_targets = 0
     pm = json.loads((REPORTS / "panel_matched_lgbm.json").read_text())["targets"]
     per = {}
+    cs_same, cs_other = {}, {}
+    band_by_target = {}
     agg = {"share_own07": [], "share_other07": [], "share_any07": [], "share_both07": [],
            "share_own06": [], "share_other06": [], "share_any06": [],
            "auc_same_cs": [], "auc_other_cs": [], "within_band": [],
@@ -99,8 +132,10 @@ def main():
                 m_other = np.isin(b_other, common)
                 if y[m_same].sum() >= 10 and (1 - y[m_same]).sum() >= 10:
                     agg["auc_same_cs"].append(roc_auc_score(y[m_same], r_own[m_same]))
+                    cs_same[t] = agg["auc_same_cs"][-1]
                 if y[m_other].sum() >= 10 and (1 - y[m_other]).sum() >= 10:
                     agg["auc_other_cs"].append(roc_auc_score(y[m_other], r_other[m_other]))
+                    cs_other[t] = agg["auc_other_cs"][-1]
 
             # within-band (E5b's spec: 0.1-wide same-score bands, does other rank inside?)
             wb = []
@@ -111,6 +146,7 @@ def main():
                         wb.append(roc_auc_score(y[m], r_other[m]))
             if wb:
                 agg["within_band"].append(np.mean(wb))
+                band_by_target[t] = float(np.mean(wb))
                 n_band_targets += 1
                 n_band_cells += len(wb)
 
@@ -139,7 +175,14 @@ def main():
         "n_band_cells": n_band_cells,
         "n_sample_targets": n_sample_targets,
     }
-    out = {"n_targets": len(per), "pooled": pooled, "pooled_rates": pooled_rates,
+    both = common_targets(cs_same, cs_other)
+    if (abs(float(np.mean(list(both["same"].values()))) - pooled["auc_same_cs"]) > 1e-12
+            or abs(float(np.mean(list(both["other"].values()))) - pooled["auc_other_cs"]) > 1e-12):
+        raise SystemExit("control failed: per-target range-matched values against the means")
+    bands = target_interval(band_by_target)
+    if abs(bands["mean"] - pooled["within_band"]) > 1e-12 or bands["n_targets"] != n_band_targets:
+        raise SystemExit("control failed: per-target within-band values against the mean")
+    out = {"range_matched_targets": both, "within_band_targets": bands, "n_targets": len(per), "pooled": pooled, "pooled_rates": pooled_rates,
            "sub_n_total": int(np.sum(agg["sub_n"])),
            "definition": "per-compound own/other publications; condition A; capped matched training",
            "elapsed_s": round(time.time() - t0, 1)}

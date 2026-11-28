@@ -50,5 +50,103 @@
       "median_sim": 0.6532167434692383,
       "auc": 0.5780027886241665
     }
+  },
+  "matched": {
+    "B": {
+      "n_targets": 27,
+      "targets": [
+        "ACHE",
+        "BTK",
+        "COX2",
+        "DPP4",
+        "EGFR",
+        "ERK2",
+        "FGFR1",
+        "FXA",
+        "GR",
+        "GSK3B",
+        "IGF1R",
+        "JAK1",
+        "JAK2",
+        "JAK3",
+        "KDR",
+        "MAOA",
+        "MAPK14",
+        "MET",
+        "MTOR",
+        "PIK3CA",
+        "PIK3CB",
+        "PIK3CD",
+        "PIM1",
+        "SRC",
+        "SYK",
+        "THROMBIN",
+        "TYK2"
+      ],
+      "survivors": {
+        "err_rate": 0.34719347393236466,
+        "share_ge07": 0.1023694487637528,
+        "median_sim": 0.47778313137866835
+      },
+      "reinstated": {
+        "err_rate": 0.27291117965801925,
+        "share_ge07": 0.5115224225706627,
+        "median_sim": 0.6934826948024608
+      },
+      "err_gap_survivors_minus_reinstated": {
+        "mean": 0.07428229427434539,
+        "ci": [
+          0.009775104127520291,
+          0.14007228063485497
+        ]
+      }
+    },
+    "C": {
+      "n_targets": 25,
+      "targets": [
+        "ACHE",
+        "BRAF",
+        "BTK",
+        "CDK9",
+        "COX2",
+        "DPP4",
+        "EGFR",
+        "ERALPHA",
+        "ERK2",
+        "FGFR1",
+        "GSK3B",
+        "JAK1",
+        "JAK2",
+        "JAK3",
+        "KDR",
+        "MAOA",
+        "MAPK14",
+        "MET",
+        "MTOR",
+        "PDE5A",
+        "PIK3CA",
+        "PIK3CD",
+        "PIM1",
+        "ROCK1",
+        "TYK2"
+      ],
+      "survivors": {
+        "err_rate": 0.38135708674673624,
+        "share_ge07": 0.03858371658525626,
+        "median_sim": 0.39249088883399963
+      },
+      "reinstated": {
+        "err_rate": 0.31068412913164806,
+        "share_ge07": 0.44044581232357954,
+        "median_sim": 0.6532167434692383
+      },
+      "err_gap_survivors_minus_reinstated": {
+        "mean": 0.07067295761508821,
+        "ci": [
+          0.02065312054643112,
+          0.12384768534080924
+        ]
+      }
+    }
   }
 }

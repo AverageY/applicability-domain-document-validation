@@ -1,0 +1,492 @@
+{
+  "source": [
+    "cut_sensitivity.json",
+    "R12_model_rows.json",
+    "panel_ad_pool_lgbm.json"
+  ],
+  "interval": "target-level percentile bootstrap, one fresh generator per interval",
+  "n_boot": 1000,
+  "seed": 7,
+  "check_draws": 100000,
+  "primary_cut": 2019,
+  "controls": {
+    "cutoff_means_max_abs_deviation": 0.0,
+    "difference_intervals_reproduced": 15,
+    "difference_intervals_max_abs_deviation": 0.0,
+    "main_two_sources_max_abs_deviation": 0.0,
+    "main_target_intervals_reproduced": 3
+  },
+  "main_design_all_targets": {
+    "seen_same": {
+      "mean": 0.6639226775967261,
+      "n_targets": 39
+    },
+    "unseen_same": {
+      "mean": 0.5682751664492023,
+      "n_targets": 39
+    },
+    "unseen_future": {
+      "mean": 0.4944805278095625,
+      "n_targets": 39
+    }
+  },
+  "cuts": {
+    "2020": {
+      "n_targets": 37,
+      "targets": [
+        "ABL1",
+        "ACHE",
+        "ALOX5",
+        "AURKA",
+        "BRAF",
+        "BTK",
+        "CDK4",
+        "CDK9",
+        "CHK1",
+        "COX2",
+        "DPP4",
+        "EGFR",
+        "ERALPHA",
+        "ERK2",
+        "FGFR1",
+        "FXA",
+        "GR",
+        "GSK3B",
+        "IGF1R",
+        "JAK1",
+        "JAK2",
+        "JAK3",
+        "KDR",
+        "LCK",
+        "MAOA",
+        "MAPK14",
+        "MET",
+        "MTOR",
+        "PDE5A",
+        "PIK3CA",
+        "PIK3CB",
+        "PIK3CD",
+        "PIM1",
+        "SRC",
+        "SYK",
+        "THROMBIN",
+        "TYK2"
+      ],
+      "at_cutoff": {
+        "seen_same": {
+          "mean": 0.6659438896869938,
+          "ci": [
+            0.6458059893470927,
+            0.6842104583645989
+          ]
+        },
+        "unseen_same": {
+          "mean": 0.5675309007025066,
+          "ci": [
+            0.5263250472800848,
+            0.6070653953707328
+          ]
+        },
+        "unseen_future": {
+          "mean": 0.49553764371548575,
+          "ci": [
+            0.4667415652257718,
+            0.5240871582252261
+          ]
+        }
+      },
+      "main_design_same_targets": {
+        "seen_same": {
+          "mean": 0.6704102561271968,
+          "ci": [
+            0.6451776908090558,
+            0.6955032215089498
+          ]
+        },
+        "unseen_same": {
+          "mean": 0.5707805067326446,
+          "ci": [
+            0.5285682171803959,
+            0.6160595731432159
+          ]
+        },
+        "unseen_future": {
+          "mean": 0.5011738989605046,
+          "ci": [
+            0.47046141491565463,
+            0.5306798365634843
+          ]
+        }
+      },
+      "C_change_from_main_same_targets": {
+        "mean": -0.005636255245018994,
+        "ci": [
+          -0.026371691260782128,
+          0.016655905537788052
+        ],
+        "n_targets_higher": 14
+      },
+      "C_interval_many_draws": [
+        0.46616521002113437,
+        0.5244292200394567
+      ]
+    },
+    "2021": {
+      "n_targets": 37,
+      "targets": [
+        "ABL1",
+        "ACHE",
+        "AKT1",
+        "ALOX5",
+        "AURKA",
+        "BRAF",
+        "BTK",
+        "CDK4",
+        "CHK1",
+        "COX2",
+        "DPP4",
+        "EGFR",
+        "ERALPHA",
+        "ERK2",
+        "FGFR1",
+        "FXA",
+        "GR",
+        "GSK3B",
+        "JAK1",
+        "JAK2",
+        "JAK3",
+        "KDR",
+        "LCK",
+        "MAOA",
+        "MAPK14",
+        "MET",
+        "MTOR",
+        "PDE5A",
+        "PIK3CA",
+        "PIK3CB",
+        "PIK3CD",
+        "PIM1",
+        "ROCK1",
+        "SRC",
+        "SYK",
+        "THROMBIN",
+        "TYK2"
+      ],
+      "at_cutoff": {
+        "seen_same": {
+          "mean": 0.6455609966950628,
+          "ci": [
+            0.6239004864378608,
+            0.6649647836835973
+          ]
+        },
+        "unseen_same": {
+          "mean": 0.5760983296402553,
+          "ci": [
+            0.5441712919962253,
+            0.6066111107268892
+          ]
+        },
+        "unseen_future": {
+          "mean": 0.5192620400722145,
+          "ci": [
+            0.48383074385391156,
+            0.5514128575932246
+          ]
+        }
+      },
+      "main_design_same_targets": {
+        "seen_same": {
+          "mean": 0.6593245653141626,
+          "ci": [
+            0.6343921505219609,
+            0.6830747694352266
+          ]
+        },
+        "unseen_same": {
+          "mean": 0.5728313339279739,
+          "ci": [
+            0.5306409493470646,
+            0.6151654143518507
+          ]
+        },
+        "unseen_future": {
+          "mean": 0.5023168305622238,
+          "ci": [
+            0.47047220047464744,
+            0.5315721675602354
+          ]
+        }
+      },
+      "C_change_from_main_same_targets": {
+        "mean": 0.01694520950999076,
+        "ci": [
+          -0.01082187977773095,
+          0.04325888942736404
+        ],
+        "n_targets_higher": 21
+      },
+      "C_interval_many_draws": [
+        0.48349499181009087,
+        0.5536917458924946
+      ]
+    },
+    "2022": {
+      "n_targets": 34,
+      "targets": [
+        "ABL1",
+        "ACHE",
+        "ALOX5",
+        "AURKA",
+        "BTK",
+        "CDK4",
+        "CDK9",
+        "CHK1",
+        "COX2",
+        "DPP4",
+        "EGFR",
+        "ERALPHA",
+        "ERK2",
+        "FGFR1",
+        "FXA",
+        "GSK3B",
+        "JAK1",
+        "JAK2",
+        "JAK3",
+        "KDR",
+        "MAOA",
+        "MAPK14",
+        "MET",
+        "MTOR",
+        "PDE5A",
+        "PIK3CA",
+        "PIK3CB",
+        "PIK3CD",
+        "PIM1",
+        "ROCK1",
+        "SRC",
+        "SYK",
+        "THROMBIN",
+        "TYK2"
+      ],
+      "at_cutoff": {
+        "seen_same": {
+          "mean": 0.6546307342153228,
+          "ci": [
+            0.6316674052634486,
+            0.6774317847820486
+          ]
+        },
+        "unseen_same": {
+          "mean": 0.5934183460391425,
+          "ci": [
+            0.5656931121982021,
+            0.6239026206225913
+          ]
+        },
+        "unseen_future": {
+          "mean": 0.5446215419789686,
+          "ci": [
+            0.5034286895204799,
+            0.58854138101878
+          ]
+        }
+      },
+      "main_design_same_targets": {
+        "seen_same": {
+          "mean": 0.6630508788193729,
+          "ci": [
+            0.6414543188674001,
+            0.6848936650711545
+          ]
+        },
+        "unseen_same": {
+          "mean": 0.5657340649966673,
+          "ci": [
+            0.5242725134561852,
+            0.6142409301454139
+          ]
+        },
+        "unseen_future": {
+          "mean": 0.5136689041909452,
+          "ci": [
+            0.4846851576101025,
+            0.5433902991383461
+          ]
+        }
+      },
+      "C_change_from_main_same_targets": {
+        "mean": 0.030952637788023388,
+        "ci": [
+          -0.012156973052706422,
+          0.07420239388847823
+        ],
+        "n_targets_higher": 18
+      },
+      "C_interval_many_draws": [
+        0.501487312354405,
+        0.587714319796858
+      ]
+    },
+    "2023": {
+      "n_targets": 25,
+      "targets": [
+        "ACHE",
+        "ALOX5",
+        "AURKA",
+        "BTK",
+        "CDK9",
+        "COX2",
+        "DPP4",
+        "EGFR",
+        "ERALPHA",
+        "ERK2",
+        "FGFR1",
+        "GSK3B",
+        "JAK1",
+        "JAK2",
+        "JAK3",
+        "KDR",
+        "MAOA",
+        "MET",
+        "MTOR",
+        "PIK3CA",
+        "PIK3CB",
+        "PIK3CD",
+        "PIM1",
+        "THROMBIN",
+        "TYK2"
+      ],
+      "at_cutoff": {
+        "seen_same": {
+          "mean": 0.6722568753648563,
+          "ci": [
+            0.6421998122549658,
+            0.702155636862315
+          ]
+        },
+        "unseen_same": {
+          "mean": 0.5860142670596921,
+          "ci": [
+            0.5463985648189456,
+            0.629428374424732
+          ]
+        },
+        "unseen_future": {
+          "mean": 0.5597441866439358,
+          "ci": [
+            0.503926555216649,
+            0.6126586722701609
+          ]
+        }
+      },
+      "main_design_same_targets": {
+        "seen_same": {
+          "mean": 0.671580563872824,
+          "ci": [
+            0.6454306967750926,
+            0.6957424646203477
+          ]
+        },
+        "unseen_same": {
+          "mean": 0.5689971918326451,
+          "ci": [
+            0.5177427138711159,
+            0.6218919115792378
+          ]
+        },
+        "unseen_future": {
+          "mean": 0.5173455967535932,
+          "ci": [
+            0.4840209304896364,
+            0.5467677622379281
+          ]
+        }
+      },
+      "C_change_from_main_same_targets": {
+        "mean": 0.04239858989034259,
+        "ci": [
+          -0.00740114000797027,
+          0.09608641906614152
+        ],
+        "n_targets_higher": 15
+      },
+      "C_interval_many_draws": [
+        0.5044593320880656,
+        0.6134652742576667
+      ]
+    },
+    "2024": {
+      "n_targets": 9,
+      "targets": [
+        "ACHE",
+        "ALOX5",
+        "COX2",
+        "FGFR1",
+        "GSK3B",
+        "KDR",
+        "MAOA",
+        "PIK3CA",
+        "THROMBIN"
+      ],
+      "at_cutoff": {
+        "seen_same": {
+          "mean": 0.6621180587020349,
+          "ci": [
+            0.6332489768493291,
+            0.6928552731737003
+          ]
+        },
+        "unseen_same": {
+          "mean": 0.5596876111184288,
+          "ci": [
+            0.48501816870445075,
+            0.635704046190405
+          ]
+        },
+        "unseen_future": {
+          "mean": 0.5797213550720668,
+          "ci": [
+            0.4917674804668708,
+            0.6649306660673759
+          ]
+        }
+      },
+      "main_design_same_targets": {
+        "seen_same": {
+          "mean": 0.6885436521836007,
+          "ci": [
+            0.6549807860463152,
+            0.7227036199242823
+          ]
+        },
+        "unseen_same": {
+          "mean": 0.5137384179937917,
+          "ci": [
+            0.4827477323740386,
+            0.548873874023007
+          ]
+        },
+        "unseen_future": {
+          "mean": 0.5216875926825733,
+          "ci": [
+            0.46999171801620554,
+            0.5646876963439685
+          ]
+        }
+      },
+      "C_change_from_main_same_targets": {
+        "mean": 0.058033762389493614,
+        "ci": [
+          -0.03494853595488935,
+          0.13610432053471924
+        ],
+        "n_targets_higher": 6
+      },
+      "C_interval_many_draws": [
+        0.4938105268122467,
+        0.6662383477999864
+      ]
+    }
+  }
+}
